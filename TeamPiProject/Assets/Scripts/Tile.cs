@@ -7,31 +7,31 @@ public class Tile : MonoBehaviour
 {
     //***************Field****************//
     // Data
-    [SerializeField] private Color defaultColor; // 기본 타일 색
-    private Color currentColor; // 현재 타일 색
-    public GameObject ObjectOnTile { get => objectOnTile; set => objectOnTile = value; }
-    private GameObject objectOnTile; // 타일 위 오브젝트
+    [SerializeField] private Color _defaultColor; // 기본 타일 색
+    private Color _currentColor; // 현재 타일 색
+    public GameObject _ObjectOnTile { get => _objectOnTile; set => _objectOnTile = value; }
+    private GameObject _objectOnTile; // 타일 위 오브젝트
 
     // Status In Game
 
     // Reference
-    private SpriteRenderer rend;
-    private BoxCollider2D coll;
+    private SpriteRenderer _rend;
+    private BoxCollider2D _coll;
 
     //***************Member****************//
     private void Start()
     {
-        rend = GetComponent<SpriteRenderer>();
-        coll = GetComponent<BoxCollider2D>();
-        ChangeColor(defaultColor);
-        objectOnTile = null;
+        _rend = GetComponent<SpriteRenderer>();
+        _coll = GetComponent<BoxCollider2D>();
+        ChangeColor(_defaultColor);
+        _objectOnTile = null;
     }
 
     private void ChangeColor(Color color)
     {
-        rend.color = color;
-        currentColor = color;
+        _rend.color = color;
+        _currentColor = color;
     }
     
-    public bool IsExistOnTile() => objectOnTile != null;
+    public bool IsExistOnTile() => _objectOnTile != null;
 }

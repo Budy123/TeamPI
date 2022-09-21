@@ -12,7 +12,7 @@ public class HpBarFollow : MonoBehaviour
     RectTransform _hpBar;
 
     [Range(0, 3)]
-    [SerializeField] public float height = 1.7f;
+    [SerializeField] public float _height = 1.7f;
 
     void Start()
     {
@@ -22,7 +22,7 @@ public class HpBarFollow : MonoBehaviour
     void Update()
     {
         Vector3 _hpBarPos =
-            Camera.main.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + height, 0));
+            Camera.main.WorldToScreenPoint(new Vector3(transform.position.x, transform.position.y + _height, 0));
         _hpBar.position = _hpBarPos;
     }
 }
