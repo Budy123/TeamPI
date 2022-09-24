@@ -14,10 +14,10 @@ OcclusionCullingSettings:
 RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
-  m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-  m_FogMode: 3
-  m_FogDensity: 0.01
+  m_Fog: 1
+  m_FogColor: {r: 0.028301895, g: 0.020692423, b: 0.020692423, a: 1}
+  m_FogMode: 2
+  m_FogDensity: 1
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
@@ -132,7 +132,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1692846755761269419, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_RootOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1692846755761269419, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -423,7 +423,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _hpBarFollow: {fileID: 754080364}
   _canvas: {fileID: 743175444}
-  height: 1.48
+  _height: 1.7
 --- !u!212 &265915556
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1533,7 +1533,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: AP 3/3
+  m_Text: AP 5/5
 --- !u!222 &743875487
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2066,7 +2066,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1692846755761269419, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_RootOrder
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1692846755761269419, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2971,7 +2971,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1692846755761269419, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_RootOrder
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1692846755761269419, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_LocalPosition.x
