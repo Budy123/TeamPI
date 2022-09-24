@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class DataController : SingleTone<DataController>
 {
+    // new를 통한 생성 방지
     protected DataController() { }
 
     // AP
