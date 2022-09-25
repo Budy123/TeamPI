@@ -59,7 +59,7 @@ public class Character : MonoBehaviour
         }    
     }
 
-    private void RegistTargetForMoving(GameObject target)
+    public void RegistTargetForMoving(GameObject target)
     {
         _targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
         _isMoving = true;
