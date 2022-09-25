@@ -22,35 +22,4 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
         _statusUI.SetFace(_facecut);
     }
-
-    /*´ëÃæ ´À³¦¸¸ ³»º½...¸¹ÀÌ ¶â¾î °íÄ¥ µí*/
-    /*Vector3 _tilePos, _transPos, _targetPos;
-
-    bool _isCharacterClicked = false;
-    bool _isTileClicked = false;
-
-    void Update()
-    {
-        if (_isCharacterClicked)
-        {
-            if (_isTileClicked)
-                CalTargetPos();
-            else
-                cancel();
-        }
-        MoveToTarget();
-    }
-
-    void CalTargetPos()
-    {
-        _tilePos = Input.mousePosition;
-        _transPos = Camera.main.ScreenToWorldPoint(_tilePos);
-        _targetPos = new Vector3(_transPos.x, _transPos.y, 0);
-    }
-
-    void cancel()
-    {
-        _isCharacterClicked = false;
-        _isTileClicked = false;
-    }*/
 }

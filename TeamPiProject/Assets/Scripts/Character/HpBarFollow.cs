@@ -12,7 +12,8 @@ public class HpBarFollow : MonoBehaviour
     RectTransform _hpBar;
 
     [Range(0, 3)]
-    [SerializeField] public float _height = 1.7f;
+    [Tooltip("hp바가 캐릭터 위로 얼마만큼의 높이에 존재하는지"), SerializeField]
+    public float _height = 1.7f;
 
     void Start()
     {
