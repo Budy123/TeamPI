@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   atlasAssets:
   - {fileID: 11400000, guid: 0f146781dead70a43a6c6a464225ecc3, type: 2}
-  scale: 0.01
+  scale: 0.005
   skeletonJSON: {fileID: 4900000, guid: 7cbef85e226c9a44bb074a910b894cad, type: 3}
   isUpgradingBlendModeMaterials: 0
   blendModeMaterials:
@@ -34,4 +34,4 @@ MonoBehaviour:
   toAnimation: []
   duration: []
   defaultMix: 0.2
-  controller: {fileID: 0}
+  controller: {fileID: 9100000, guid: ed101d5b312ec8c4396b5e282f4a7a40, type: 2}
