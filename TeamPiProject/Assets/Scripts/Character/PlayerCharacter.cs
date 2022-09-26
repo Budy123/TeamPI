@@ -16,41 +16,14 @@ public class PlayerCharacter : Character
     [SerializeField] private StatusUI _statusUI;
     [SerializeField] private Sprite _facecut;
 
+    [Header("Test Only _ target, damage")]
+    //Å¸°ÙÆÃ °ü·Ã
+    public bool _pAttackable;
+
     protected override void Start()
     {
         base.Start();
         _statusUI.UpdateUI(this);
         _statusUI.SetFace(_facecut);
     }
-
-    /*´ëÃæ ´À³¦¸¸ ³»º½...¸¹ÀÌ ¶â¾î °íÄ¥ µí*/
-    /*Vector3 _tilePos, _transPos, _targetPos;
-
-    bool _isCharacterClicked = false;
-    bool _isTileClicked = false;
-
-    void Update()
-    {
-        if (_isCharacterClicked)
-        {
-            if (_isTileClicked)
-                CalTargetPos();
-            else
-                cancel();
-        }
-        MoveToTarget();
-    }
-
-    void CalTargetPos()
-    {
-        _tilePos = Input.mousePosition;
-        _transPos = Camera.main.ScreenToWorldPoint(_tilePos);
-        _targetPos = new Vector3(_transPos.x, _transPos.y, 0);
-    }
-
-    void cancel()
-    {
-        _isCharacterClicked = false;
-        _isTileClicked = false;
-    }*/
 }
