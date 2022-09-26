@@ -49,7 +49,7 @@ public class CalculateDMG : MonoBehaviour
         switch (type)
         {
             case "Atk":
-                character._damage = ActiveBuff(type, _damage);
+                character._Origindamage = ActiveBuff(type, _damage);
                 break;
         }
     }

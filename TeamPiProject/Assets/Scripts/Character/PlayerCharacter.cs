@@ -16,6 +16,10 @@ public class PlayerCharacter : Character
     [SerializeField] private StatusUI _statusUI;
     [SerializeField] private Sprite _facecut;
 
+    [Header("Test Only _ target, damage")]
+    //Å¸°ÙÆÃ °ü·Ã
+    public bool _pAttackable;
+
     protected override void Start()
     {
         base.Start();

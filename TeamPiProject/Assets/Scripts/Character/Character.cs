@@ -28,9 +28,9 @@ public class Character : MonoBehaviour
 
     [Header("Test Only _ target, damage")]
     //타겟팅 관련
-    public bool _attackable;
+    public bool _eAttackable;
     //데미지 계산 관련
-    [SerializeField] public float _damage = 10;
+    [SerializeField] public float _Origindamage = 10;
 
     protected virtual void Start()
     {
