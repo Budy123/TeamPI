@@ -25,9 +25,9 @@ public class Card : MonoBehaviour
         _descriptionTMP.text = _cardItem._description;
     }
 
-    private void OnMouseOver()
+    private void OnMouseEnter()
     {
-        CardManager._Instance.CardMouseOver(this);
+        CardManager._Instance.CardMouseEnter(this);
     }
 
     private void OnMouseExit()

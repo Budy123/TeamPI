@@ -153,7 +153,7 @@ public class CardManager : SingleTone<CardManager>
     }
 
     //커서 얹으면 커지고 올라옴
-    public void CardMouseOver(Card card)
+    public void CardMouseEnter(Card card)
     {
         CardEnlargement(true, card);
     }
