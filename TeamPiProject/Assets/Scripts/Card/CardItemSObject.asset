@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e054468a491554183884a89b5c2c5a, type: 3}
+  m_Name: CardItemSObject
+  m_EditorClassIdentifier: Assembly-CSharp::CardItemSObject
+  items:
+  - _name: "\uADFC\uC811\uACF5\uACA9 "
+    _description: "\uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD57410. "
+    _sprite: {fileID: -275323430709717272, guid: 634dc7c2748815b468c42c228e33ce7f, type: 3}
+    _percentage: 3
+  - _name: "\uCE58\uC720 "
+    _description: "\uC544\uAD70 1\uBA85\uC5D0\uAC8C \uCCB4\uB825\uD68C\uBCF5 10. "
+    _sprite: {fileID: 1773388787479698057, guid: 634dc7c2748815b468c42c228e33ce7f, type: 3}
+    _percentage: 3
+  - _name: "\uBC29\uD328\uBC00\uCE58\uAE30 "
+    _description: "\uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD57410 \uC785\uD78C\uD6C4.
+      \uB300\uC0C1\uC744 1\uCE78 \uB4A4\uB85C \uB109\uBC31\uC2DC\uD0B5\uB2C8\uB2E4. "
+    _sprite: {fileID: 3248621393585116312, guid: 634dc7c2748815b468c42c228e33ce7f, type: 3}
+    _percentage: 4
