@@ -26,11 +26,11 @@ public class Character : MonoBehaviour
     public bool testTrigger;
     public GameObject testTarget;
 
-    [Header("Test Only _ target, damage")]
+    [Header("Test Only _ target")]
     //타겟팅 관련
     public bool _eAttackable;
-    //데미지 계산 관련
-    [SerializeField] public float _Origindamage = 10;
+    //cal damage
+    public float _originDamage = 20f;
 
     protected virtual void Start()
     {
