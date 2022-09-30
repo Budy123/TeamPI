@@ -54,7 +54,7 @@ public class PlayerInteraction : MonoBehaviour
             {
                 if(hitTag == _eventsByTag[i]._tag) // 순회하며 같은 태그 탐색
                 {
-                    _eventsByTag[i]._event.Invoke(); // 해당하는 유니티 이벤트 실행
+                    //_eventsByTag[i]._event.Invoke(); // 해당하는 유니티 이벤트 실행
                     return;
                 }
             }
@@ -70,7 +70,7 @@ public class PlayerInteraction : MonoBehaviour
         {
             case "Character":
                 Character mover = _selectedTargets[0].GetComponent<Character>();
-                mover.RegistTargetForMoving(_selectedTargets[1].gameObject);
+                //mover.RegistTargetForMoving(_selectedTargets[1].gameObject);
                 break;
         }
 
