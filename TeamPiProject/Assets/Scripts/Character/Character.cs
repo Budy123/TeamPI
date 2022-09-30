@@ -70,4 +70,15 @@ public class Character : MonoBehaviour
         _targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
         _isMoving = true;
     }
+
+    public void ExchangePosition(GameObject target, bool targetIsCharacter)
+    {
+        Vector3 pos = transform.position;
+        transform.position = target.transform.position;
+
+        if (targetIsCharacter)
+        {
+            target.transform.position = pos;
+        }
+    }
 }

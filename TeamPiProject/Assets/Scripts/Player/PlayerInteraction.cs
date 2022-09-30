@@ -12,19 +12,30 @@ public class PlayerInteraction : MonoBehaviour
         public string _tag;
         public UnityEvent _event;
     }
+    private struct UnityEventsByTag
+    {
+        public string _tag;
+        public UnityEventsBasedTag _tagEvent;
+    }
 
     // Interaction Data
     [SerializeField] private LayerMask _interactableLayer;
-    private GameObject _selectedTarget;
-    [SerializeField] private UnityEventsBasedTag[] _eventsBasedTag;
+    [SerializeField] private UnityEventsByTag[] _eventsByTag;
     [SerializeField, Range(0, float.MaxValue)] private float rayLength;
 
-    
+    [SerializeField] private List<GameObject> _selectedTargets;
+
+    private void Start()
+    {
+        _selectedTargets = new List<GameObject>();
+    }
+
     // 마우스 위치에 기반해 충돌한 물체가 있는지 판단
     private bool CheckMousePointEnter(out RaycastHit2D hit)
     {
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
         hit = Physics2D.GetRayIntersection(ray, rayLength, _interactableLayer);
+        
         return hit.collider != null;
     }
 
@@ -36,30 +47,41 @@ public class PlayerInteraction : MonoBehaviour
         {
             string hitTag = hit.transform.tag;
 
-            for(int i = 0; i < _eventsBasedTag.Length; i++)
+            _selectedTargets.Add(hit.collider.gameObject);
+
+            if (_selectedTargets.Count < 2) return; // 선택된 개체가 2개 미만이면 리턴
+            for (int i = 0; i < _eventsByTag.Length; i++)
             {
-                if(hitTag == _eventsBasedTag[i]._tag) // 순회하며 같은 태그 탐색
+                if(hitTag == _eventsByTag[i]._tag) // 순회하며 같은 태그 탐색
                 {
-                    _eventsBasedTag[i]._event.Invoke(); // 해당하는 유니티 이벤트 실행
+                    _eventsByTag[i]._event.Invoke(); // 해당하는 유니티 이벤트 실행
                     return;
                 }
             }
-
             Debug.Log("같은 태그 없음");
         }
+
+        _selectedTargets.Clear();
     }
 
-    public void TEST()
+    public void SelectActionBasedTag()
     {
-        Debug.Log("TEST");
+        switch (_selectedTargets[0].tag)
+        {
+            case "Character":
+                Character mover = _selectedTargets[0].GetComponent<Character>();
+                mover.RegistTargetForMoving(_selectedTargets[1].gameObject);
+                break;
+        }
+
+        _selectedTargets.Clear();
     }
 
     private void Update()
     {
-        Debug.Log("CC");
         if (Input.GetMouseButtonDown(0))
         {
-            Debug.Log("DD");
+            Debug.Log("OnMouseClick");
             PlayMethodBasedTag();
         }
     }

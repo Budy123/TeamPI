@@ -8,8 +8,20 @@ public class DataController : SingleTone<DataController>
     protected DataController() { }
 
     // AP
-    public int _CurrentAP { get { return _currentAP; } set { _currentAP = value; } }
-    [SerializeField]private int _currentAP;
+    public int _CurrentAP { get { return _currentAP; } }
+    [SerializeField]private int _currentAP; // ap는 ConsumeAP 함수로 사용할 것.
     public int _MaxAP { get { return _maxAP; } set { _maxAP = value; } }
     [SerializeField] private int _maxAP;
+
+    // AP 사용 함수
+    public bool ComsumeAP()
+    {
+        bool apExistance = _currentAP > 0;
+        if (apExistance)
+            _currentAP--;
+
+        return apExistance;
+    }
+
+    public void SetAP(int value) => _currentAP = value;
 }
