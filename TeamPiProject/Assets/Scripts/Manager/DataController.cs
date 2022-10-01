@@ -13,12 +13,17 @@ public class DataController : SingleTone<DataController>
     public int _MaxAP { get { return _maxAP; } set { _maxAP = value; } }
     [SerializeField] private int _maxAP;
 
+    // UI
+    [SerializeField] private NumberUI _apUI;
+
     // AP 사용 함수
     public bool ComsumeAP()
     {
         bool apExistance = _currentAP > 0;
         if (apExistance)
             _currentAP--;
+
+        _apUI.UpdateUI(_currentAP, _maxAP);
 
         return apExistance;
     }

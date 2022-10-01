@@ -11,11 +11,6 @@ public class StatusUI : MonoBehaviour
     [SerializeField] private GaugeUI _hpGauge;
     [SerializeField] private Text _shieldGaugeText;
 
-    private void Start()
-    {
-       
-    }
-
     public void SetFace(Sprite faceSprite)
     {
         _faceCutImage.sprite = faceSprite;

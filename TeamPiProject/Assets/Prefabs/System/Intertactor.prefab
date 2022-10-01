@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3293902346350819429}
   - component: {fileID: 3293902346350819426}
+  - component: {fileID: 867467233}
   m_Layer: 0
   m_Name: Intertactor
   m_TagString: Untagged
@@ -38,38 +39,34 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3293902346350819427}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 150509dab6005bf41b8b970825a50b53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &867467233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3293902346350819427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 714b8266594ad6140a26f0b05f0dee17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _interactableLayer:
     serializedVersion: 2
     m_Bits: 8
-  _eventsBasedTag:
+  _eventsByTag:
   - _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 3293902346350819426}
-          m_TargetAssemblyTypeName: PlayerInteraction, Assembly-CSharp
-          m_MethodName: TEST
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-  - _tag: Character
-    _event:
-      m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 3293902346350819426}
-          m_TargetAssemblyTypeName: PlayerInteraction, Assembly-CSharp
-          m_MethodName: TEST
+        - m_Target: {fileID: 867467233}
+          m_TargetAssemblyTypeName: PlayerInteractor, Assembly-CSharp
+          m_MethodName: SelectActionBasedTag
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -80,3 +77,4 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   rayLength: 9.75
+  _selectedTargets: []

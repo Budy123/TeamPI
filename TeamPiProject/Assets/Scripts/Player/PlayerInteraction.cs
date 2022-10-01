@@ -5,13 +5,16 @@ using UnityEngine.Events;
 
 public class PlayerInteraction : MonoBehaviour
 {
-    // 태그 별로 발동할 플레이어 상호작용 함수(유니티 이벤트)
+    // 해당 코드는 고민 중
+
+    /*// 태그 별로 발동할 플레이어 상호작용 함수(유니티 이벤트)
     [System.Serializable]
     private struct UnityEventsBasedTag
     {
         public string _tag;
         public UnityEvent _event;
     }
+    [System.Serializable]
     private struct UnityEventsByTag
     {
         public string _tag;
@@ -84,5 +87,6 @@ public class PlayerInteraction : MonoBehaviour
             Debug.Log("OnMouseClick");
             PlayMethodBasedTag();
         }
-    }
+    }*/
 }
+
