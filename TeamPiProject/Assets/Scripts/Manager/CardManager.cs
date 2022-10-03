@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using DG.Tweening;
 
 public class CardManager : SingleTone<CardManager>
 {
@@ -18,16 +19,37 @@ public class CardManager : SingleTone<CardManager>
 
     [SerializeField] List<CardInfo> _myCardInHand; //핸드 리스트
 
-    List<CardItem> _itemBuffer; //덱
+    List<CardItem> _cardDeck; //덱
+
+    CardInfo _selectCard;
 
     void Start()
     {
         SuffleCardInDeck();
     }
 
+
+    public void Test()
+    {
+        CardInfo card = _selectCard;
+        var targetCard = _myCardInHand;
+
+        targetCard.Remove(card);
+        card.transform.DOKill();
+        DestroyImmediate(card.gameObject);
+        HandAlignment();
+    }
+
+
+
+
+
+
+
+
     void SuffleCardInDeck()
     {
-        _itemBuffer = new List<CardItem>(100);
+        _cardDeck = new List<CardItem>(100);
 
 
         //덱에 카드를 확률만큼 채움
@@ -35,17 +57,17 @@ public class CardManager : SingleTone<CardManager>
         {
             CardItem cardItem = _itemSObject.items[i];
             for (int j = 0; j < cardItem._percentage; j++)
-                _itemBuffer.Add(cardItem);
+                _cardDeck.Add(cardItem);
         }
 
 
         //확률만큼 채워진 카드를 무작위로 섞어줌
-        for (int i = 0; i<_itemBuffer .Count; i++)
+        for (int i = 0; i<_cardDeck .Count; i++)
         {
-            int rand = Random.Range(i, _itemBuffer.Count);
-            CardItem temp = _itemBuffer[i];
-            _itemBuffer[i] = _itemBuffer[rand];
-            _itemBuffer[rand] = temp;
+            int rand = Random.Range(i, _cardDeck.Count);
+            CardItem temp = _cardDeck[i];
+            _cardDeck[i] = _cardDeck[rand];
+            _cardDeck[rand] = temp;
         }
     }
 
@@ -53,12 +75,12 @@ public class CardManager : SingleTone<CardManager>
     public CardItem DecForHand()
     {
         //덱 리스트에 할당된 카드 전부 사용시 다시 지정된 확률만큼 할당함
-        if (_itemBuffer.Count == 0)
+        if (_cardDeck.Count == 0)
             SuffleCardInDeck();
 
         //덱 리스트 0번 부터 순서대로 핸드로 옮김
-        CardItem item = _itemBuffer[0];
-        _itemBuffer.RemoveAt(0);
+        CardItem item = _cardDeck[0];
+        _cardDeck.RemoveAt(0);
         return item;
 
     }
@@ -149,6 +171,7 @@ public class CardManager : SingleTone<CardManager>
     //커서 얹으면 커지고 올라옴
     public void GetCardEnlarge(CardInfo card)
     {
+        _selectCard = card;
         CardEnlargement(true, card);
     }
 

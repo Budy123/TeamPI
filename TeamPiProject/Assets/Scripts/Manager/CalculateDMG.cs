@@ -1,54 +1,46 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Diagnostics;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class CalculateDMG : MonoBehaviour
 {
-    Character character;
+/*    [SerializeField] string _buffType; //버프,디버프 종류
+    [SerializeField] float _buffValue;//버프,디버프 양
 
-    [Range(0, 50)]
-    [SerializeField] float _damage = 20f;
-
-    [SerializeField] string _buffType; //버프,디버프 종류
-    [SerializeField] float _percentage;//버프,디버프 양
-
-    [SerializeField] int _duration;//버프,디버프 지속 라운드
-    [SerializeField] int _currentRound;//현재 라운드
-
-    [SerializeField] Image _icon;//버프,디버프 시각화
+    public int _durationRound;
+    public int _currentRound;
 
     //활성화 버프 리스트
-    public List<CalculateDMG> onBuff = new List<CalculateDMG>();
+    public List<CalculateDMG> _onBuffList = new List<CalculateDMG>();
 
-    //이미지 초기화
-    private void Awake()
+    void Execute()
     {
-        _icon = GetComponent<Image>();
+        //활성화 버프 리스트에 추가
+        _onBuffList.Add(this);
+        BuffKind(_buffType);
     }
 
-
-    //변수 초기화
-    public void Init(string type, float per, int dur)
+    //버프, 디버프 파괴
+    public void DeActivation()
     {
-        _buffType = type;
-        _percentage = per;
-        _duration = dur;
-        _currentRound = dur;
+        _onBuffList.Remove(this);
+        BuffKind(_buffType);
 
-        Execute();
+        Destroy(gameObject);
     }
+
 
     //버프 실행
-    public float ActiveBuff(string type, float dmg)
+    public float CalDmg(float dmg, string buffType)
     {
-        if (onBuff.Count > 0)
+        if (_onBuffList.Count > 0)
         {
             float temp = 0;
-            for (int i = 0; i < onBuff.Count; i++)
+            for (int i = 0; i < _onBuffList.Count; i++)
             {
-                if (onBuff[i]._buffType.Equals(type))
-                    temp += dmg * onBuff[i]._percentage;
+                if (_onBuffList[i]._buffType.Equals(buffType))
+                    temp += dmg * _onBuffList[i]._buffValue;
             }
             return dmg + temp;
         }
@@ -57,31 +49,46 @@ public class CalculateDMG : MonoBehaviour
     }
 
     //버프 종류별 기능
-    public void BuffKind(string type)
+    public void BuffKind(string buffType)
     {
-        switch (type)
+        switch (buffType)
         {
-            case "Atk":
-                character._originDamage = ActiveBuff(type, _damage);
+            case "DmgBuff":
+                character._originDamage = CalDmg(_damage, buffType);
                 break;
         }
+    }*/
+
+    public float CalDmg(Character target)
+    {
+        Debug.Log("공격 계산");
+
+        float dmg = target._originDamage;
+        float buffTemp = 0;
+        float buffValue = target._buffValue;
+
+        while (target._round > 0)
+        {
+            if (buffValue > 0)
+            {
+                buffTemp = dmg + dmg * buffValue;
+                target._round--;
+                return buffTemp;
+            }
+            else
+                target._round--;
+                return dmg;
+
+        }
+        return dmg;
     }
 
-
-    public void Execute()
+    public void CalHp(Character target)
     {
-        //활성화 버프 리스트에 추가
-        onBuff.Add(this);
-        BuffKind(_buffType);
-    }
+        Debug.Log("체력 계산");
 
+        float dmg = CalDmg(target);
 
-    //시간이 다한 버프, 디버프 파괴
-    public void DeActivation()
-    {
-        onBuff.Remove(this);
-        BuffKind(_buffType);
-
-        Destroy(gameObject);
+        target._CurrentHp -= dmg;
     }
 }

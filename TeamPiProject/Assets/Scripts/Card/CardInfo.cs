@@ -17,6 +17,8 @@ public class CardInfo : MonoBehaviour
     public PosRotSc _originPosRotSc;
 
     static bool _isCardUp = false;
+    static bool _isMouseOnCard = false;
+    static bool _isCardSecondClick = false;
 
     void Update()
     {
@@ -24,14 +26,57 @@ public class CardInfo : MonoBehaviour
         {
             if (Input.GetMouseButtonDown(0))
             {
-                //카드가 선택되어 올라가있을 때 다른곳 클릭하면 핸드 재정렬
-                CardManager._Instance.SetOriginOrderCM();
-                CardManager._Instance.HandAlignment();
+                //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
+                if (!_isMouseOnCard)
+                {
+                    CardManager._Instance.SetOriginOrderCM();
+                    CardManager._Instance.HandAlignment();
+                    _isCardUp = false;
+                }
 
-                _isCardUp = false;
+                else if (_isMouseOnCard && _isCardSecondClick)
+                {
+                    CardManager._Instance.Test();
+                    _isCardUp = false;
+                    _isCardSecondClick = false;
+                }
             }
         }
     }
+
+    #region MouseEvent
+
+    private void OnMouseUpAsButton()
+    {
+        _isCardUp = true;
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
+        else if (_isCardUp)
+            _isCardSecondClick = true;
+    }
+
+    private void OnMouseEnter()
+    {
+        _isMouseOnCard = true;
+
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
+    }
+
+    private void OnMouseExit()
+    {
+        _isMouseOnCard = false;
+
+        if (!_isCardUp)
+            CardManager._Instance.GetCardSmall(this);
+    }
+
+    #endregion
+
+
+
+
+
 
     public void MakeCard(CardItem cardItem)
     {
@@ -42,28 +87,6 @@ public class CardInfo : MonoBehaviour
         _nameTMP.text = _cardItem._name;
         _descriptionTMP.text = _cardItem._description;
     }
-
-    #region MouseEvent
-
-    private void OnMouseUpAsButton()
-    {
-        _isCardUp = true;
-        CardManager._Instance.GetCardEnlarge(this);
-    }
-
-    private void OnMouseEnter()
-    {
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-    }
-
-    private void OnMouseExit()
-    {
-        if (!_isCardUp)
-            CardManager._Instance.GetCardSmall(this);
-    }
-
-    #endregion
 
     //카드 동작 부드러운 움직임을 위함
     public void MoveTransform(PosRotSc prs, bool useDotween, float dotweenTime = 0)
