@@ -9,15 +9,14 @@ public class CardManager : SingleTone<CardManager>
 
     [Range(0, 3)]
     [SerializeField] float _cardSize = 1.8f; //카드 사이즈
-    [SerializeField] float _enLargeHeight = -4.8f; //카드 확대 높이
+    [SerializeField] float _enLargeHeight = -0.3f; //카드 확대 높이
     [SerializeField] float _enLargeSize = 3.5f; //카드 확대 사이즈
-
 
     [SerializeField] Transform _cardSpawnPoint; //뽑힌 카드 생성 지점
     [SerializeField] Transform _handLeftEnd; //핸드 좌측 끝
     [SerializeField] Transform _handRightEnd; //핸드 우측 끝
 
-    [SerializeField] List<Card> _myCardInHand; //핸드 리스트
+    [SerializeField] List<CardInfo> _myCardInHand; //핸드 리스트
 
     List<CardItem> _itemBuffer; //덱
 
@@ -68,7 +67,7 @@ public class CardManager : SingleTone<CardManager>
     void AddCardToHand()
     {
         var cardObject = Instantiate(_cardPrefab, _cardSpawnPoint.position, Static.QI);
-        var card = cardObject.GetComponent<Card>();
+        var card = cardObject.GetComponent<CardInfo>();
         card.MakeCard(DecForHand());
         _myCardInHand.Add(card);
 
@@ -78,7 +77,7 @@ public class CardManager : SingleTone<CardManager>
     }
 
     //카드 객체마다 sorting order in layer를 TMPOrderInLayer._howManyMulOrder만큼 띄워 정렬함
-    void SetOriginOrderCM()
+    public void SetOriginOrderCM()
     {
         int count = _myCardInHand.Count;
         for(int i = 0; i<count; i++)
@@ -90,11 +89,11 @@ public class CardManager : SingleTone<CardManager>
 
 
     //핸드의 카드를 정렬함
-    void HandAlignment()
+    public void HandAlignment()
     {
         List<PosRotSc> handCardPRS = new List<PosRotSc>();
 
-        handCardPRS = RoundAlignment(_handLeftEnd, _handRightEnd, _myCardInHand.Count, 0.5f, Vector3.one * _cardSize);
+        handCardPRS = Alignment(_handLeftEnd, _handRightEnd, _myCardInHand.Count, 0.5f, Vector3.one * _cardSize);
 
         var ItargetCard = _myCardInHand;
         for(int i =0; i<ItargetCard.Count; i++)
@@ -106,8 +105,8 @@ public class CardManager : SingleTone<CardManager>
         }
     }
 
-    //핸드의 카드를 둥글게 만...드는 건데 module 이슈로 적용이 안 됨
-    List<PosRotSc> RoundAlignment (Transform leftT, Transform rightT, int objCount, float height, Vector3 scale)
+    //핸드의 카드를 간격 정렬
+    List<PosRotSc> Alignment (Transform leftT, Transform rightT, int objCount, float height, Vector3 scale)
     {
         float[] objLerps = new float[objCount];
         List<PosRotSc> results = new List<PosRotSc> (objCount);
@@ -125,7 +124,7 @@ public class CardManager : SingleTone<CardManager>
                 break;
         }
 
-        //원의 방정식 적용
+        //차후 수정 필요 (원의 방정식 적용하는 것)
         for (int i = 0; i< objCount; i++)
         {
             var targetPos = Vector3.Lerp(leftT.position, rightT.position, objLerps[i]);
@@ -146,26 +145,21 @@ public class CardManager : SingleTone<CardManager>
 
     #region ETCFunction
 
-    //덱버튼 클릭하면 카드를 핸드로 뽑음
-    public void ClickDeck()
-    {
-        AddCardToHand();
-    }
 
     //커서 얹으면 커지고 올라옴
-    public void CardMouseEnter(Card card)
+    public void GetCardEnlarge(CardInfo card)
     {
         CardEnlargement(true, card);
     }
 
     //커서 안 얹으면 원래대로 돌아감
-    public void CardMouseExit(Card card)
+    public void GetCardSmall(CardInfo card)
     {
         CardEnlargement(false, card);
     }
 
     //카드 확대, 올리기 함수
-    void CardEnlargement(bool isEnlarge, Card card)
+    void CardEnlargement(bool isEnlarge, CardInfo card)
     {
         if (isEnlarge)
         {

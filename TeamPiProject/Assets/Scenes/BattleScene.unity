@@ -456,7 +456,6 @@ GameObject:
   - component: {fileID: 274856654}
   - component: {fileID: 274856653}
   - component: {fileID: 274856656}
-  - component: {fileID: 274856655}
   m_Layer: 0
   m_Name: test1(P)
   m_TagString: Untagged
@@ -529,25 +528,6 @@ Transform:
   m_Father: {fileID: 627763473}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &274856655
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 274856652}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3c5303bdc6b43f4a96c2c90021ce476, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _target: 1
-  _chars:
-  - {fileID: 274856655}
-  - {fileID: 1798022229}
-  - {fileID: 1296614944}
-  - {fileID: 303325528}
-  - {fileID: 1535937964}
 --- !u!61 &274856656
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -585,7 +565,6 @@ GameObject:
   - component: {fileID: 303325526}
   - component: {fileID: 303325527}
   - component: {fileID: 303325529}
-  - component: {fileID: 303325528}
   m_Layer: 0
   m_Name: test4(M)
   m_TagString: Untagged
@@ -658,25 +637,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &303325528
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 303325525}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3c5303bdc6b43f4a96c2c90021ce476, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _target: 4
-  _chars:
-  - {fileID: 274856655}
-  - {fileID: 1798022229}
-  - {fileID: 1296614944}
-  - {fileID: 303325528}
-  - {fileID: 1535937964}
 --- !u!61 &303325529
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -887,13 +847,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 400766998}
-  m_LocalRotation: {x: 0, y: 0, z: -0.13052624, w: 0.9914449}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 2.24, y: -3.15, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1826645201}
   m_RootOrder: 4
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -15}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &423288505
 GameObject:
   m_ObjectHideFlags: 0
@@ -1084,7 +1044,7 @@ MonoBehaviour:
   _itemSObject: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
   _cardPrefab: {fileID: 6553292111472164796, guid: d2047a5b472190e48a8c8e81c9f12eb7, type: 3}
   _cardSize: 1.8
-  _enLargeHeight: 0.69
+  _enLargeHeight: 1.02
   _enLargeSize: 3.5
   _cardSpawnPoint: {fileID: 783346775}
   _handLeftEnd: {fileID: 2076582880}
@@ -1102,7 +1062,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &581893906
 GameObject:
@@ -1189,7 +1149,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 534287240}
         m_TargetAssemblyTypeName: CardManager, Assembly-CSharp
-        m_MethodName: ClickDeck
+        m_MethodName: AddCardToHand
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1369,7 +1329,7 @@ RectTransform:
   - {fileID: 2126375153}
   - {fileID: 754080365}
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -1733,7 +1693,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 8344511802275823876, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: m_RootOrder
-      value: 6
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8344511802275823876, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1988,7 +1948,6 @@ GameObject:
   - component: {fileID: 1296614942}
   - component: {fileID: 1296614943}
   - component: {fileID: 1296614945}
-  - component: {fileID: 1296614944}
   m_Layer: 0
   m_Name: test3(P)
   m_TagString: Untagged
@@ -2061,25 +2020,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1296614944
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1296614941}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3c5303bdc6b43f4a96c2c90021ce476, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _target: 3
-  _chars:
-  - {fileID: 274856655}
-  - {fileID: 1798022229}
-  - {fileID: 1296614944}
-  - {fileID: 303325528}
-  - {fileID: 1535937964}
 --- !u!61 &1296614945
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2106,50 +2046,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.94, y: 2.0266666}
   m_EdgeRadius: 0
---- !u!1 &1334248650
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1334248652}
-  - component: {fileID: 1334248651}
-  m_Layer: 0
-  m_Name: TargetManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1334248651
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1334248650}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2bc315ec3ab391a4c87ba56837027e74, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _currentTarget: 0
---- !u!4 &1334248652
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1334248650}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 3
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1535937961
 GameObject:
   m_ObjectHideFlags: 0
@@ -2161,7 +2057,6 @@ GameObject:
   - component: {fileID: 1535937962}
   - component: {fileID: 1535937963}
   - component: {fileID: 1535937965}
-  - component: {fileID: 1535937964}
   m_Layer: 0
   m_Name: test5(M)
   m_TagString: Untagged
@@ -2234,25 +2129,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1535937964
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1535937961}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3c5303bdc6b43f4a96c2c90021ce476, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _target: 5
-  _chars:
-  - {fileID: 274856655}
-  - {fileID: 1798022229}
-  - {fileID: 1296614944}
-  - {fileID: 303325528}
-  - {fileID: 1535937964}
 --- !u!61 &1535937965
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2524,7 +2400,6 @@ GameObject:
   - component: {fileID: 1798022227}
   - component: {fileID: 1798022228}
   - component: {fileID: 1798022230}
-  - component: {fileID: 1798022229}
   m_Layer: 0
   m_Name: test2(P)
   m_TagString: Untagged
@@ -2597,25 +2472,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &1798022229
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1798022226}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a3c5303bdc6b43f4a96c2c90021ce476, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _target: 2
-  _chars:
-  - {fileID: 274856655}
-  - {fileID: 1798022229}
-  - {fileID: 1296614944}
-  - {fileID: 303325528}
-  - {fileID: 1535937964}
 --- !u!61 &1798022230
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2676,7 +2532,7 @@ Transform:
   - {fileID: 400766999}
   - {fileID: 783346775}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1912893991
 GameObject:
@@ -3023,13 +2879,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2076582879}
-  m_LocalRotation: {x: 0, y: 0, z: 0.13052616, w: 0.9914449}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.95, y: -3.15, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1826645201}
   m_RootOrder: 3
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 15}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2126375152
 GameObject:
   m_ObjectHideFlags: 0

@@ -3,8 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 using DG.Tweening;
+using System;
 
-public class Card : MonoBehaviour
+public class CardInfo : MonoBehaviour
 {
     [SerializeField] SpriteRenderer _cardBackground; //카드 배경
     [SerializeField] SpriteRenderer _characterImage; //카트 기타 이미지
@@ -14,6 +15,23 @@ public class Card : MonoBehaviour
     public CardItem _cardItem;
 
     public PosRotSc _originPosRotSc;
+
+    static bool _isCardUp = false;
+
+    void Update()
+    {
+        if (_isCardUp)
+        {
+            if (Input.GetMouseButtonDown(0))
+            {
+                //카드가 선택되어 올라가있을 때 다른곳 클릭하면 핸드 재정렬
+                CardManager._Instance.SetOriginOrderCM();
+                CardManager._Instance.HandAlignment();
+
+                _isCardUp = false;
+            }
+        }
+    }
 
     public void MakeCard(CardItem cardItem)
     {
@@ -25,18 +43,29 @@ public class Card : MonoBehaviour
         _descriptionTMP.text = _cardItem._description;
     }
 
+    #region MouseEvent
+
+    private void OnMouseUpAsButton()
+    {
+        _isCardUp = true;
+        CardManager._Instance.GetCardEnlarge(this);
+    }
+
     private void OnMouseEnter()
     {
-        CardManager._Instance.CardMouseEnter(this);
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
     }
 
     private void OnMouseExit()
     {
-        CardManager._Instance.CardMouseExit(this);
+        if (!_isCardUp)
+            CardManager._Instance.GetCardSmall(this);
     }
 
+    #endregion
 
-    //카드 뽑기, 드래그 등 부드러운 움직임을 위함
+    //카드 동작 부드러운 움직임을 위함
     public void MoveTransform(PosRotSc prs, bool useDotween, float dotweenTime = 0)
     {
         if(useDotween)

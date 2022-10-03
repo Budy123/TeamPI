@@ -75,6 +75,7 @@ public class CalculateDMG : MonoBehaviour
         BuffKind(_buffType);
     }
 
+
     //시간이 다한 버프, 디버프 파괴
     public void DeActivation()
     {
