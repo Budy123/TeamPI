@@ -197,7 +197,7 @@ public class PathFinder : MonoBehaviour
 
         Node neighbor = nodes[tx - (int)(correcValue * 0.5f), ty];*/
 
-        int moveCost = curNode._G + ((Mathf.Abs(pos._x) - curNode._pos._x) * 10); // 방향에 따른 이동 코스트 계산
+        int moveCost = curNode._G + (Mathf.Abs(Mathf.Abs(pos._x) - Mathf.Abs(curNode._pos._x)) * 10); // 방향에 따른 이동 코스트 계산
 
         if (neighbor._G > moveCost || !open.Contains(neighbor))
         {
