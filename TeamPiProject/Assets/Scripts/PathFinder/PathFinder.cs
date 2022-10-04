@@ -182,6 +182,21 @@ public class PathFinder : MonoBehaviour
             return;
 
         Node neighbor = nodes[calX, calY];
+        /*int posX = origin._x + pos._x;
+        int posY = origin._y + pos._y;
+
+        int differenceTO_y = posY - origin._y;                         // target - origin
+        int ty = tileCount + differenceTO_y;                           // target의 y인덱스
+        int tx = tileCount + (posX - (origin._x + differenceTO_y));    // target의 x인덱스
+        int correcValue = (posX - origin._x) - differenceTO_y;         // 보정 값
+
+        if (IsOutOfRange(_mapWidth, _mapHeight, origin + pos)               // 맵 바깥이거나
+            || !nodes[tx - (int)(correcValue * 0.5f), ty]._isPass           // 지나갈 수 없는 타일이거나
+            || close.Contains(nodes[tx - (int)(correcValue * 0.5f), ty]))   // 닫힌 리스트에 들어간 노드라면
+            return;
+
+        Node neighbor = nodes[tx - (int)(correcValue * 0.5f), ty];*/
+
         int moveCost = curNode._G + ((Mathf.Abs(pos._x) - curNode._pos._x) * 10); // 방향에 따른 이동 코스트 계산
 
         if (neighbor._G > moveCost || !open.Contains(neighbor))
@@ -198,12 +213,13 @@ public class PathFinder : MonoBehaviour
     {
         int wCount = width - ((pos._y > 0) ? pos._y : -pos._y); // Width - |y|. y값에 따른 너비
         int halfHeight = (int)(height * 0.5f); // 높이의 절반
-        int halfWidth = (int)Mathf.Ceil(wCount * 0.5f); // y값에 따른 너비의 절반
-        int xCorrec = 1 - (int)(wCount * 0.5f);
+        int upHalfWidth = (int)Mathf.Ceil(wCount * 0.5f); // y값에 따른 너비의 절반
+        int downHalfWidth = (int)Mathf.Floor(wCount * 0.5f); // y값에 따른 너비의 절반
+        int wCorrec = wCount - upHalfWidth;
 
         if (pos._y < -halfHeight || pos._y > halfHeight) // 지정된 높이를 넘어갔을 경우
             return true;
-        else if (pos._x + xCorrec < -halfWidth || pos._x + xCorrec > halfWidth) // y값에 따른 너비를 넘어갔을 경우
+        else if (pos._x < -(wCorrec + downHalfWidth) || pos._x > (wCorrec + downHalfWidth)) // y값에 따른 너비를 넘어갔을 경우
             return true;
         else // 범위 내에 있을 경우
             return false;
@@ -235,6 +251,7 @@ public class PathFinder : MonoBehaviour
 
         Pos spos = new Pos((int)_start.transform.position.x, (int)(_start.transform.position.y + _mapPos.y));
         Pos epos = new Pos((int)_end.transform.position.x, (int)(_end.transform.position.y + _mapPos.y));
+        _mapNodes = CalculateMovableRange(_start.transform.position, _maxRoadLenght);
         CalculatePath(_mapNodes, spos, epos);
     }
 

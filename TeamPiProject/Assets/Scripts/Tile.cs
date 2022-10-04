@@ -10,7 +10,7 @@ public class Tile : MonoBehaviour
     [SerializeField] private Color _defaultColor; // 기본 타일 색
     private Color _currentColor; // 현재 타일 색
     public GameObject _ObjectOnTile { get => _objectOnTile; set => _objectOnTile = value; }
-    private GameObject _objectOnTile; // 타일 위 오브젝트
+    [SerializeField] private GameObject _objectOnTile; // 타일 위 오브젝트
 
     // Status In Game
 
