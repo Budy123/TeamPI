@@ -444,16 +444,18 @@ MonoBehaviour:
   _characterImage: {fileID: 8221898461657554985}
   _nameTMP: {fileID: 7589780787975754541}
   _descriptionTMP: {fileID: 96285597238807230}
-  _methods:
-    m_PersistentCalls:
-      m_Calls: []
   _cardItem:
     _methods:
-      m_PersistentCalls:
-        m_Calls: []
+    - _tag: 
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
     _name: 
     _description: 
     _sprite: {fileID: 0}
+    _caster: 0
+    _cost: 0
+    _distance: 0
     _percentage: 0
   _originPosRotSc:
     _position: {x: 0, y: 0, z: 0}

@@ -970,9 +970,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _itemSObject: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
   _cardPrefab: {fileID: 6553292111472164796, guid: d2047a5b472190e48a8c8e81c9f12eb7, type: 3}
-  _cardSize: 1.8
-  _enLargeHeight: 1.02
-  _enLargeSize: 3.5
+  _cardSize: 2.8
+  _enLargeHeight: -3
+  _enLargeSize: 3.8
   _cardSpawnPoint: {fileID: 783346775}
   _handLeftEnd: {fileID: 2076582880}
   _handRightEnd: {fileID: 400766999}

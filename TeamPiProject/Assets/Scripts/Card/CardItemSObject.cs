@@ -20,7 +20,11 @@ public class CardItem
     public string _name; //ÀÌ¸§
     public string _description; //¼³¸í
     public Sprite _sprite; //ÀÌ¹ÌÁö
-    public float _percentage; //»ÌÈú È®·ü
+
+    public int _caster; //½ÃÀü Á÷¾÷
+    public int _cost; //apºñ¿ë
+    public int _distance; //»ç°Å¸® ¹üÀ§
+    public float _percentage = 1; //»ÌÈú È®·ü
 }
 
 [CreateAssetMenu(fileName = "CardItemSObject", menuName = "Scriptable Object/CardItemSObject")]

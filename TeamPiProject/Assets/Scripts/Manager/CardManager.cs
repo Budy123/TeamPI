@@ -8,10 +8,10 @@ public class CardManager : SingleTone<CardManager>
     [SerializeField] CardItemSObject _itemSObject;
     [SerializeField] GameObject _cardPrefab; //카드 프리팹 참조
 
-    [Range(0, 3)]
-    [SerializeField] float _cardSize = 1.8f; //카드 사이즈
+    [Range(0, 5)]
+    [SerializeField] float _cardSize = 3.0f; //카드 사이즈
     [SerializeField] float _enLargeHeight = -0.3f; //카드 확대 높이
-    [SerializeField] float _enLargeSize = 3.5f; //카드 확대 사이즈
+    [SerializeField] float _enLargeSize = 4.5f; //카드 확대 사이즈
 
     [SerializeField] Transform _cardSpawnPoint; //뽑힌 카드 생성 지점
     [SerializeField] Transform _handLeftEnd; //핸드 좌측 끝
@@ -185,7 +185,7 @@ public class CardManager : SingleTone<CardManager>
     {
         if (isEnlarge)
         {
-            Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, -_enLargeHeight, -10f);
+            Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, _enLargeHeight, -10f);
             card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), false);
         }
         else
