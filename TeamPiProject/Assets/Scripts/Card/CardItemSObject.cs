@@ -4,9 +4,18 @@ using UnityEngine;
 using UnityEngine.Events;
 
 [System.Serializable]
+public class CardUnityEvent
+{
+    public string _tag;
+    public UnityEvent _methods;
+
+}
+
+[System.Serializable]
 public class CardItem
 {
-    public UnityEvent _methods;
+    [Tooltip("가장 위에 있는 요소가 가장 나중에 실행됩니다.(Stack)")]
+    public List<CardUnityEvent> _methods;
 
     public string _name; //이름
     public string _description; //설명
