@@ -1,10 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 [System.Serializable]
 public class CardItem
 {
+    public UnityEvent _methods;
+
     public string _name; //이름
     public string _description; //설명
     public Sprite _sprite; //이미지

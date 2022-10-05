@@ -277,7 +277,7 @@ MonoBehaviour:
   Worrior_Card_1:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1215359264}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: CalculateDMG, Assembly-CSharp
         m_MethodName: CalHp
         m_Mode: 2
@@ -301,7 +301,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &234451630
 GameObject:
@@ -608,7 +608,7 @@ MonoBehaviour:
   _distanceForEndMove: 0
   _moveSpeed: 10
   testTrigger: 0
-  testTarget: {fileID: 0}
+  testTarget: {fileID: 1485332196}
   _maxShield: 3
   _currentShield: 3
   _statusUI: {fileID: 2022640162}
@@ -2157,49 +2157,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 975792396}
   m_CullTransparentMesh: 1
---- !u!1 &1215359263
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1215359265}
-  - component: {fileID: 1215359264}
-  m_Layer: 0
-  m_Name: CardMethodsManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1215359264
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1215359263}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f433b1739259704086c99183844471f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!4 &1215359265
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1215359263}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -76.28083, y: 699.5427, z: -22.36878}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 7
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1296614941
 GameObject:
   m_ObjectHideFlags: 0
@@ -2442,6 +2399,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1448399164}
   m_CullTransparentMesh: 1
+--- !u!1 &1485332196 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6802271561090982223, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
+  m_PrefabInstance: {fileID: 820891247}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1535937961
 GameObject:
   m_ObjectHideFlags: 0

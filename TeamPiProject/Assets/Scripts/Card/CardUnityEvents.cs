@@ -14,7 +14,7 @@ public class CardUnityEvents : MonoBehaviour
 
     public void test()
     {
-        Debug.Log("버튼 클릭");
+        Debug.Log("cue");
         Worrior_Card_1.Invoke();
     }
 }

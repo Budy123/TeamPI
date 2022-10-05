@@ -444,8 +444,11 @@ MonoBehaviour:
   _characterImage: {fileID: 8221898461657554985}
   _nameTMP: {fileID: 7589780787975754541}
   _descriptionTMP: {fileID: 96285597238807230}
+  _methods:
+    m_PersistentCalls:
+      m_Calls: []
   _cardItem:
-    _cardMethods:
+    _methods:
       m_PersistentCalls:
         m_Calls: []
     _name: 
@@ -527,8 +530,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6583766048393446520}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.0033333334, y: 0.11400001, z: 0}
-  m_LocalScale: {x: 0.34123334, y: 0.3396722, z: 0.60644996}
+  m_LocalPosition: {x: -0.004, y: -0.131, z: 0}
+  m_LocalScale: {x: 0.25684634, y: 0.25567126, z: 0.45647487}
   m_Children: []
   m_Father: {fileID: 6553292111472164798}
   m_RootOrder: 0
@@ -573,12 +576,12 @@ SpriteRenderer:
   m_SortingLayerID: 926437265
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -275323430709717272, guid: 634dc7c2748815b468c42c228e33ce7f, type: 3}
+  m_Sprite: {fileID: -275323430709717272, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.565, y: 1.48}
+  m_Size: {x: 2.0866666, y: 1.9733334}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

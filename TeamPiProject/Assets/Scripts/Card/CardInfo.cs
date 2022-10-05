@@ -1,9 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.Events;
+using System;
 using UnityEngine;
 using TMPro;
 using DG.Tweening;
-using System;
 
 public class CardInfo : MonoBehaviour
 {
@@ -11,6 +12,7 @@ public class CardInfo : MonoBehaviour
     [SerializeField] SpriteRenderer _characterImage; //카트 기타 이미지
     [SerializeField] TMP_Text _nameTMP; //이름
     [SerializeField] TMP_Text _descriptionTMP; //설명
+    public UnityEvent _methods; //기능 함수
 
     public CardItem _cardItem;
 
@@ -86,6 +88,7 @@ public class CardInfo : MonoBehaviour
         _characterImage.sprite = _cardItem._sprite;
         _nameTMP.text = _cardItem._name;
         _descriptionTMP.text = _cardItem._description;
+        _methods = _cardItem._methods;
     }
 
     //카드 동작 부드러운 움직임을 위함

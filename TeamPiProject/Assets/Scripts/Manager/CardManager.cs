@@ -33,6 +33,7 @@ public class CardManager : SingleTone<CardManager>
     {
         CardInfo card = _selectCard;
         var targetCard = _myCardInHand;
+        _selectCard._methods.Invoke();
 
         targetCard.Remove(card);
         card.transform.DOKill();
