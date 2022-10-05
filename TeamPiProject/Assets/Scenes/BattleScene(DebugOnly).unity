@@ -403,18 +403,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
   testTrigger: 0
   testTarget: {fileID: 0}
-  _eAttackable: 0
-  _originDamage: 20
   _maxShield: 0
   _currentShield: 0
   _statusUI: {fileID: 2022640162}
   _facecut: {fileID: 21300000, guid: 9a1e2b5310a940841a1dc556e2332322, type: 3}
-  _pAttackable: 0
 --- !u!114 &265915555
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1453,18 +1453,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
   testTrigger: 0
   testTarget: {fileID: 1370654879}
-  _eAttackable: 0
-  _originDamage: 20
   _maxShield: 0
   _currentShield: 0
   _statusUI: {fileID: 0}
   _facecut: {fileID: 0}
-  _pAttackable: 0
 --- !u!1 &673268895
 GameObject:
   m_ObjectHideFlags: 0
@@ -2682,63 +2682,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!1 &1217808380 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3293902346350819427, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
-  m_PrefabInstance: {fileID: 3293902344808194169}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1217808381
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1217808380}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2d35291f41bb2d147af1bed1b1c30d14, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _tileLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  _mapPos: {x: 0, y: -0.5, z: 0}
-  _mapWidth: 6
-  _mapHeight: 7
-  _finalList: []
-  _start: {fileID: 1439784000}
-  _end: {fileID: 945963631}
-  _tileRenderers:
-  - {fileID: 927976621}
-  - {fileID: 1418962703}
-  - {fileID: 1676789300}
-  - {fileID: 1617812206}
-  - {fileID: 333283046}
-  - {fileID: 307364393}
-  - {fileID: 1247389518}
-  - {fileID: 1370654882}
-  - {fileID: 907422007}
-  - {fileID: 2064084358}
-  - {fileID: 775448074}
-  - {fileID: 1154962887}
-  - {fileID: 360611}
-  - {fileID: 1315114672}
-  - {fileID: 547718287}
-  - {fileID: 1193398824}
-  - {fileID: 1619852031}
-  - {fileID: 228020815}
-  - {fileID: 1072434382}
-  - {fileID: 2007153011}
-  - {fileID: 352043525}
-  - {fileID: 1517771507}
-  - {fileID: 1253070112}
-  - {fileID: 1183649159}
-  - {fileID: 2022594293}
-  - {fileID: 1964420793}
-  - {fileID: 1581242049}
-  - {fileID: 1592894361}
-  - {fileID: 1976804839}
-  - {fileID: 846737197}
 --- !u!212 &1247389518 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 1914245939721369046, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -3815,18 +3758,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
   _yCorrectionValue: 0
   _distanceForEndMove: 0.001
   _moveSpeed: 5
   testTrigger: 0
   testTarget: {fileID: 1581242045}
-  _eAttackable: 0
-  _originDamage: 20
   _maxShield: 0
   _currentShield: 0
   _statusUI: {fileID: 397506014}
   _facecut: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
-  _pAttackable: 0
 --- !u!1 &1912893991
 GameObject:
   m_ObjectHideFlags: 0
@@ -4257,13 +4200,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
   _yCorrectionValue: 0.25
   _distanceForEndMove: 0.01
   _moveSpeed: 10
   testTrigger: 0
   testTarget: {fileID: 0}
-  _eAttackable: 0
-  _originDamage: 20
 --- !u!114 &2031780007
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4502,6 +4446,134 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _end
+      value: 
+      objectReference: {fileID: 945963631}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _start
+      value: 
+      objectReference: {fileID: 1439784000}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[0]
+      value: 
+      objectReference: {fileID: 927976621}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[1]
+      value: 
+      objectReference: {fileID: 1418962703}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[2]
+      value: 
+      objectReference: {fileID: 1676789300}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[3]
+      value: 
+      objectReference: {fileID: 1617812206}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[4]
+      value: 
+      objectReference: {fileID: 333283046}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[5]
+      value: 
+      objectReference: {fileID: 307364393}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[6]
+      value: 
+      objectReference: {fileID: 1247389518}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[7]
+      value: 
+      objectReference: {fileID: 1370654882}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[8]
+      value: 
+      objectReference: {fileID: 907422007}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[9]
+      value: 
+      objectReference: {fileID: 2064084358}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[10]
+      value: 
+      objectReference: {fileID: 775448074}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[11]
+      value: 
+      objectReference: {fileID: 1154962887}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[12]
+      value: 
+      objectReference: {fileID: 360611}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[13]
+      value: 
+      objectReference: {fileID: 1315114672}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[14]
+      value: 
+      objectReference: {fileID: 547718287}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[15]
+      value: 
+      objectReference: {fileID: 1193398824}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[16]
+      value: 
+      objectReference: {fileID: 1619852031}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[17]
+      value: 
+      objectReference: {fileID: 228020815}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[18]
+      value: 
+      objectReference: {fileID: 1072434382}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[19]
+      value: 
+      objectReference: {fileID: 2007153011}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[20]
+      value: 
+      objectReference: {fileID: 352043525}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[21]
+      value: 
+      objectReference: {fileID: 1517771507}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[22]
+      value: 
+      objectReference: {fileID: 1253070112}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[23]
+      value: 
+      objectReference: {fileID: 1183649159}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[24]
+      value: 
+      objectReference: {fileID: 2022594293}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[25]
+      value: 
+      objectReference: {fileID: 1964420793}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[26]
+      value: 
+      objectReference: {fileID: 1581242049}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[27]
+      value: 
+      objectReference: {fileID: 1592894361}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[28]
+      value: 
+      objectReference: {fileID: 1976804839}
+    - target: {fileID: 1217808381, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _tileRenderers.Array.data[29]
+      value: 
+      objectReference: {fileID: 846737197}
     - target: {fileID: 3293902346350819427, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
       propertyPath: m_Name
       value: Intertactor

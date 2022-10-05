@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3293902346350819429}
   - component: {fileID: 3293902346350819426}
   - component: {fileID: 867467233}
+  - component: {fileID: 1217808381}
   m_Layer: 0
   m_Name: Intertactor
   m_TagString: Untagged
@@ -78,3 +79,55 @@ MonoBehaviour:
           m_CallState: 2
   rayLength: 9.75
   _selectedTargets: []
+--- !u!114 &1217808381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3293902346350819427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d35291f41bb2d147af1bed1b1c30d14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _tileLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  _mapPos: {x: 0, y: -0.5, z: 0}
+  _mapWidth: 6
+  _mapHeight: 7
+  _finalList: []
+  _start: {fileID: 0}
+  _end: {fileID: 0}
+  _tileRenderers:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
