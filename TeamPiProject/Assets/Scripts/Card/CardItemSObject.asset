@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardItemSObject
   items:
   - _methods: []
-    _name: 
-    _description: 
+    _name: test
+    _description: test
     _sprite: {fileID: 0}
-    _percentage: 0
+    _percentage: 1
   - _methods: []
     _name: 
     _description: 

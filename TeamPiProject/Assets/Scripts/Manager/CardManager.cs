@@ -29,7 +29,7 @@ public class CardManager : SingleTone<CardManager>
     }
 
 
-    public void Test()
+    public void DoCard()
     {
         CardInfo card = _selectCard;
         var targetCard = _myCardInHand;
@@ -40,13 +40,6 @@ public class CardManager : SingleTone<CardManager>
         DestroyImmediate(card.gameObject);
         HandAlignment();
     }
-
-
-
-
-
-
-
 
     void SuffleCardInDeck()
     {
@@ -89,14 +82,19 @@ public class CardManager : SingleTone<CardManager>
     //카드를 핸드 리스트에 집어넣고, 핸드에 정렬함
     void AddCardToHand()
     {
-        var cardObject = Instantiate(_cardPrefab, _cardSpawnPoint.position, Static.QI);
-        var card = cardObject.GetComponent<CardInfo>();
-        card.MakeCard(DecForHand());
-        _myCardInHand.Add(card);
+        if (DataController._Instance.ComsumeAP())
+        {
+            var cardObject = Instantiate(_cardPrefab, _cardSpawnPoint.position, Static.QI);
+            var card = cardObject.GetComponent<CardInfo>();
+            card.MakeCard(DecForHand());
+            _myCardInHand.Add(card);
 
-        SetOriginOrderCM();
+            SetOriginOrderCM();
 
-        HandAlignment();
+            HandAlignment();
+        }
+        else
+            Debug.Log("No AP - Add card to hand");
     }
 
     //카드 객체마다 sorting order in layer를 TMPOrderInLayer._howManyMulOrder만큼 띄워 정렬함

@@ -85,4 +85,8 @@ public class PlayerInteractor : MonoBehaviour
             PlayMethodBasedTag();
         }
     }
+
+
+
+
 }

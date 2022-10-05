@@ -32,4 +32,4 @@ MonoBehaviour:
   toAnimation: []
   duration: []
   defaultMix: 0.2
-  controller: {fileID: 0}
+  controller: {fileID: 9100000, guid: 0911de2d737dad14597aa1a5e33e4a76, type: 2}

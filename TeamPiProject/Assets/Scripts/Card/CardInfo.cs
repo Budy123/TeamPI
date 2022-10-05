@@ -39,7 +39,7 @@ public class CardInfo : MonoBehaviour
 
                 else if (_isMouseOnCard && _isCardSecondClick)
                 {
-                    CardManager._Instance.Test();
+                    CardManager._Instance.DoCard();
                     _isCardUp = false;
                     _isCardSecondClick = false;
                 }

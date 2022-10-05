@@ -43,6 +43,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2aae3de72119d14c8b25500d6921bbc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _currentAP: 0
-  _maxAP: 0
+  _currentAP: 10
+  _maxAP: 10
   _apUI: {fileID: 0}
