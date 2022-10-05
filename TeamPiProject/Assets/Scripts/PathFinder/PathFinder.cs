@@ -58,7 +58,7 @@ public class PathFinder : MonoBehaviour
     //------------------¸Þ¼Òµå--------------------//
     private void Start()
     {
-        _mapNodes = CalculateMovableRange(_start.transform.position, _maxRoadLenght);
+        //_mapNodes = CalculateMovableRange(_start.transform.position, _maxRoadLenght);
         _finalList = new List<Node>();
     }
 
@@ -229,7 +229,7 @@ public class PathFinder : MonoBehaviour
 
     private void Update()
     {
-        for (int i = 0; i < _tileRenderers.Length; i++)
+/*        for (int i = 0; i < _tileRenderers.Length; i++)
         {
             _tileRenderers[i].color = Color.white;
         }
@@ -247,7 +247,7 @@ public class PathFinder : MonoBehaviour
                         m[i, j]._obj.GetComponent<SpriteRenderer>().color = Color.red;
                 }
             }
-        }
+        }*/
 
         //Pos spos = new Pos((int)_start.transform.position.x, (int)(_start.transform.position.y + _mapPos.y));
         //Pos epos = new Pos((int)_end.transform.position.x, (int)(_end.transform.position.y + _mapPos.y));
