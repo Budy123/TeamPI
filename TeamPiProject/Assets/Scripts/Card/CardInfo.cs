@@ -12,7 +12,8 @@ public class CardInfo : MonoBehaviour
     [SerializeField] SpriteRenderer _characterImage; //카트 기타 이미지
     [SerializeField] TMP_Text _nameTMP; //이름
     [SerializeField] TMP_Text _descriptionTMP; //설명
-    public UnityEvent _methods; //기능 함수
+
+    public Stack<CardUnityEvent> _methods; //기능 함수
 
     public CardItem _cardItem;
 
@@ -88,7 +89,18 @@ public class CardInfo : MonoBehaviour
         _characterImage.sprite = _cardItem._sprite;
         _nameTMP.text = _cardItem._name;
         _descriptionTMP.text = _cardItem._description;
-        _methods = _cardItem._methods;
+        _methods = ListToStack(_cardItem._methods);
+    }
+
+
+    //리스트 스택 변환
+    public Stack<CardUnityEvent> ListToStack(List<CardUnityEvent> list)
+    {
+        Stack<CardUnityEvent> stack = new Stack<CardUnityEvent>();
+
+        for (int i = 0; i < list.Count; i++)
+            stack.Push(list[i]);
+        return stack;
     }
 
     //카드 동작 부드러운 움직임을 위함
