@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5022716676853652948}
   - component: {fileID: 7841572796214049849}
   - component: {fileID: 96285597238807230}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Description(TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -181,7 +181,7 @@ GameObject:
   - component: {fileID: 2763060877962354032}
   - component: {fileID: 5573608422781320317}
   - component: {fileID: 7589780787975754541}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Name (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -353,9 +353,9 @@ GameObject:
   - component: {fileID: 6553292111472164792}
   - component: {fileID: 6553292111472164799}
   - component: {fileID: 6894568848858377364}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Card_Prototype
-  m_TagString: Untagged
+  m_TagString: Card
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -444,13 +444,12 @@ MonoBehaviour:
   _characterImage: {fileID: 8221898461657554985}
   _nameTMP: {fileID: 7589780787975754541}
   _descriptionTMP: {fileID: 96285597238807230}
-  _methods:
-    m_PersistentCalls:
-      m_Calls: []
   _cardItem:
     _methods:
-      m_PersistentCalls:
-        m_Calls: []
+    - _tag: 
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
     _name: 
     _description: 
     _sprite: {fileID: 0}
@@ -515,7 +514,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3359162926631761629}
   - component: {fileID: 8221898461657554985}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}

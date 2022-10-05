@@ -13,7 +13,7 @@ public class CardInfo : MonoBehaviour
     [SerializeField] TMP_Text _nameTMP; //이름
     [SerializeField] TMP_Text _descriptionTMP; //설명
 
-    public Stack<CardUnityEvent> _methods; //기능 함수
+    public Stack<TagUEvent> _methods; //기능 함수
 
     public CardItem _cardItem;
 
@@ -47,34 +47,34 @@ public class CardInfo : MonoBehaviour
         }
     }
 
-    #region MouseEvent
+    //#region MouseEvent
 
-    private void OnMouseUpAsButton()
-    {
-        _isCardUp = true;
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-        else if (_isCardUp)
-            _isCardSecondClick = true;
-    }
+    //private void OnMouseUpAsButton()
+    //{
+    //    _isCardUp = true;
+    //    if (!_isCardUp)
+    //        CardManager._Instance.GetCardEnlarge(this);
+    //    else if (_isCardUp)
+    //        _isCardSecondClick = true;
+    //}
 
-    private void OnMouseEnter()
-    {
-        _isMouseOnCard = true;
+    //private void OnMouseEnter()
+    //{
+    //    _isMouseOnCard = true;
 
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-    }
+    //    if (!_isCardUp)
+    //        CardManager._Instance.GetCardEnlarge(this);
+    //}
 
-    private void OnMouseExit()
-    {
-        _isMouseOnCard = false;
+    //private void OnMouseExit()
+    //{
+    //    _isMouseOnCard = false;
 
-        if (!_isCardUp)
-            CardManager._Instance.GetCardSmall(this);
-    }
+    //    if (!_isCardUp)
+    //        CardManager._Instance.GetCardSmall(this);
+    //}
 
-    #endregion
+    //#endregion
 
 
 
@@ -89,11 +89,11 @@ public class CardInfo : MonoBehaviour
         _characterImage.sprite = _cardItem._sprite;
         _nameTMP.text = _cardItem._name;
         _descriptionTMP.text = _cardItem._description;
-        _methods = ListToStack(_cardItem._methods);
+        //_methods = ListToStack(_cardItem._methods);
     }
 
 
-    //리스트 스택 변환
+    /*//리스트 스택 변환
     public Stack<CardUnityEvent> ListToStack(List<CardUnityEvent> list)
     {
         Stack<CardUnityEvent> stack = new Stack<CardUnityEvent>();
@@ -101,7 +101,7 @@ public class CardInfo : MonoBehaviour
         for (int i = 0; i < list.Count; i++)
             stack.Push(list[i]);
         return stack;
-    }
+    }*/
 
     //카드 동작 부드러운 움직임을 위함
     public void MoveTransform(PosRotSc prs, bool useDotween, float dotweenTime = 0)
