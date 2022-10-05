@@ -229,7 +229,7 @@ public class PathFinder : MonoBehaviour
 
     private void Update()
     {
-        /*for (int i = 0; i < _tileRenderers.Length; i++)
+        for (int i = 0; i < _tileRenderers.Length; i++)
         {
             _tileRenderers[i].color = Color.white;
         }
@@ -238,21 +238,21 @@ public class PathFinder : MonoBehaviour
         RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 10, _tileLayer);
         if (hit.collider != null)
         {
-            Node[,] m = CalculateMovableRange(hit.transform.position, 4);
+            Node[,] m = CalculateMovableRange(hit.transform.position, 2);
             for (int i = 0; i < m.GetLength(0); i++)
             {
                 for (int j = 0; j < m.GetLength(1); j++)
                 {
-                    if (m[i, j] != null)
+                    if (m[i, j] != null && m[i, j]._isPass)
                         m[i, j]._obj.GetComponent<SpriteRenderer>().color = Color.red;
                 }
             }
-        }*/
+        }
 
-        Pos spos = new Pos((int)_start.transform.position.x, (int)(_start.transform.position.y + _mapPos.y));
-        Pos epos = new Pos((int)_end.transform.position.x, (int)(_end.transform.position.y + _mapPos.y));
-        _mapNodes = CalculateMovableRange(_start.transform.position, _maxRoadLenght);
-        CalculatePath(_mapNodes, spos, epos);
+        //Pos spos = new Pos((int)_start.transform.position.x, (int)(_start.transform.position.y + _mapPos.y));
+        //Pos epos = new Pos((int)_end.transform.position.x, (int)(_end.transform.position.y + _mapPos.y));
+        //_mapNodes = CalculateMovableRange(_start.transform.position, _maxRoadLenght);
+        //CalculatePath(_mapNodes, spos, epos);
     }
 
     private void OnDrawGizmos()
