@@ -10,16 +10,14 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private TagUEvent[] _eventsByTag;
     [SerializeField, Range(0, float.MaxValue)] private float _rayLength;
 
-    //
     private bool _isCardMethod; // 카드 기능을 발현하는 중인지, 일반 기능(이동)을 구현하는 중인지
     private List<GameObject> _selectedTargets; // 선택된 타겟들
+    private GameObject _hoverObj;
+
+    // 카드 관련
     private CardInfo _curCardData;
     private TagUEvent _curCardEvent;
     private Stack<TagUEvent> _curCardEventStack;
-
-    // 카드 관련
-    private bool _isCardUp = false;
-    private bool _isMouseOnCard = false;
 
     #region UnityEventMethod
     // 유니티 이벤트 함수
@@ -30,9 +28,30 @@ public class PlayerInteraction : MonoBehaviour
 
     private void Update()
     {
+        RaycastHit2D hit;
+        bool isCollision = CheckMousePointEnter(out hit);
         if (Input.GetMouseButtonDown(0))
         {
-            PlayMethodBasedTag();
+            PlayMethodBasedTag(hit, isCollision);
+        }
+        else
+        {
+            if (isCollision)
+            {
+                if (hit.transform.gameObject != _hoverObj)
+                {
+                    OnHoverExit();
+                    OnHoverEnter(hit);
+                }
+            }
+            else
+            {
+                if (_hoverObj != null)
+                {
+                    OnHoverExit();
+                    _hoverObj = null;
+                }
+            }
         }
     }
     #endregion
@@ -48,64 +67,60 @@ public class PlayerInteraction : MonoBehaviour
         //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
         CardManager._Instance.SetOriginOrderCM();
         CardManager._Instance.HandAlignment();
-        _isCardUp = false;
         _isCardMethod = false;
         _selectedTargets.Clear();
     }
 
-    public void SelectCard()
+    public void SelectCard() // 카드 사용 테스트용 임시 함수
     {
         Debug.Log("ddd");
-
-        if (_isMouseOnCard)
-        {
-            CardManager._Instance.DoCard();
-            _isCardUp = false;
-        }
     }
     #endregion
 
     #region Interaction
     // 상호작용
     // 태그에 기반해 유니티 이벤트 실행
-    private void PlayMethodBasedTag()
+    private void PlayMethodBasedTag(RaycastHit2D hit, bool isCollision)
     {
-        RaycastHit2D hit;
-        if (CheckMousePointEnter(out hit)) // 충돌 체크
+        
+        if (isCollision) // 충돌 체크
         {
             string hitTag = hit.transform.tag;
 
             _selectedTargets.Add(hit.collider.gameObject); // 타겟에 충돌체 추가
 
-            if(hitTag != "Card" && _isCardMethod)
-            {
-                CardRearrangement(); // 카드 재정렬
-                return;
-            }
-            
-
             if (_isCardMethod) // 카드 동작
             {
-                if(_curCardEventStack == null)
+                if (_curCardEventStack == null) // 스택이 비어있을 경우 할당(= 카드가 이제 막 시작 작동했을 경우)
                     _curCardEventStack = new Stack<TagUEvent>(_curCardData._methods);
 
                 _curCardEvent = _curCardEventStack.Pop();
 
-                if (_curCardEvent._tag == hitTag)
-                    _curCardEvent._methods.Invoke();
+                if (_curCardEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
+                {
+                    _curCardEvent._methods.Invoke(); // 이벤트 실행
+
+                    if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+                    {
+                        // 초기화 코드
+                        _isCardMethod = false;
+                        _curCardEvent = null;
+                        _curCardData = null;
+                        _curCardEventStack = null;
+                        CardManager._Instance.DoCard(); // 카드 삭제
+                        _selectedTargets.Clear();
+                    }
+                }
                 else
                 {
-                    _curCardEventStack.Push(_curCardEvent);
+                    _curCardEventStack.Push(_curCardEvent); // 다시 스택에 넣어줌
                     _curCardEvent = null;
-                }
 
-                if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
-                {
-                    // 초기화 코드
-                    _isCardMethod = false;
-                    _curCardEvent = null;
-                    _curCardData = null;
-                    _curCardEventStack = null;
+                    if (hitTag != "Card") // 카드 이외의 오브젝트를 클릭했을 때
+                    {
+                        CardRearrangement(); // 카드 재정렬
+                        return;
+                    }
                 }
 
                 return;
@@ -124,8 +139,6 @@ public class PlayerInteraction : MonoBehaviour
                     }
                 }
             }
-
-            Debug.Log("같은 태그 없음");
         }
         else
         {
@@ -135,6 +148,7 @@ public class PlayerInteraction : MonoBehaviour
         _selectedTargets.Clear(); // 같은 태그 없을 경우 클리어
     }
 
+    // 마우스 포인터가 현재 위치에서 콜라이더와 충돌했는지 검사
     private bool CheckMousePointEnter(out RaycastHit2D hit)
     {
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
@@ -142,9 +156,38 @@ public class PlayerInteraction : MonoBehaviour
 
         return hit.collider != null;
     }
+
+    private void OnHoverEnter(RaycastHit2D hit)
+    {
+        string hitTag = hit.transform.tag;
+        _hoverObj = hit.transform.gameObject;
+
+        switch (hitTag)
+        {
+            case "Card":
+                CardInfo info = _hoverObj.GetComponent<CardInfo>();
+                CardManager._Instance.GetCardEnlarge(info);
+                break;
+        }
+    }
+
+    private void OnHoverExit()
+    {
+        if (_hoverObj == null) return;
+
+        switch (_hoverObj.tag)
+        {
+            case "Card":
+                CardInfo info = _hoverObj.GetComponent<CardInfo>();
+                CardManager._Instance.GetCardSmall(info);
+                break;
+        }
+    }
     #endregion
 
     #region InteractMethod
+
+    // 캐릭터 이동 처리
     public void MoveCharacter()
     {
         if (!_selectedTargets[0].CompareTag("Character")) // 캐릭터가 선택된 경우가 아니면 클리어
@@ -163,47 +206,13 @@ public class PlayerInteraction : MonoBehaviour
         }
     }
 
+    // 카드가 눌렸을 경우 처리
     public void SetCardState()
     {
-        if (!_isCardUp)
-        {
-            _curCardData = _selectedTargets[0].GetComponent<CardInfo>();
-            CardManager._Instance.GetCardEnlarge(_curCardData);
-            _isCardMethod = true;
-        }
+        _curCardData = _selectedTargets[0].GetComponent<CardInfo>();
+        CardManager._Instance.GetCardEnlarge(_curCardData);
+        _isCardMethod = true;
     }
     #endregion
-
-
-
-    #region MouseEvent
-
-
-    //private void OnMouseUpAsButton()
-    //{
-    //    _isCardUp = true;
-    //    if (!_isCardUp && _selectedTargets[0].tag == "Card")
-    //        CardManager._Instance.GetCardEnlarge(_selectedTargets[0].GetComponent<CardInfo>());
-    //}
-
-    //private void OnMouseEnter()
-    //{
-    //    _isMouseOnCard = true;
-
-    //    if (!_isCardUp && _selectedTargets[0].tag == "Card")
-    //        CardManager._Instance.GetCardEnlarge(_selectedTargets[0].GetComponent<CardInfo>());
-    //}
-
-    //private void OnMouseExit()
-    //{
-    //    _isMouseOnCard = false;
-
-    //    if (!_isCardUp && _selectedTargets[0].tag == "Card")
-    //        CardManager._Instance.GetCardSmall(_selectedTargets[0].GetComponent<CardInfo>());
-    //}
-
-    #endregion
-
-
 }
 

@@ -47,38 +47,34 @@ public class CardInfo : MonoBehaviour
         }
     }
 
-    //#region MouseEvent
-
-    //private void OnMouseUpAsButton()
-    //{
-    //    _isCardUp = true;
-    //    if (!_isCardUp)
-    //        CardManager._Instance.GetCardEnlarge(this);
-    //    else if (_isCardUp)
-    //        _isCardSecondClick = true;
-    //}
-
-    //private void OnMouseEnter()
-    //{
-    //    _isMouseOnCard = true;
-
-    //    if (!_isCardUp)
-    //        CardManager._Instance.GetCardEnlarge(this);
-    //}
-
-    //private void OnMouseExit()
-    //{
-    //    _isMouseOnCard = false;
-
-    //    if (!_isCardUp)
-    //        CardManager._Instance.GetCardSmall(this);
-    //}
-
-    //#endregion
-
-
-
-
+    #region MouseEvent
+    
+    /*private void OnMouseUpAsButton()
+    {
+        _isCardUp = true;
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
+        else if (_isCardUp)
+            _isCardSecondClick = true;
+    }*/
+    
+   /* private void OnMouseEnter()
+    {
+        _isMouseOnCard = true;
+    
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
+    }
+    
+    private void OnMouseExit()
+    {
+        _isMouseOnCard = false;
+    
+        if (!_isCardUp)
+            CardManager._Instance.GetCardSmall(this);
+    }*/
+    
+    #endregion
 
 
     public void MakeCard(CardItem cardItem)
