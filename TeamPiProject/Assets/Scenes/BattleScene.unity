@@ -788,7 +788,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 519420028}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.75, z: -1000}
+  m_LocalPosition: {x: 0, y: 0.75, z: -15}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
@@ -807,9 +807,11 @@ GameObject:
   - component: {fileID: 532559932}
   - component: {fileID: 532559931}
   - component: {fileID: 532559930}
-  m_Layer: 0
+  - component: {fileID: 532559936}
+  - component: {fileID: 532559935}
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (SD_archer)
-  m_TagString: Untagged
+  m_TagString: Character
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -939,6 +941,58 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &532559935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532559929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d5e8e7f6cee03b43b63f917f509a33d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _maxHp: 70
+  _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
+  _yCorrectionValue: 0
+  _distanceForEndMove: 0
+  _moveSpeed: 10
+  testTrigger: 0
+  testTarget: {fileID: 0}
+  _maxShield: 0
+  _currentShield: 0
+  _statusUI: {fileID: 0}
+  _facecut: {fileID: 0}
+--- !u!61 &532559936
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532559929}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0.042112827, y: 0.7560649}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.0002588, y: 1.5553404}
+  m_EdgeRadius: 0
 --- !u!1 &534287239
 GameObject:
   m_ObjectHideFlags: 0
@@ -998,6 +1052,46 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _rayLength
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._tag
+      value: Card
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1614238113}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetCardState
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PlayerInteraction, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+      propertyPath: _eventsByTag.Array.data[2]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 3293902346350819427, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
       propertyPath: m_Name
       value: Intertactor
@@ -2258,9 +2352,12 @@ GameObject:
   - component: {fileID: 1557429017}
   - component: {fileID: 1557429016}
   - component: {fileID: 1557429015}
-  m_Layer: 0
+  - component: {fileID: 1557429020}
+  - component: {fileID: 1557429022}
+  - component: {fileID: 1557429021}
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (SD_knight)
-  m_TagString: Untagged
+  m_TagString: Character
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -2392,6 +2489,84 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &1557429020
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557429014}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.21892774, y: 0.6804401}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.7729151, y: 1.8424009}
+  m_EdgeRadius: 0
+--- !u!114 &1557429021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557429014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d5e8e7f6cee03b43b63f917f509a33d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _maxHp: 70
+  _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
+  _yCorrectionValue: 0
+  _distanceForEndMove: 0
+  _moveSpeed: 10
+  testTrigger: 0
+  testTarget: {fileID: 0}
+  _maxShield: 0
+  _currentShield: 0
+  _statusUI: {fileID: 0}
+  _facecut: {fileID: 0}
+--- !u!61 &1557429022
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557429014}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: -0.21892774, y: 0.6804401}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.7729151, y: 1.8424009}
+  m_EdgeRadius: 0
 --- !u!1 &1593514490
 GameObject:
   m_ObjectHideFlags: 0
@@ -2485,6 +2660,17 @@ MonoBehaviour:
   _headerText: 'AP '
   _numberText: {fileID: 743875486}
   _tailText: 
+--- !u!114 &1614238113 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
+  m_PrefabInstance: {fileID: 540295905}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 150509dab6005bf41b8b970825a50b53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1663814549
 GameObject:
   m_ObjectHideFlags: 0
@@ -2916,9 +3102,11 @@ GameObject:
   - component: {fileID: 1954319048}
   - component: {fileID: 1954319047}
   - component: {fileID: 1954319046}
-  m_Layer: 0
+  - component: {fileID: 1954319052}
+  - component: {fileID: 1954319051}
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (SD_shaman)
-  m_TagString: Untagged
+  m_TagString: Character
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3046,6 +3234,58 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1954319051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1954319045}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d5e8e7f6cee03b43b63f917f509a33d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _maxHp: 70
+  _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
+  _yCorrectionValue: 0
+  _distanceForEndMove: 0
+  _moveSpeed: 10
+  testTrigger: 0
+  testTarget: {fileID: 0}
+  _maxShield: 0
+  _currentShield: 0
+  _statusUI: {fileID: 0}
+  _facecut: {fileID: 0}
+--- !u!61 &1954319052
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1954319045}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0.017408073, y: 0.9112872}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.4878396, y: 1.651859}
+  m_EdgeRadius: 0
 --- !u!1001 &1959034261
 PrefabInstance:
   m_ObjectHideFlags: 0

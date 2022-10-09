@@ -13,7 +13,7 @@ public class CardInfo : MonoBehaviour
     [SerializeField] TMP_Text _nameTMP; //이름
     [SerializeField] TMP_Text _descriptionTMP; //설명
 
-    public Stack<CardUnityEvent> _methods; //기능 함수
+    public Stack<TagUEvent> _methods; //기능 함수
 
     public CardItem _cardItem;
 
@@ -48,37 +48,33 @@ public class CardInfo : MonoBehaviour
     }
 
     #region MouseEvent
-
-    private void OnMouseUpAsButton()
+    
+    /*private void OnMouseUpAsButton()
     {
         _isCardUp = true;
         if (!_isCardUp)
             CardManager._Instance.GetCardEnlarge(this);
         else if (_isCardUp)
             _isCardSecondClick = true;
-    }
-
-    private void OnMouseEnter()
+    }*/
+    
+   /* private void OnMouseEnter()
     {
         _isMouseOnCard = true;
-
+    
         if (!_isCardUp)
             CardManager._Instance.GetCardEnlarge(this);
     }
-
+    
     private void OnMouseExit()
     {
         _isMouseOnCard = false;
-
+    
         if (!_isCardUp)
             CardManager._Instance.GetCardSmall(this);
-    }
-
+    }*/
+    
     #endregion
-
-
-
-
 
 
     public void MakeCard(CardItem cardItem)
@@ -94,9 +90,9 @@ public class CardInfo : MonoBehaviour
 
 
     //리스트 스택 변환
-    public Stack<CardUnityEvent> ListToStack(List<CardUnityEvent> list)
+    public Stack<TagUEvent> ListToStack(List<TagUEvent> list)
     {
-        Stack<CardUnityEvent> stack = new Stack<CardUnityEvent>();
+        Stack<TagUEvent> stack = new Stack<TagUEvent>();
 
         for (int i = 0; i < list.Count; i++)
             stack.Push(list[i]);

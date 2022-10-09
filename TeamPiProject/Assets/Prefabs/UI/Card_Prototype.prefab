@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5022716676853652948}
   - component: {fileID: 7841572796214049849}
   - component: {fileID: 96285597238807230}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Description(TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -181,7 +181,7 @@ GameObject:
   - component: {fileID: 2763060877962354032}
   - component: {fileID: 5573608422781320317}
   - component: {fileID: 7589780787975754541}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Name (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -353,9 +353,10 @@ GameObject:
   - component: {fileID: 6553292111472164792}
   - component: {fileID: 6553292111472164799}
   - component: {fileID: 6894568848858377364}
-  m_Layer: 0
+  - component: {fileID: -5969800031452089664}
+  m_Layer: 3
   m_Name: Card_Prototype
-  m_TagString: Untagged
+  m_TagString: Card
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -507,6 +508,51 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.37497187, y: 1.7399484}
   m_EdgeRadius: 0
+--- !u!114 &-5969800031452089664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6553292111472164796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0b148fe25e99eb48b9724523833bab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Delegates:
+  - eventID: 0
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5058138293620888428, guid: 14627f61823f2d644a48bf1edc4274cb, type: 3}
+          m_TargetAssemblyTypeName: CardManager, Assembly-CSharp
+          m_MethodName: GetCardEnlarge
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 6553292111472164792}
+            m_ObjectArgumentAssemblyTypeName: CardInfo, Assembly-CSharp
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - eventID: 1
+    callback:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5058138293620888428, guid: 14627f61823f2d644a48bf1edc4274cb, type: 3}
+          m_TargetAssemblyTypeName: CardManager, Assembly-CSharp
+          m_MethodName: GetCardSmall
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 6553292111472164792}
+            m_ObjectArgumentAssemblyTypeName: CardInfo, Assembly-CSharp
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!1 &6583766048393446520
 GameObject:
   m_ObjectHideFlags: 0
@@ -517,7 +563,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3359162926631761629}
   - component: {fileID: 8221898461657554985}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
