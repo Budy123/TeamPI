@@ -18,6 +18,7 @@ public class PlayerInteraction : MonoBehaviour
     private CardInfo _curCardData;
     private TagUEvent _curCardEvent;
     private Stack<TagUEvent> _curCardEventStack;
+    private bool _cardIsUp;
 
     #region UnityEventMethod
     // 유니티 이벤트 함수
@@ -92,7 +93,9 @@ public class PlayerInteraction : MonoBehaviour
             if (_isCardMethod) // 카드 동작
             {
                 if (_curCardEventStack == null) // 스택이 비어있을 경우 할당(= 카드가 이제 막 시작 작동했을 경우)
+                {
                     _curCardEventStack = new Stack<TagUEvent>(_curCardData._methods);
+                }  
 
                 _curCardEvent = _curCardEventStack.Pop();
 
@@ -103,12 +106,8 @@ public class PlayerInteraction : MonoBehaviour
                     if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
                     {
                         // 초기화 코드
-                        _isCardMethod = false;
-                        _curCardEvent = null;
-                        _curCardData = null;
-                        _curCardEventStack = null;
+                        ResetInteraction();
                         CardManager._Instance.DoCard(); // 카드 삭제
-                        _selectedTargets.Clear();
                     }
                 }
                 else
@@ -145,7 +144,7 @@ public class PlayerInteraction : MonoBehaviour
             CardRearrangement();
         }
 
-        _selectedTargets.Clear(); // 같은 태그 없을 경우 클리어
+        ResetInteraction(); // 같은 태그 없을 경우 클리어
     }
 
     // 마우스 포인터가 현재 위치에서 콜라이더와 충돌했는지 검사
@@ -167,6 +166,7 @@ public class PlayerInteraction : MonoBehaviour
             case "Card":
                 CardInfo info = _hoverObj.GetComponent<CardInfo>();
                 CardManager._Instance.GetCardEnlarge(info);
+                _cardIsUp = true;
                 break;
         }
     }
@@ -178,10 +178,25 @@ public class PlayerInteraction : MonoBehaviour
         switch (_hoverObj.tag)
         {
             case "Card":
-                CardInfo info = _hoverObj.GetComponent<CardInfo>();
-                CardManager._Instance.GetCardSmall(info);
+                if (!_cardIsUp)
+                {
+                    CardInfo info = _hoverObj.GetComponent<CardInfo>();
+                    CardManager._Instance.GetCardSmall(info);
+                }
+                    
                 break;
         }
+    }
+
+    // 입력 리셋
+    private void ResetInteraction()
+    {
+        _isCardMethod = false;
+        _curCardEvent = null;
+        _curCardData = null;
+        _curCardEventStack = null;
+        _selectedTargets.Clear();
+        PathFinder._Instance.DrawTileDeafult();
     }
     #endregion
 
@@ -193,16 +208,43 @@ public class PlayerInteraction : MonoBehaviour
         if (!_selectedTargets[0].CompareTag("Character")) // 캐릭터가 선택된 경우가 아니면 클리어
             _selectedTargets.Clear();
 
+        if(_selectedTargets.Count == 1)
+        {
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
+            PathFinder._Instance.DrawRange(nodes, Color.red, 2);
+        }
+
         if(_selectedTargets.Count == 2) // 딱 타겟이 둘일 때만
         {
-            Character mover = _selectedTargets[0].GetComponent<Character>();
-            if (DataController._Instance.ComsumeAP()) // AP 소모 후 사용 했는지 여부
-            {
-                mover.RegistTargetForMoving(_selectedTargets[1].gameObject); // AP 소모 완료 이후 움직임
-            }
-            else { Debug.Log("AP 없음"); }
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 2);
 
-            _selectedTargets.Clear(); // 목표 달성했으니 클리어
+            bool isExist = false;
+            Tile t = _selectedTargets[1].GetComponent<Tile>();
+            for (int i = 0; i < list.Count; i++)
+            {
+                if (list[i]._tile == t)
+                {
+                    isExist = true;
+                    break;
+                }
+            }
+
+            if (isExist)
+            {
+                Character mover = _selectedTargets[0].GetComponent<Character>();
+                if (DataController._Instance.ComsumeAP()) // AP 소모 후 사용 했는지 여부
+                {
+                    mover.RegistTargetForMoving(_selectedTargets[1].GetComponent<Tile>()); // AP 소모 완료 이후 움직임
+                }
+                else { Debug.Log("AP 없음"); }
+
+                ResetInteraction(); // 목표 달성했으니 클리어
+            }
+            else
+            {
+                _selectedTargets.RemoveAt(1);
+            }
         }
     }
 
@@ -211,6 +253,7 @@ public class PlayerInteraction : MonoBehaviour
     {
         _curCardData = _selectedTargets[0].GetComponent<CardInfo>();
         CardManager._Instance.GetCardEnlarge(_curCardData);
+        _cardIsUp = true;
         _isCardMethod = true;
     }
     #endregion

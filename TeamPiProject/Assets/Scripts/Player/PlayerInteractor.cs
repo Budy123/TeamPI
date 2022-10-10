@@ -67,7 +67,7 @@ public class PlayerInteractor : MonoBehaviour
                 Character mover = _selectedTargets[0].GetComponent<Character>();
                 if (DataController._Instance.ComsumeAP())
                 {
-                    mover.RegistTargetForMoving(_selectedTargets[1].gameObject);
+                    //mover.RegistTargetForMoving(_selectedTargets[1].gameObject);
                 }
                 else { Debug.Log("AP ¾øÀ½"); }
                     
