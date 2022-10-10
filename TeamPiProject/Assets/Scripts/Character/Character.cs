@@ -56,6 +56,9 @@ public class Character : MonoBehaviour
     [SerializeField] public int _round = 1;
     //[SerializeField] public List<Condition> _conditions;
 
+/*    [Header("Buff option")]
+    public List<BuffInfo> _buffList = new List<BuffInfo>();*/
+
     // 이동 관련
     [Header("Moving option")]
     [Tooltip("캐릭터가 목표 좌표에서 +Y 방향으로 얼마만큼 이동할지 결정합니다"), SerializeField]
