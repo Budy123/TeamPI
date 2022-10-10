@@ -77,10 +77,21 @@ public class CardManager : SingleTone<CardManager>
 
     }
 
-    //카드를 핸드 리스트에 집어넣고, 핸드에 정렬함
+    //ap소모하여 카드를 핸드 리스트에 집어넣음
     void AddCardToHand()
     {
         if (DataController._Instance.ComsumeAP())
+        {
+            CardToHand(1);
+        }
+        else
+            Debug.Log("No AP - Add card to hand");
+    }
+
+    //카드를 핸드 리스트에 집어넣고, 핸드에 정렬함 (기능)
+    public void CardToHand(int num)
+    {
+        for (int i = 0; i < num; i++)
         {
             var cardObject = Instantiate(_cardPrefab, _cardSpawnPoint.position, Static.QI);
             var card = cardObject.GetComponent<CardInfo>();
@@ -91,8 +102,6 @@ public class CardManager : SingleTone<CardManager>
 
             HandAlignment();
         }
-        else
-            Debug.Log("No AP - Add card to hand");
     }
 
     //카드 객체마다 sorting order in layer를 TMPOrderInLayer._howManyMulOrder만큼 띄워 정렬함

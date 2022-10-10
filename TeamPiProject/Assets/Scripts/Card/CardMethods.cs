@@ -49,9 +49,11 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - un buff");
     }
 
-    public void PickCard()
+    public void PickCard(int num)
     {
         Debug.Log("card methods - pick card");
+
+        CardManager._Instance.CardToHand(num);
     }
 
     public void MakeTile()
