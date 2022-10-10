@@ -258,7 +258,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
         if(_curCardData._cardItem._caster == 0 || pc != null)
         {
-            if (_curCardData._cardItem._caster != 0)
+            if(_curCardData._cardItem._caster != 0)
                 PlayerManager._Instance.SetPlayer(pc);
 
             CardManager._Instance.GetCardEnlarge(_curCardData);
