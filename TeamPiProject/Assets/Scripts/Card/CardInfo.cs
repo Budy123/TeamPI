@@ -52,6 +52,7 @@ public class CardInfo : MonoBehaviour
     private void OnMouseUpAsButton()
     {
         _isCardUp = true;
+
         if (!_isCardUp)
             CardManager._Instance.GetCardEnlarge(this);
         else if (_isCardUp)
