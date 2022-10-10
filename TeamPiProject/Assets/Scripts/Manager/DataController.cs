@@ -17,11 +17,11 @@ public class DataController : SingleTone<DataController>
     [SerializeField] private NumberUI _apUI;
 
     // AP 사용 함수
-    public bool ComsumeAP()
+    public bool ComsumeAP(int ap = 1)
     {
-        bool apExistance = _currentAP > 0;
+        bool apExistance = _currentAP >= ap;
         if (apExistance)
-            _currentAP--;
+            _currentAP -= ap;
 
         _apUI.UpdateUI(_currentAP, _maxAP);
 
