@@ -16,6 +16,8 @@ public class PlayerCharacter : Character
     [SerializeField] private StatusUI _statusUI;
     [SerializeField] private Sprite _facecut;
 
+    public int _casterID;
+
     protected override void Start()
     {
         base.Start();
