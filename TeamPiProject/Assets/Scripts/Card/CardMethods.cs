@@ -36,10 +36,10 @@ public class CardMethods : MonoBehaviour
         switch(buffName)
         {
             case "공격력 상승":
-                Debug.Log("Buff-공격력 상승");
+                Debug.Log("Buff-공격력 상승 1");
                 break;
             case "약화":
-                Debug.Log("Buff-약화");
+                Debug.Log("Buff-약화 1");
                 break;
         }
     }
