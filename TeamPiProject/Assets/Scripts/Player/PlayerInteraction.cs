@@ -20,6 +20,10 @@ public class PlayerInteraction : MonoBehaviour
     private Stack<TagUEvent> _curCardEventStack;
     private bool _cardIsUp;
 
+    // 캐릭터 관련
+    [Tooltip("플레이어가 AP 소모 이동 시 이동 가능한 칸 수")]
+    [SerializeField] private int moveCount;
+
     #region UnityEventMethod
     // 유니티 이벤트 함수
     private void Start()
@@ -208,13 +212,13 @@ public class PlayerInteraction : MonoBehaviour
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.red, 2);
+            PathFinder._Instance.DrawRange(nodes, Color.red, moveCount);
         }
 
         if(_selectedTargets.Count == 2) // 딱 타겟이 둘일 때만
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 2);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, moveCount);
 
             bool isExist = false;
             Tile t = _selectedTargets[1].GetComponent<Tile>();
