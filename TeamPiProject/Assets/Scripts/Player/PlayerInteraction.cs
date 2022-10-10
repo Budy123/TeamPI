@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
-public class PlayerInteraction : MonoBehaviour
+public class PlayerInteraction : SingleTone<PlayerInteraction>
 {
     // Interaction Data
     [SerializeField] private LayerMask _interactableLayer;
@@ -11,11 +11,11 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField, Range(0, float.MaxValue)] private float _rayLength;
 
     private bool _isCardMethod; // 카드 기능을 발현하는 중인지, 일반 기능(이동)을 구현하는 중인지
-    private List<GameObject> _selectedTargets; // 선택된 타겟들
+    public List<GameObject> _selectedTargets; // 선택된 타겟들
     private GameObject _hoverObj;
 
     // 카드 관련
-    private CardInfo _curCardData;
+    public CardInfo _curCardData;
     private TagUEvent _curCardEvent;
     private Stack<TagUEvent> _curCardEventStack;
     private bool _cardIsUp;
@@ -121,6 +121,7 @@ public class PlayerInteraction : MonoBehaviour
                     if (hitTag != "Card") // 카드 이외의 오브젝트를 클릭했을 때
                     {
                         CardRearrangement(); // 카드 재정렬
+                        ResetInteraction();
                         return;
                     }
                 }

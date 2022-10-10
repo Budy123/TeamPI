@@ -39,6 +39,7 @@ public class BattleCondition : Condition
     }
 }*/
 
+[RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
 {
     [Header("HP option")]
@@ -150,14 +151,16 @@ public class Character : MonoBehaviour
     // 본 메소드는 attacker가 한 칸 범위에 있을 때를 상정하고 제작함
     public void KnockBack(Transform attacker, int count)
     {
-        Vector3 dir = (transform.position - attacker.position).normalized;
+        Vector2 dir = ((Vector2)transform.position - (Vector2)attacker.position).normalized;
 
         // 타일 계산
         
         Tile tile = null;
         for(int i = count; i > 0; i--)
         {
-            Collider2D[] objs = Physics2D.OverlapCircleAll(dir * count, 0.05f); // 해당 위치 타일 검사
+            int horizontal = dir.y == 0 ? 2 : 1;
+
+            Collider2D[] objs = Physics2D.OverlapCircleAll((Vector2)transform.position + dir * count * horizontal, 0.05f); // 해당 위치 타일 검사
             for (int objIndex = 0; objIndex < objs.Length; objIndex++)
             {
                 if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
