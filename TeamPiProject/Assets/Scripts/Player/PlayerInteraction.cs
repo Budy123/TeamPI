@@ -176,12 +176,11 @@ public class PlayerInteraction : MonoBehaviour
         switch (_hoverObj.tag)
         {
             case "Card":
-                if (!_cardIsUp)
+                CardInfo info = _hoverObj.GetComponent<CardInfo>();
+                if (!_cardIsUp || _curCardData != info)
                 {
-                    CardInfo info = _hoverObj.GetComponent<CardInfo>();
                     CardManager._Instance.GetCardSmall(info);
                 }
-                    
                 break;
         }
     }
