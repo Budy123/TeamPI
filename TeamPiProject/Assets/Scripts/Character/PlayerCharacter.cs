@@ -13,7 +13,7 @@ public class PlayerCharacter : Character
     public float _CurrentShield { get { return _currentShield; } set { _currentShield = Mathf.Clamp(value, 0, _MaxShield); } }
 
     [Header("UI Option")]
-    [SerializeField] private StatusUI _statusUI;
+    [SerializeField] public StatusUI _statusUI;
     [SerializeField] private Sprite _facecut;
 
     public int _casterID;

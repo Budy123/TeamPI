@@ -25,7 +25,6 @@ public class BuffInfo : MonoBehaviour
     public void Execute()
     {
         BuffManager._Instance._buffList.Add(this);
-
     }
 
     public void DeActivation()

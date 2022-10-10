@@ -36,14 +36,14 @@ public class CardMethods : MonoBehaviour
 
     public void DmgBuff(Sprite icon)
     {
-        Debug.Log("Buff-공격력 상승 1");
         BuffManager._Instance.CreateBuff(1, icon);
+
+        Debug.Log("Buff-공격력 상승 1");
     }
 
     public void DmgDeBuff(Sprite icon)
     {
         Debug.Log("Buff-약화 1");
-        BuffManager._Instance.CreateBuff(1, icon);
     }
 
     public void UnBuff()
@@ -51,9 +51,10 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - un buff");
     }
 
-    public void PickCard()
+    public void PickCard(int num)
     {
         Debug.Log("card methods - pick card");
+        CardManager._Instance.CardToHand(num);
     }
 
     public void MakeTile()

@@ -49,7 +49,7 @@ MonoBehaviour:
     _caster: 1
     _cost: 1
     _distance: 1
-    _percentage: 9
+    _percentage: 1
   - _methods:
     - _tag: 
       _methods:
@@ -245,7 +245,7 @@ MonoBehaviour:
     _caster: 5
     _cost: 1
     _distance: 2
-    _percentage: 1
+    _percentage: 9
   - _methods:
     - _tag: 
       _methods:
@@ -271,18 +271,18 @@ MonoBehaviour:
     _distance: 2
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Card
       _methods:
         m_PersistentCalls:
           m_Calls:
           - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
             m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
             m_MethodName: PickCard
-            m_Mode: 1
+            m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
               m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
+              m_IntArgument: 2
               m_FloatArgument: 0
               m_StringArgument: 
               m_BoolArgument: 0
@@ -383,4 +383,4 @@ MonoBehaviour:
     _caster: 0
     _cost: 0
     _distance: 0
-    _percentage: 5
+    _percentage: 0
