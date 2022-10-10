@@ -83,7 +83,6 @@ public class PlayerInteraction : MonoBehaviour
     // 태그에 기반해 유니티 이벤트 실행
     private void PlayMethodBasedTag(RaycastHit2D hit, bool isCollision)
     {
-        
         if (isCollision) // 충돌 체크
         {
             string hitTag = hit.transform.tag;
@@ -252,9 +251,16 @@ public class PlayerInteraction : MonoBehaviour
     public void SetCardState()
     {
         _curCardData = _selectedTargets[0].GetComponent<CardInfo>();
-        CardManager._Instance.GetCardEnlarge(_curCardData);
-        _cardIsUp = true;
-        _isCardMethod = true;
+
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
+        if(pc != null)
+        {
+            PlayerManager._Instance.SetPlayer(pc);
+
+            CardManager._Instance.GetCardEnlarge(_curCardData);
+            _cardIsUp = true;
+            _isCardMethod = true;
+        }
     }
     #endregion
 }

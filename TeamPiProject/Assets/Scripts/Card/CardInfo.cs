@@ -23,6 +23,11 @@ public class CardInfo : MonoBehaviour
     static bool _isMouseOnCard = false;
     static bool _isCardSecondClick = false;
 
+    public bool CheckCaster(int caster)
+    {
+        return caster == _cardItem._caster;
+    }
+
     void Update()
     {
         if (_isCardUp)
