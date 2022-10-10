@@ -16,6 +16,8 @@ public class Tile : MonoBehaviour
     public GameObject _ObjectOnTile { get => _objectOnTile; set => _objectOnTile = value; }
     [SerializeField] private GameObject _objectOnTile; // 타일 위 오브젝트
 
+    public bool _tileIsActive;
+
     // Status In Game
 
     // Reference
@@ -29,6 +31,7 @@ public class Tile : MonoBehaviour
         _coll = GetComponent<BoxCollider2D>();
         ChangeColor(_defaultColor);
         _objectOnTile = null;
+        _tileIsActive = true;
     }
 
     public void ChangeColor(Color color)
@@ -41,12 +44,7 @@ public class Tile : MonoBehaviour
     {
         _rend.sprite = sprite;
         _currentSprite = sprite;
-    }
-    
-    public void SetActiveTile(bool isActive)
-    {
-        _rend.enabled = isActive;
-        ChangeSprite(_defaultSprite);
+        _tileIsActive = (sprite != null);
     }
 
     public bool IsExistOnTile() => _objectOnTile != null;
