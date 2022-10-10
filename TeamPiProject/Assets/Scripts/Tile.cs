@@ -30,6 +30,7 @@ public class Tile : MonoBehaviour
         _rend = GetComponent<SpriteRenderer>();
         _coll = GetComponent<BoxCollider2D>();
         ChangeColor(_defaultColor);
+        ChangeSprite(_defaultSprite);
         _objectOnTile = null;
         _tileIsActive = true;
     }
