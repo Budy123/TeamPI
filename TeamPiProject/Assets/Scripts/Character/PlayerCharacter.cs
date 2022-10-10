@@ -24,4 +24,25 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
         _statusUI.SetFace(_facecut);
     }
+
+    public override void HitCharacter(Character attacker, float damage)
+    {
+        Debug.Log("공격 계산");
+
+        float finalDamage = damage;
+
+        // 피격 데미지 처리(피격 데미지 감소 등)
+
+        float remainDamage = finalDamage - _CurrentShield; // 잔여 데미지 계산
+        _CurrentShield -= finalDamage; // 쉴드 차감
+        if (remainDamage < 0) // 잔여 데미지가 음수라면
+            remainDamage = 0; // 잔여 데미지를 0으로
+
+        _CurrentHp -= remainDamage; // 실제 체력 차감
+    }
+
+    public void AddSheild(float shieldValue)
+    {
+        _CurrentShield += shieldValue;
+    }
 }

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
-public class PlayerInteraction : MonoBehaviour
+public class PlayerInteraction : SingleTone<PlayerInteraction>
 {
     // Interaction Data
     [SerializeField] private LayerMask _interactableLayer;
@@ -11,14 +11,18 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField, Range(0, float.MaxValue)] private float _rayLength;
 
     private bool _isCardMethod; // 카드 기능을 발현하는 중인지, 일반 기능(이동)을 구현하는 중인지
-    private List<GameObject> _selectedTargets; // 선택된 타겟들
+    public List<GameObject> _selectedTargets; // 선택된 타겟들
     private GameObject _hoverObj;
 
     // 카드 관련
-    private CardInfo _curCardData;
+    public CardInfo _curCardData;
     private TagUEvent _curCardEvent;
     private Stack<TagUEvent> _curCardEventStack;
     private bool _cardIsUp;
+
+    // 캐릭터 관련
+    [Tooltip("플레이어가 AP 소모 이동 시 이동 가능한 칸 수")]
+    [SerializeField] private int moveCount;
 
     #region UnityEventMethod
     // 유니티 이벤트 함수
@@ -117,6 +121,7 @@ public class PlayerInteraction : MonoBehaviour
                     if (hitTag != "Card") // 카드 이외의 오브젝트를 클릭했을 때
                     {
                         CardRearrangement(); // 카드 재정렬
+                        ResetInteraction();
                         return;
                     }
                 }
@@ -176,12 +181,11 @@ public class PlayerInteraction : MonoBehaviour
         switch (_hoverObj.tag)
         {
             case "Card":
-                if (!_cardIsUp)
+                CardInfo info = _hoverObj.GetComponent<CardInfo>();
+                if (!_cardIsUp || _curCardData != info)
                 {
-                    CardInfo info = _hoverObj.GetComponent<CardInfo>();
                     CardManager._Instance.GetCardSmall(info);
                 }
-                    
                 break;
         }
     }
@@ -209,13 +213,13 @@ public class PlayerInteraction : MonoBehaviour
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.red, 2);
+            PathFinder._Instance.DrawRange(nodes, Color.red, moveCount);
         }
 
         if(_selectedTargets.Count == 2) // 딱 타겟이 둘일 때만
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 2);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, moveCount);
 
             bool isExist = false;
             Tile t = _selectedTargets[1].GetComponent<Tile>();
