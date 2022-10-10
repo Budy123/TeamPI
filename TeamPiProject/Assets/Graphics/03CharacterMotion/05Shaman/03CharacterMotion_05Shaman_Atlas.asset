@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
   m_Name: 03CharacterMotion_05Shaman_Atlas
   m_EditorClassIdentifier: 
-  atlasFile: {fileID: 4900000, guid: fca1f7ce9db55ff42b0644bfa42d0388, type: 3}
+  atlasFile: {fileID: 4900000, guid: 383c44a8ddeef184b989eb220e9a53b9, type: 3}
   materials:
-  - {fileID: 2100000, guid: 4fddc490fe5b35845bdfd9d408fed8b5, type: 2}
+  - {fileID: 2100000, guid: 04ae34800cca1174b93bda7d58bcaeee, type: 2}

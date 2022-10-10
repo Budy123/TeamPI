@@ -29,6 +29,7 @@ public class Character : MonoBehaviour
     [SerializeField] private float _moveSpeed = 10f;
     private bool _isMoving;
     private Vector2 _targetPos;
+    private Tile _curTile;
 
     [Header("Test Only")]
     public bool testTrigger;
@@ -62,14 +63,21 @@ public class Character : MonoBehaviour
         // test
         if (testTrigger)
         {
-            RegistTargetForMoving(testTarget);
+            //RegistTargetForMoving(testTarget);
             testTrigger = false;
         }
     }
 
-    public void RegistTargetForMoving(GameObject target)
+    public void RegistTargetForMoving(Tile target)
     {
+        if (_curTile != null)
+        {
+            _curTile._ObjectOnTile = null;
+        }
+        
         _targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
+        target._ObjectOnTile = gameObject;
+        _curTile = target;
         _isMoving = true;
     }
 

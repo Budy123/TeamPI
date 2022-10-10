@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: 03CharacterMotion_02Archer_SkeletonData
   m_EditorClassIdentifier: 
   atlasAssets:
-  - {fileID: 11400000, guid: 6b5e5ac8c3e613149bac99858c5f904f, type: 2}
-  scale: 0.0025
-  skeletonJSON: {fileID: 4900000, guid: d5233c20e2a05544d83544a793fca40c, type: 3}
+  - {fileID: 11400000, guid: 34da293b60391d64e80776f1b3bcf935, type: 2}
+  scale: 0.01
+  skeletonJSON: {fileID: 4900000, guid: 38c4342ea21fbc944a9aa6c382df804a, type: 3}
   isUpgradingBlendModeMaterials: 0
   blendModeMaterials:
     requiresBlendModeMaterials: 1
@@ -23,11 +23,11 @@ MonoBehaviour:
     additiveMaterials: []
     multiplyMaterials:
     - pageName: 03CharacterMotion_02Archer.png
-      material: {fileID: 2100000, guid: 61f6ffc7cf5af5c40b7ab04a42635440, type: 2}
+      material: {fileID: 2100000, guid: 763e3047cdd30d841835e1e222ea47f0, type: 2}
     screenMaterials: []
   skeletonDataModifiers: []
   fromAnimation: []
   toAnimation: []
   duration: []
   defaultMix: 0.2
-  controller: {fileID: 9100000, guid: abff15b4d5b52ab418cf11c984e42ab0, type: 2}
+  controller: {fileID: 0}

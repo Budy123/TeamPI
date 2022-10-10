@@ -2,11 +2,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class PathFinder : MonoBehaviour
+public class PathFinder : SingleTone<PathFinder>
 {
     //------------------필드--------------------//
     // 확장성을 고려해 육각형 타일의 모양을 결정
-    enum HexagonType { FlatTop, PointTop};
+    enum HexagonType { FlatTop, PointTop };
     private HexagonType _hexagonType = HexagonType.PointTop;
 
     // 타일 레이어
@@ -20,12 +20,12 @@ public class PathFinder : MonoBehaviour
     // 노드 데이터
     [SerializeField] private List<Node> _finalList;
     private Node[,] _mapNodes;
-    [SerializeField] private const int _maxRoadLenght = 6;
+    public readonly int _maxRoadLenght = 6; // 최대 이동 가능 거리
 
     // 디버그
     [SerializeField] private GameObject _start;
     [SerializeField] private GameObject _end;
-    [SerializeField] private SpriteRenderer[] _tileRenderers;
+    [SerializeField] private Tile[] _tiles;
 
     //------------------클래스--------------------//
     [System.Serializable]
@@ -33,8 +33,8 @@ public class PathFinder : MonoBehaviour
     {
         public int _x, _y;
         public Pos(int x, int y) { _x = x; _y = y; }
-        public static Pos operator+(Pos p1, Pos p2) { return new Pos(p1._x + p2._x, p1._y + p2._y); }
-        public static Pos operator+(Pos p1, Vector3 p2) { return new Pos((int)(p1._x + p2.x), (int)(p1._y + Mathf.RoundToInt(p2.y))); }
+        public static Pos operator +(Pos p1, Pos p2) { return new Pos(p1._x + p2._x, p1._y + p2._y); }
+        public static Pos operator +(Pos p1, Vector3 p2) { return new Pos((int)(p1._x + p2.x), (int)(p1._y + Mathf.RoundToInt(p2.y))); }
     }
 
     [System.Serializable]
@@ -44,14 +44,14 @@ public class PathFinder : MonoBehaviour
         public int _G, _H;
         public int _F { get { return _G + _H; } }
         public bool _isPass; // 통과 가능한지 여부
-        public GameObject _obj;
+        public Tile _tile;
         public Node _parentNode;
 
-        public Node(float x, float y, bool pass, GameObject obj) 
-        { 
-            _pos = new Pos(Mathf.RoundToInt(x), Mathf.RoundToInt(y)); 
-            _isPass = pass; 
-            _obj = obj;
+        public Node(float x, float y, bool pass, Tile tile)
+        {
+            _pos = new Pos(Mathf.RoundToInt(x), Mathf.RoundToInt(y));
+            _isPass = pass;
+            _tile = tile;
         }
     }
 
@@ -81,14 +81,14 @@ public class PathFinder : MonoBehaviour
             for (int x = initX; x <= -initX; x += 2)
             {
                 Collider2D[] objs = Physics2D.OverlapCircleAll(new Vector2(origin.x + x, origin.y + y), 0.05f, _tileLayer); // 해당 위치 타일 검사
-                for(int objIndex = 0; objIndex < objs.Length; objIndex++)
+                for (int objIndex = 0; objIndex < objs.Length; objIndex++)
                 {
-                    if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable")) // 타일이 있는가
+                    if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
                     {
-                        GameObject obj = objs[objIndex].gameObject;
+                        Tile tile = objs[objIndex].gameObject.GetComponent<Tile>();
                         int calX = (int)((x + xCount - y) * 0.5f);
                         int calY = y + yCount;
-                        nodes[calX, calY] = new Node(x, y, obj.GetComponent<Tile>()._ObjectOnTile == null, obj);
+                        nodes[calX, calY] = new Node(x, y, tile._ObjectOnTile == null, tile);
                     }
                 }
             }
@@ -98,9 +98,9 @@ public class PathFinder : MonoBehaviour
     }
 
     // 경로 계산
-    public void CalculatePath(Node[,] nodes, Pos origin, Pos target)
+    public void CalculatePath(Node[,] nodes, Pos origin, Pos target, int range)
     {
-        int tileCount = _maxRoadLenght;
+        int tileCount = range;
         int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
         int yCount = tileCount;
 
@@ -112,37 +112,34 @@ public class PathFinder : MonoBehaviour
         int tx = tileCount + (target._x - (origin._x + differenceTO_y));    // target의 x인덱스
         int correcValue = (target._x - origin._x) - differenceTO_y;         // 보정 값
 
+        if ((int)(nodes.GetLength(0) * 0.5f) > tileCount) return;
+
         Node startNode = nodes[tileCount, tileCount];                       // 시작 노드는 항상 (tileCount, tileCount)임
         Node endNode = nodes[tx - (int)(correcValue * 0.5f), ty];           // 타겟 노드는 tx를 보정해야 함.
-
-        if(endNode == null)
-        {
-            Debug.LogError("dd");
-        }
 
         List<Node> openList = new List<Node>() { startNode };
         List<Node> closeList = new List<Node>();
         _finalList.Clear();
 
         Node curNode;
-        while(openList.Count > 0)
+        while (openList.Count > 0)
         {
             // 현재 노드 설정
             curNode = openList[0];
-            for(int i = 0; i < openList.Count; i++)
+            for (int i = 0; i < openList.Count; i++)
             {
                 // F가 작거나 F가 같고 H가 작으면 통과
                 if (openList[i]._F < curNode._F || openList[i]._F == curNode._F && openList[i]._H < curNode._H)
                     curNode = openList[i];
-            } 
+            }
             openList.Remove(curNode);
             closeList.Add(curNode);
 
             // 목표 노드에 도달했다면
-            if(curNode == endNode)
+            if (curNode == endNode)
             {
                 Node node = endNode;
-                while(node != startNode) // 경로 노드를 역순으로 Add
+                while (node != startNode) // 경로 노드를 역순으로 Add
                 {
                     _finalList.Add(node);
                     node = node._parentNode;
@@ -159,24 +156,26 @@ public class PathFinder : MonoBehaviour
             Pos leftUp = new Pos(curNode._pos._x - 1, curNode._pos._y + 1);     // ↖
             Pos left = new Pos(curNode._pos._x - 2, curNode._pos._y);           // ←
             Pos leftDown = new Pos(curNode._pos._x - 1, curNode._pos._y - 1);   // ↙
-            AddOpenList(curNode, origin, endNode, rightUp, nodes, closeList, openList);     // ↗
-            AddOpenList(curNode, origin, endNode, right, nodes, closeList, openList);       // →
-            AddOpenList(curNode, origin, endNode, rightDown, nodes, closeList, openList);   // ↘
-            AddOpenList(curNode, origin, endNode, leftDown, nodes, closeList, openList);    // ↙
-            AddOpenList(curNode, origin, endNode, left, nodes, closeList, openList);        // ←
-            AddOpenList(curNode, origin, endNode, leftUp, nodes, closeList, openList);      // ↖
+            AddOpenList(curNode, origin, endNode, rightUp, nodes, closeList, openList, tileCount);     // ↗
+            AddOpenList(curNode, origin, endNode, right, nodes, closeList, openList, tileCount);       // →
+            AddOpenList(curNode, origin, endNode, rightDown, nodes, closeList, openList, tileCount);   // ↘
+            AddOpenList(curNode, origin, endNode, leftDown, nodes, closeList, openList, tileCount);    // ↙
+            AddOpenList(curNode, origin, endNode, left, nodes, closeList, openList, tileCount);        // ←
+            AddOpenList(curNode, origin, endNode, leftUp, nodes, closeList, openList, tileCount);      // ↖
         }
     }
 
-    public void AddOpenList(Node curNode, Pos origin, Node targetNode, Pos pos, Node[,] nodes, List<Node> close, List<Node> open)
+    private void AddOpenList(Node curNode, Pos origin, Node targetNode, Pos pos, Node[,] nodes, List<Node> close, List<Node> open, int tileCount)
     {
-        int tileCount = _maxRoadLenght;
         int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
         int yCount = tileCount;
         int calX = (pos._x + xCount - pos._y) / 2;
         int calY = pos._y + yCount;
 
-        if (IsOutOfRange(_mapWidth, _mapHeight, origin + pos)   // 맵 바깥이거나
+        Vector3 vec = nodes[tileCount, tileCount]._tile.transform.position + _mapPos;
+        Pos worldOrigin = new Pos((int)vec.x, (int)vec.y);
+
+        if (IsOutOfRange(_mapWidth, _mapHeight, origin + pos, worldOrigin)   // 맵 바깥이거나
             || !nodes[calX, calY]._isPass                       // 지나갈 수 없는 타일이거나
             || close.Contains(nodes[calX, calY]))               // 닫힌 리스트에 들어간 노드라면
             return;
@@ -209,59 +208,102 @@ public class PathFinder : MonoBehaviour
         }
     }
 
-    public bool IsOutOfRange(int width, int height, Pos pos)
+    public bool IsOutOfRange(int width, int height, Pos pos, Pos originWorld)
     {
-        int wCount = width - ((pos._y > 0) ? pos._y : -pos._y); // Width - |y|. y값에 따른 너비
+        Pos coor = pos + originWorld;
+
+        int wCount = width - ((coor._y > 0) ? coor._y : -coor._y); // Width - |y|. y값에 따른 너비
         int halfHeight = (int)(height * 0.5f); // 높이의 절반
         int upHalfWidth = (int)Mathf.Ceil(wCount * 0.5f); // y값에 따른 너비의 절반
         int downHalfWidth = (int)Mathf.Floor(wCount * 0.5f); // y값에 따른 너비의 절반
         int wCorrec = wCount - upHalfWidth;
 
-        if (pos._y < -halfHeight || pos._y > halfHeight) // 지정된 높이를 넘어갔을 경우
+        if (coor._y < -halfHeight || coor._y > halfHeight) // 지정된 높이를 넘어갔을 경우
             return true;
-        else if (pos._x < -(wCorrec + downHalfWidth) || pos._x > (wCorrec + downHalfWidth)) // y값에 따른 너비를 넘어갔을 경우
+        else if (coor._x < -(wCorrec + downHalfWidth) || coor._x > (wCorrec + downHalfWidth)) // y값에 따른 너비를 넘어갔을 경우
             return true;
         else // 범위 내에 있을 경우
             return false;
     }
 
-    
+    // 길찾기 알고리즘을 적용해 이동 가능한 범위를 계산
+    public List<Node> GetMovableRangeBasePathFinding(Node[,] nodes, int range)
+    {
+        List<Node> result = new List<Node>();
+        int origin = (int)(nodes.GetLength(0) * 0.5f);
+        for (int i = 0; i < nodes.GetLength(0); i++)
+        {
+            for (int j = 0; j < nodes.GetLength(1); j++)
+            {
+                if (nodes[i, j] != null && nodes[i, j]._isPass)
+                {
+                    CalculatePath(nodes, nodes[origin, origin]._pos, nodes[i, j]._pos, _maxRoadLenght);
+                    if (_finalList.Count - 1 <= range)
+                        result.Add(nodes[i, j]);
+                }
+            }
+        }
+
+        return result;
+    }
+
+    // 모든 타일을 기본 색상으로 변경
+    public void DrawTileDeafult()
+    {
+        for (int i = 0; i < _tiles.Length; i++)
+        {
+            _tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+        }
+    }
+
+    // 해당하는 범위 내의 타일을 지정한 색으로 변경
+    public void DrawRange(Node[,] nodes, Color drawColor, int range)
+    {
+        DrawTileDeafult();
+
+        for (int i = 0; i < _tiles.Length; i++)
+        {
+            _tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+        }
+
+        List<Node> activeNodes = GetMovableRangeBasePathFinding(nodes, range);
+
+        for (int i = 0; i < activeNodes.Count; i++)
+        {
+            activeNodes[i]._tile.ChangeColor(drawColor);
+        }
+    }
+
+    // 이동 가능한 타일을 구하고, 그 후 Draw
+    public void ProcMovableRange(int range, Color drawColor)
+    {
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 20, _tileLayer);
+
+        if (hit.collider != null)
+        {
+            Node[,] nodes = CalculateMovableRange(hit.transform.position, _maxRoadLenght);
+            DrawRange(nodes, drawColor, range);
+        }
+    }
 
     private void Update()
     {
-/*        for (int i = 0; i < _tileRenderers.Length; i++)
-        {
-            _tileRenderers[i].color = Color.white;
-        }
+        //ProcMovableRange(2, Color.red);
 
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-        RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 10, _tileLayer);
-        if (hit.collider != null)
-        {
-            Node[,] m = CalculateMovableRange(hit.transform.position, 2);
-            for (int i = 0; i < m.GetLength(0); i++)
-            {
-                for (int j = 0; j < m.GetLength(1); j++)
-                {
-                    if (m[i, j] != null && m[i, j]._isPass)
-                        m[i, j]._obj.GetComponent<SpriteRenderer>().color = Color.red;
-                }
-            }
-        }*/
-
-        //Pos spos = new Pos((int)_start.transform.position.x, (int)(_start.transform.position.y + _mapPos.y));
-        //Pos epos = new Pos((int)_end.transform.position.x, (int)(_end.transform.position.y + _mapPos.y));
-        //_mapNodes = CalculateMovableRange(_start.transform.position, _maxRoadLenght);
-        //CalculatePath(_mapNodes, spos, epos);
+        /*Pos spos = new Pos((int)_start.transform.position.x, (int)(_start.transform.position.y + _mapPos.y));
+        Pos epos = new Pos((int)_end.transform.position.x, (int)(_end.transform.position.y + _mapPos.y));
+        _mapNodes = CalculateMovableRange(_start.transform.position, 2);
+        CalculatePath(_mapNodes, spos, epos, 2);*/
     }
 
     private void OnDrawGizmos()
     {
-        if(_finalList.Count != 0)
+        if (_finalList.Count != 0)
         {
             for (int i = 0; i < _finalList.Count - 1; i++)
-                Gizmos.DrawLine(new Vector2(_finalList[i]._obj.transform.position.x, _finalList[i]._obj.transform.position.y),
-                    new Vector2(_finalList[i+1]._obj.transform.position.x, _finalList[i+1]._obj.transform.position.y));
+                Gizmos.DrawLine(new Vector2(_finalList[i]._tile.transform.position.x, _finalList[i]._tile.transform.position.y),
+                    new Vector2(_finalList[i + 1]._tile.transform.position.x, _finalList[i + 1]._tile.transform.position.y));
         }
     }
 }
