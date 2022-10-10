@@ -11,13 +11,22 @@ public class CardMethods : MonoBehaviour
         gameObject.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
     }
 
-    public void HpChanged()
+    public void HpChanged(int order)
     {
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+        Character target = objs[order].GetComponent<Character>();
+        pc.AttackCharacter(target);
         Debug.Log("card methods - hp changed");
     }
 
     public void GetShield()
     {
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+        pc.AddSheild(10);
         Debug.Log("card methods - get shield");
     }
 
@@ -29,8 +38,13 @@ public class CardMethods : MonoBehaviour
         objs[order].GetComponent<Character>().KnockBack(pc.transform, 1);
     }
 
-    public void TargetMove()
+    public void TargetMove(int order)
     {
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+        pc.ExchangePosition(objs[order], !objs[order].CompareTag("Tile"));
+
         Debug.Log("card methods - target move");
     }
 
