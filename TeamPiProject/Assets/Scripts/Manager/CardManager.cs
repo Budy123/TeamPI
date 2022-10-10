@@ -78,7 +78,7 @@ public class CardManager : SingleTone<CardManager>
     }
 
     //ap소모하여 카드를 핸드 리스트에 집어넣음
-    void AddCardToHand()
+    public void AddCardToHand()
     {
         if (DataController._Instance.ComsumeAP())
         {

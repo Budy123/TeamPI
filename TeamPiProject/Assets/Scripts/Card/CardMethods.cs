@@ -31,17 +31,16 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - target move");
     }
 
-    public void Buff(string buffName)
+    public void DmgBuff(Sprite icon)
     {
-        switch(buffName)
-        {
-            case "공격력 상승":
-                Debug.Log("Buff-공격력 상승 1");
-                break;
-            case "약화":
-                Debug.Log("Buff-약화 1");
-                break;
-        }
+        Debug.Log("Buff-공격력 상승 1");
+        BuffManager._Instance.CreateBuff(1, icon);
+    }
+
+    public void DmgDeBuff(Sprite icon)
+    {
+        Debug.Log("Buff-약화 1");
+        BuffManager._Instance.CreateBuff(1, icon);
     }
 
     public void UnBuff()

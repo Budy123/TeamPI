@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CardItemSObject
   items:
   - _methods:
-    - _tag: 
+    - _tag: Enemy
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -51,7 +51,7 @@ MonoBehaviour:
     _distance: 1
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Character
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -75,7 +75,7 @@ MonoBehaviour:
     _distance: 1
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Character
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -112,7 +112,7 @@ MonoBehaviour:
     _distance: 2
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Enemy
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -136,13 +136,13 @@ MonoBehaviour:
     _distance: 4
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Enemy
       _methods:
         m_PersistentCalls:
           m_Calls:
           - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
             m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: TargetMove
+            m_MethodName: HpChanged
             m_Mode: 1
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -152,9 +152,13 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+    - _tag: Tile
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
           - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
             m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: HpChanged
+            m_MethodName: TargetMove
             m_Mode: 1
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -173,7 +177,7 @@ MonoBehaviour:
     _distance: 3
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Tile
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -198,7 +202,7 @@ MonoBehaviour:
     _distance: 2
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Character
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -222,20 +226,20 @@ MonoBehaviour:
     _distance: 2
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Character
       _methods:
         m_PersistentCalls:
           m_Calls:
           - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
             m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: Buff
-            m_Mode: 1
+            m_MethodName: DmgBuff
+            m_Mode: 2
             m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_ObjectArgument: {fileID: 21300000, guid: b484b93a308b10c45a728470425c7fa6, type: 3}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
               m_IntArgument: 0
               m_FloatArgument: 0
-              m_StringArgument: 
+              m_StringArgument: "\uACF5\uACA9\uB825 \uC0C1\uC2B9"
               m_BoolArgument: 0
             m_CallState: 2
     _name: "\uC6A9\uAE30\uC758 \uCD95\uBCF5"
@@ -245,22 +249,22 @@ MonoBehaviour:
     _caster: 5
     _cost: 1
     _distance: 2
-    _percentage: 1
+    _percentage: 5
   - _methods:
-    - _tag: 
+    - _tag: Enemy
       _methods:
         m_PersistentCalls:
           m_Calls:
           - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
             m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: Buff
-            m_Mode: 1
+            m_MethodName: DmgDeBuff
+            m_Mode: 2
             m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_ObjectArgument: {fileID: 21300000, guid: 990206a20bf14de47a8fd4095125ad0b, type: 3}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Sprite, UnityEngine
               m_IntArgument: 0
               m_FloatArgument: 0
-              m_StringArgument: 
+              m_StringArgument: "\uC57D\uD654"
               m_BoolArgument: 0
             m_CallState: 2
     _name: "\uC131\uAD11"
@@ -271,18 +275,18 @@ MonoBehaviour:
     _distance: 2
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Card
       _methods:
         m_PersistentCalls:
           m_Calls:
           - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
             m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
             m_MethodName: PickCard
-            m_Mode: 1
+            m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
               m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
+              m_IntArgument: 2
               m_FloatArgument: 0
               m_StringArgument: 
               m_BoolArgument: 0
@@ -295,7 +299,7 @@ MonoBehaviour:
     _distance: 0
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Tile
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -320,7 +324,7 @@ MonoBehaviour:
     _distance: 0
     _percentage: 1
   - _methods:
-    - _tag: 
+    - _tag: Character
       _methods:
         m_PersistentCalls:
           m_Calls:
@@ -361,26 +365,10 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
-    - _tag: Tile
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 3293902346350819426, guid: 7cac9ddbfda81644bb389ed2491e8e57, type: 3}
-            m_TargetAssemblyTypeName: PlayerInteraction, Assembly-CSharp
-            m_MethodName: SelectCard
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
     _name: qqq
     _description: qqqq
     _sprite: {fileID: 0}
     _caster: 0
     _cost: 0
     _distance: 0
-    _percentage: 5
+    _percentage: 0
