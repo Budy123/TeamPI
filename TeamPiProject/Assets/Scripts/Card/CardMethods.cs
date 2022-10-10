@@ -2,9 +2,15 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
 using UnityEngine;
+using Spine.Unity;
 
 public class CardMethods : MonoBehaviour
 {
+    public void OutLine(SkeletonMecanim obj)
+    {
+        obj.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+    }
+
     public void HpChanged()
     {
         Debug.Log("card methods - hp changed");
@@ -44,37 +50,4 @@ public class CardMethods : MonoBehaviour
     {
         Debug.Log("card methods - makeTile");
     }
-
-    /*    public float CalDmg(Character target)
-        {
-            Debug.Log("공격 계산");
-
-            float dmg = target._originDamage;
-            float buffTemp = 0;
-            float buffValue = target._buffValue;
-
-            while (target._round > 0)
-            {
-                if (buffValue > 0)
-                {
-                    buffTemp = dmg + dmg * buffValue;
-                    target._round--;
-                    return buffTemp;
-                }
-                else
-                    target._round--;
-                return dmg;
-
-            }
-            return dmg;
-        }
-
-        public void CalHp(Character target)
-        {
-            Debug.Log("체력 계산");
-
-            float dmg = CalDmg(target);
-
-            target._CurrentHp -= dmg;
-        }*/
 }
