@@ -34,6 +34,7 @@ public class NumberUI : MonoBehaviour
                 break;
         }
         sb.Append(_tailText);
+        sb.Replace("\\n", "\n");
         _numberText.text = sb.ToString();
     }
 }
