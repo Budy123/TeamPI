@@ -165,7 +165,6 @@ public class PlayerInteraction : MonoBehaviour
             case "Card":
                 CardInfo info = _hoverObj.GetComponent<CardInfo>();
                 CardManager._Instance.GetCardEnlarge(info);
-                _cardIsUp = true;
                 break;
         }
     }
