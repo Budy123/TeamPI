@@ -398,6 +398,7 @@ GameObject:
   - component: {fileID: 265915556}
   - component: {fileID: 265915555}
   - component: {fileID: 265915554}
+  - component: {fileID: 265915558}
   m_Layer: 0
   m_Name: DummyPlayerCharacter
   m_TagString: Untagged
@@ -512,6 +513,32 @@ Transform:
   m_Father: {fileID: 1826645201}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &265915558
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265915553}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.0001, y: 0.0001}
+  m_EdgeRadius: 0
 --- !u!114 &305287457 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8730696581494226882, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
@@ -853,7 +880,7 @@ GameObject:
   - component: {fileID: 481965810}
   - component: {fileID: 481965809}
   - component: {fileID: 481965815}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (03CharacterMotion_03Knight)
   m_TagString: Character
   m_Icon: {fileID: 0}
@@ -868,7 +895,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481965807}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1, y: 0, z: 0}
+  m_LocalPosition: {x: -1, y: 0, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
@@ -3068,7 +3095,7 @@ GameObject:
   - component: {fileID: 1140904137}
   - component: {fileID: 1140904136}
   - component: {fileID: 1140904142}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (03CharacterMotion_02Archer)
   m_TagString: Character
   m_Icon: {fileID: 0}
@@ -3083,7 +3110,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1140904134}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2, y: 1, z: 0}
+  m_LocalPosition: {x: -2, y: 1, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
@@ -3513,7 +3540,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58b5b092b15d314438fd6809fb6e8fbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  icon: {fileID: 21300000, guid: 990206a20bf14de47a8fd4095125ad0b, type: 3}
 --- !u!114 &1520749434 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4422827780697716506, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -3971,9 +3997,11 @@ GameObject:
   - component: {fileID: 1875791753}
   - component: {fileID: 1875791752}
   - component: {fileID: 1875791751}
-  m_Layer: 0
+  - component: {fileID: 1875791757}
+  - component: {fileID: 1875791756}
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (Nomal_monster(Quiddy))
-  m_TagString: Untagged
+  m_TagString: Character
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4098,12 +4126,60 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1875791750}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3, y: -0.5, z: 0}
+  m_LocalPosition: {x: 3, y: 0, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1875791756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875791750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10a5dd13abf53544cb05c5678d827ff2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _maxHp: 70
+  _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
+  _yCorrectionValue: 0
+  _distanceForEndMove: 0.01
+  _moveSpeed: 10
+  testTrigger: 0
+  testTarget: {fileID: 0}
+--- !u!61 &1875791757
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875791750}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0.05146295, y: 0.14393738}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.5518584, y: 0.80964035}
+  m_EdgeRadius: 0
 --- !u!114 &1879783910 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2438684912398110377, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -4365,6 +4441,7 @@ GameObject:
   - component: {fileID: 2031780009}
   - component: {fileID: 2031780008}
   - component: {fileID: 2031780006}
+  - component: {fileID: 2031780007}
   m_Layer: 0
   m_Name: DummyCharacter
   m_TagString: Untagged
@@ -4394,6 +4471,32 @@ MonoBehaviour:
   _moveSpeed: 10
   testTrigger: 0
   testTarget: {fileID: 0}
+--- !u!61 &2031780007
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031780005}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
 --- !u!95 &2031780008
 Animator:
   serializedVersion: 3
@@ -4716,7 +4819,7 @@ GameObject:
   - component: {fileID: 2143281298}
   - component: {fileID: 2143281297}
   - component: {fileID: 2143281303}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spine Mecanim GameObject (03CharacterMotion_05Shaman)
   m_TagString: Character
   m_Icon: {fileID: 0}
@@ -4731,7 +4834,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2143281295}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3, y: 0, z: 0}
+  m_LocalPosition: {x: -3, y: 0, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
