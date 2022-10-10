@@ -145,7 +145,7 @@ public class PlayerInteraction : MonoBehaviour
             CardRearrangement();
         }
 
-        _selectedTargets.Clear(); // 같은 태그 없을 경우 클리어
+        ResetInteraction(); // 같은 태그 없을 경우 클리어
     }
 
     // 마우스 포인터가 현재 위치에서 콜라이더와 충돌했는지 검사
@@ -183,6 +183,13 @@ public class PlayerInteraction : MonoBehaviour
                 break;
         }
     }
+
+    // 입력 리셋
+    private void ResetInteraction()
+    {
+        _selectedTargets.Clear();
+        PathFinder._Instance.DrawTileDeafult();
+    }
     #endregion
 
     #region InteractMethod
@@ -193,16 +200,43 @@ public class PlayerInteraction : MonoBehaviour
         if (!_selectedTargets[0].CompareTag("Character")) // 캐릭터가 선택된 경우가 아니면 클리어
             _selectedTargets.Clear();
 
+        if(_selectedTargets.Count == 1)
+        {
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
+            PathFinder._Instance.DrawRange(nodes, Color.red, 2);
+        }
+
         if(_selectedTargets.Count == 2) // 딱 타겟이 둘일 때만
         {
-            Character mover = _selectedTargets[0].GetComponent<Character>();
-            if (DataController._Instance.ComsumeAP()) // AP 소모 후 사용 했는지 여부
-            {
-                mover.RegistTargetForMoving(_selectedTargets[1].gameObject); // AP 소모 완료 이후 움직임
-            }
-            else { Debug.Log("AP 없음"); }
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 2);
 
-            _selectedTargets.Clear(); // 목표 달성했으니 클리어
+            bool isExist = false;
+            Tile t = _selectedTargets[1].GetComponent<Tile>();
+            for (int i = 0; i < list.Count; i++)
+            {
+                if (list[i]._tile == t)
+                {
+                    isExist = true;
+                    break;
+                }
+            }
+
+            if (isExist)
+            {
+                Character mover = _selectedTargets[0].GetComponent<Character>();
+                if (DataController._Instance.ComsumeAP()) // AP 소모 후 사용 했는지 여부
+                {
+                    mover.RegistTargetForMoving(_selectedTargets[1].GetComponent<Tile>()); // AP 소모 완료 이후 움직임
+                }
+                else { Debug.Log("AP 없음"); }
+
+                ResetInteraction(); // 목표 달성했으니 클리어
+            }
+            else
+            {
+                _selectedTargets.RemoveAt(1);
+            }
         }
     }
 
