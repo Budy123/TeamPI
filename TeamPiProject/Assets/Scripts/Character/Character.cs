@@ -5,6 +5,41 @@ using System.Diagnostics;
 using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 
+/*[SerializeField]
+public abstract class Condition
+{
+    public enum ConditionType
+    {
+        Attack, Defense, PreTurn
+    }
+
+    public int _round = 1;
+    public ConditionType _type;
+    public abstract void ProcCondition();
+}
+
+public class TurnCondition : Condition
+{
+    TurnCondition() { _type = ConditionType.PreTurn; }
+
+    public override void ProcCondition()
+    {
+        throw new NotImplementedException();
+    }
+}
+
+public class BattleCondition : Condition
+{
+    public float _buffValue = 0f;
+
+    BattleCondition() { _type = ConditionType.Attack; }
+    public override void ProcCondition()
+    {
+        throw new NotImplementedException();
+    }
+}*/
+
+[RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
 {
     [Header("HP option")]
@@ -19,6 +54,7 @@ public class Character : MonoBehaviour
     [SerializeField] public float _originDamage = 20f;
     [SerializeField] public float _buffValue = 0f;
     [SerializeField] public int _round = 1;
+    //[SerializeField] public List<Condition> _conditions;
 
     // 이동 관련
     [Header("Moving option")]
@@ -89,6 +125,58 @@ public class Character : MonoBehaviour
         if (targetIsCharacter)
         {
             target.transform.position = pos;
+        }
+    }
+
+    public virtual void HitCharacter(Character attacker, float damage)
+    {
+        Debug.Log("공격 계산");
+
+        float finalDamage = damage;
+
+        // 피격 데미지 처리(피격 데미지 감소 등)
+
+        _currentHp -= finalDamage;
+    }
+
+    public virtual void AttackCharacter(Character defenser)
+    {
+        float damage = _originDamage;
+
+        // 공격 데미지 처리(데미지 뻥튀기 버프 등)
+
+        defenser.HitCharacter(this, damage);
+    }
+
+    // 본 메소드는 attacker가 한 칸 범위에 있을 때를 상정하고 제작함
+    public void KnockBack(Transform attacker, int count)
+    {
+        Vector2 dir = ((Vector2)transform.position - (Vector2)attacker.position).normalized;
+
+        // 타일 계산
+        
+        Tile tile = null;
+        for(int i = count; i > 0; i--)
+        {
+            int horizontal = dir.y == 0 ? 2 : 1;
+
+            Collider2D[] objs = Physics2D.OverlapCircleAll((Vector2)transform.position + dir * count * horizontal, 0.05f); // 해당 위치 타일 검사
+            for (int objIndex = 0; objIndex < objs.Length; objIndex++)
+            {
+                if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
+                {
+                    tile = objs[objIndex].gameObject.GetComponent<Tile>();
+                    break;
+                }
+            }
+
+            if (tile != null)
+                break;
+        }
+        
+        if(tile != null)
+        {
+            RegistTargetForMoving(tile);
         }
     }
 }

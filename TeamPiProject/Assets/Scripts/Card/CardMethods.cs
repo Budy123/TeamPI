@@ -21,9 +21,12 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - get shield");
     }
 
-    public void KnockBack()
+    public void KnockBack(int order) // 예를 들어 넉백은 카드 뽑기 = 0, 적 선택 + 데미지 + 넉백 = 1이므로, order = 1
     {
-        Debug.Log("card methods - knockback");
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+        objs[order].GetComponent<Character>().KnockBack(pc.transform, 1);
     }
 
     public void TargetMove()
@@ -49,11 +52,9 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - un buff");
     }
 
-    public void PickCard(int num)
+    public void PickCard()
     {
         Debug.Log("card methods - pick card");
-
-        CardManager._Instance.CardToHand(num);
     }
 
     public void MakeTile()
