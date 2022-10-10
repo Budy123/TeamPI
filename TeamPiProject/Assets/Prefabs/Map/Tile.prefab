@@ -100,6 +100,7 @@ MonoBehaviour:
   _defaultSprite: {fileID: 21300000, guid: 987f4c92d172ce34592eefd692c9f5f1, type: 3}
   _objectOnTile: {fileID: 0}
   _tileIsActive: 0
+  _size: {x: 1.7, y: 1}
 --- !u!60 &1181349617659157160
 PolygonCollider2D:
   m_ObjectHideFlags: 0
