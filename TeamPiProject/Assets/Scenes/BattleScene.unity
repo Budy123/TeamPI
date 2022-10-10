@@ -895,7 +895,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481965807}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1, y: 0, z: 0}
+  m_LocalPosition: {x: -1, y: 0, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
@@ -2502,29 +2502,13 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 493221683855120755, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 1464242763647060672, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2468393395606641149, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3717159068781426874, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 4422827779432958182, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: _objectOnTile
       value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 5061664677181083199, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5162631352134041190, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: m_Enabled
@@ -2537,18 +2521,6 @@ PrefabInstance:
     - target: {fileID: 6928154840141649844, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: _objectOnTile
       value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 8344511800803634024, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8344511801173169255, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 8344511801209249727, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
-      propertyPath: m_Layer
-      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8344511802275823876, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: m_RootOrder
@@ -3138,7 +3110,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1140904134}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2, y: 1, z: 0}
+  m_LocalPosition: {x: -2, y: 1, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
@@ -3568,7 +3540,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58b5b092b15d314438fd6809fb6e8fbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  icon: {fileID: 21300000, guid: 990206a20bf14de47a8fd4095125ad0b, type: 3}
 --- !u!114 &1520749434 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4422827780697716506, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -4026,6 +3997,8 @@ GameObject:
   - component: {fileID: 1875791753}
   - component: {fileID: 1875791752}
   - component: {fileID: 1875791751}
+  - component: {fileID: 1875791757}
+  - component: {fileID: 1875791756}
   m_Layer: 3
   m_Name: Spine Mecanim GameObject (Nomal_monster(Quiddy))
   m_TagString: Character
@@ -4153,12 +4126,60 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1875791750}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3, y: 0, z: 0}
+  m_LocalPosition: {x: 3, y: 0, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1875791756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875791750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10a5dd13abf53544cb05c5678d827ff2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _maxHp: 70
+  _currentHp: 70
+  _originDamage: 20
+  _buffValue: 0
+  _round: 1
+  _yCorrectionValue: 0
+  _distanceForEndMove: 0.01
+  _moveSpeed: 10
+  testTrigger: 0
+  testTarget: {fileID: 0}
+--- !u!61 &1875791757
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875791750}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0.05146295, y: 0.14393738}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 1.5518584, y: 0.80964035}
+  m_EdgeRadius: 0
 --- !u!114 &1879783910 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2438684912398110377, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -4813,7 +4834,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2143281295}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3, y: 0, z: 0}
+  m_LocalPosition: {x: -3, y: 0, z: -1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
