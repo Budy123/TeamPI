@@ -53,12 +53,12 @@ public class CardMethods : MonoBehaviour
 
     public void DmgDeBuff(Sprite icon)
     {
-        Debug.Log("Buff-약화 1");
+        Debug.Log("Buff-약화");
     }
 
     public void UnBuff()
     {
-        Debug.Log("card methods - un buff");
+        Debug.Log("card methods - 상태이상 회복");
     }
 
     public void PickCard(int num)
