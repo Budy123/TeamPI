@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Spine.Unity;
 using UnityEngine.Events;
 
 public class PlayerInteraction : SingleTone<PlayerInteraction>
@@ -224,6 +225,10 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 입력 리셋
     private void ResetInteraction()
     {
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
+        if(pc)
+            pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
+
         _isCardMethod = false;
         _curCardEvent = null;
         _curCardData = null;
@@ -295,6 +300,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
             PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance);
 
+            pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
             CardManager._Instance.GetCardEnlarge(_curCardData);
             _cardIsUp = true;
             _isCardMethod = true;

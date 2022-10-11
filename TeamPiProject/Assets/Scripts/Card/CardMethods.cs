@@ -62,9 +62,10 @@ public class CardMethods : MonoBehaviour
     }
 
     public void PickCard(int num)
-    {
-        Debug.Log("card methods - pick card");
+    { 
         CardManager._Instance.CardToHand(num);
+
+        Debug.Log("card methods - pick card");
     }
 
     public void MakeTile()
