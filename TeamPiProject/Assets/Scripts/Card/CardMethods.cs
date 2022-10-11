@@ -45,7 +45,8 @@ public class CardMethods : MonoBehaviour
 
     public void DmgBuff(Sprite icon)
     {
-        BuffManager._Instance.CreateBuff(1, icon);
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        objs[1].GetComponent<PlayerCharacter>()._statusUI.GetComponent<BuffManager>().CreateBuff(1, icon);
 
         Debug.Log("Buff-°ø°Ý·Â »ó½Â 1");
     }
