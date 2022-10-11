@@ -12,7 +12,17 @@ public class CardMethods : MonoBehaviour
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target);
+        pc.AttackCharacter(target, pc._originDamage);
+        Debug.Log("card methods - hp changed");
+    }
+
+    public void HpChangedHeal(int order)
+    {
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+        Character target = objs[order].GetComponent<Character>();
+        pc.AttackCharacter(target, -pc._originDamage);
         Debug.Log("card methods - hp changed");
     }
 
