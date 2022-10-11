@@ -26,6 +26,15 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     [SerializeField] private int moveCount;
     private PlayerCharacter _curSelectedCharacter;
 
+
+
+    // 임시
+    public void OnClickReset()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene("BattleScene");
+    }
+
+
     #region UnityEventMethod
     // 유니티 이벤트 함수
     private void Start()

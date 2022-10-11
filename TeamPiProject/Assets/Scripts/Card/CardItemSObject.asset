@@ -44,8 +44,8 @@ MonoBehaviour:
             m_CallState: 2
     _name: "\uACF5\uACA9(\uBC29\uD328\uAE30\uC0AC)"
     _description: "\uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD574\uB97C 10\uC8FC\uACE0,
-      \uB300\uC0C1\uC744 1\uCE78 \uB4A4\uB85C \uB355\uBC31\uC2DC\uD0B5\uB2C8\uB2E4."
-    _sprite: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+      \uB300\uC0C1\uC744 1\uCE78 \uB4A4\uB85C \uB109\uBC31\uC2DC\uD0B5\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: ba0c3c2b5d8d8f0409bc6e19b449d100, type: 3}
     _caster: 1
     _cost: 1
     _distance: 1
@@ -70,7 +70,7 @@ MonoBehaviour:
             m_CallState: 2
     _name: "\uBC29\uC5B4\uD0DC\uC138"
     _description: "\uBC29\uC5B4\uB3C4\uB97C 10 \uC5BB\uB294\uB2E4."
-    _sprite: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: 360ed592b0dd2c543a9ac6c6dd015b0b, type: 3}
     _caster: 1
     _cost: 1
     _distance: 1
@@ -108,7 +108,7 @@ MonoBehaviour:
     _name: "\uB098\uC774\uC2A4 \uC138\uC774\uBE0C!"
     _description: "\uC120\uD0DD\uD55C \uC544\uAD70\uACFC \uC704\uCE58\uB97C \uAD50\uD658\uD569\uB2C8\uB2E4.
       \uC774\uD6C4 \uBC29\uC5B4\uB3C4\uB97C 10 \uC5BB\uC2B5\uB2C8\uB2E4."
-    _sprite: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: 7189e81c03b35a84bb4bbbdca457fd69, type: 3}
     _caster: 1
     _cost: 1
     _distance: 2
@@ -133,7 +133,7 @@ MonoBehaviour:
             m_CallState: 2
     _name: "\uACF5\uACA9(\uAD81\uC218)"
     _description: "\uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4."
-    _sprite: {fileID: -275323430709717272, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: 2f306d062ec8bba4da7d8a3dd6d06132, type: 3}
     _caster: 4
     _cost: 1
     _distance: 4
@@ -175,7 +175,7 @@ MonoBehaviour:
     _name: "\uBB34\uBE59\uC0F7"
     _description: "1\uCE78 \uC774\uB3D9 \uD6C4, \uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD574\uB97C
       10 \uC90D\uB2C8\uB2E4."
-    _sprite: {fileID: -275323430709717272, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: e3590ca3e2c534c4a8c9baad71779a59, type: 3}
     _caster: 4
     _cost: 1
     _distance: 3
@@ -201,7 +201,7 @@ MonoBehaviour:
     _name: "\uD3ED\uBC1C \uD654\uC0B4"
     _description: "\uBC94\uC704 \uB0B4 \uB300\uC0C1\uB4E4\uC5D0\uAC8C \uD53C\uD574\uB97C
       10 \uC90D\uB2C8\uB2E4."
-    _sprite: {fileID: -275323430709717272, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: 8717774faf986d8479c490ae96cfa6c0, type: 3}
     _caster: 4
     _cost: 1
     _distance: 2
@@ -226,7 +226,7 @@ MonoBehaviour:
             m_CallState: 2
     _name: "\uCE58\uC720"
     _description: "\uC544\uAD70 1\uBA85\uC5D0\uAC8C \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uC2DC\uD0B5\uB2C8\uB2E4."
-    _sprite: {fileID: 1773388787479698057, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: f62df6013457b0a428b76c069a4a72e4, type: 3}
     _caster: 5
     _cost: 1
     _distance: 2
@@ -252,7 +252,7 @@ MonoBehaviour:
     _name: "\uC6A9\uAE30\uC758 \uCD95\uBCF5"
     _description: "\uC544\uAD70 1\uBA85\uC5D0\uAC8C '\uACF5\uACA9\uB825 \uC0C1\uC2B9'
       1\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
-    _sprite: {fileID: 1773388787479698057, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: 68ca3e3a11a97014095134531ddc164b, type: 3}
     _caster: 5
     _cost: 1
     _distance: 2
@@ -277,7 +277,7 @@ MonoBehaviour:
             m_CallState: 2
     _name: "\uC131\uAD11"
     _description: "\uC801 1\uBA85\uC5D0\uAC8C '\uC57D\uD654' 1\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
-    _sprite: {fileID: 1773388787479698057, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+    _sprite: {fileID: 21300000, guid: 68ca3e3a11a97014095134531ddc164b, type: 3}
     _caster: 5
     _cost: 1
     _distance: 2
@@ -302,7 +302,7 @@ MonoBehaviour:
             m_CallState: 2
     _name: "\uBCF4\uAE09\uD488"
     _description: "\uB371\uC5D0\uC11C \uCE74\uB4DC 2\uC7A5\uC744 \uBF51\uC2B5\uB2C8\uB2E4."
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: 59464dc233e5d7e409405d4f988568db, type: 3}
     _caster: 0
     _cost: 0
     _distance: 0
@@ -328,7 +328,7 @@ MonoBehaviour:
     _name: "\uC0BD"
     _description: "\uBE44\uC5B4\uC788\uB294 \uD0C0\uC77C \uCE78\uC5D0 \uD0C0\uC77C\uC744
       1\uAC1C \uC0DD\uC131\uD569\uB2C8\uB2E4."
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: a953e5347b6c8fb4ebba43d7b2af3b00, type: 3}
     _caster: 0
     _cost: 0
     _distance: 0
@@ -354,7 +354,7 @@ MonoBehaviour:
     _name: "\uC0C1\uD0DC \uC774\uC0C1 \uD68C\uBCF5\uC81C"
     _description: "\uC544\uAD70 1\uBA85\uC758 \uC0C1\uD0DC \uC774\uC0C1\uC744 \uBAA8\uB450
       \uD68C\uBCF5\uC2DC\uD0B5\uB2C8\uB2E4."
-    _sprite: {fileID: 0}
+    _sprite: {fileID: 21300000, guid: 8d766e490f7d268468cc639255fc9931, type: 3}
     _caster: 0
     _cost: 0
     _distance: 0
