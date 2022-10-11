@@ -4,19 +4,12 @@ using UnityEngine;
 
 public class BuffManager : MonoBehaviour
 {
-    public static BuffManager _Instance;
-    private void Awake()
-    {
-        _Instance = this;
-    }
-
-    public List<BuffInfo> _buffList = new List<BuffInfo>();
-
     public GameObject buffPrefab;
+    public Transform buffPanel;
 
     public void CreateBuff(float du, Sprite icon)
-    {
-        GameObject obj = Instantiate(buffPrefab, transform);
+    { 
+        GameObject obj = Instantiate(buffPrefab, buffPanel.position, Static.QI, transform);
         obj.GetComponent<BuffInfo>().Init(du);
         obj.GetComponent<UnityEngine.UI.Image>().sprite = icon;
     }

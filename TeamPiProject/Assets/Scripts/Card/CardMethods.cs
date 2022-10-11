@@ -6,27 +6,13 @@ using Spine.Unity;
 
 public class CardMethods : MonoBehaviour
 {
-    public void OutLine()
+    public void HpChanged()
     {
-        gameObject.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
-    }
-
-    public void HpChanged(int order)
-    {
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-        Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target);
         Debug.Log("card methods - hp changed");
     }
 
     public void GetShield()
     {
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-        pc.AddSheild(10);
         Debug.Log("card methods - get shield");
     }
 
@@ -38,19 +24,16 @@ public class CardMethods : MonoBehaviour
         objs[order].GetComponent<Character>().KnockBack(pc.transform, 1);
     }
 
-    public void TargetMove(int order)
+    public void TargetMove()
     {
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-        pc.ExchangePosition(objs[order], !objs[order].CompareTag("Tile"));
-
         Debug.Log("card methods - target move");
     }
 
     public void DmgBuff(Sprite icon)
     {
-        BuffManager._Instance.CreateBuff(1, icon);
+        //엄청많이수정해야함
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        objs[1].GetComponent<PlayerCharacter>()._statusUI.GetComponent<BuffManager>().CreateBuff(1, icon);
 
         Debug.Log("Buff-공격력 상승 1");
     }
@@ -62,7 +45,7 @@ public class CardMethods : MonoBehaviour
 
     public void UnBuff()
     {
-        Debug.Log("card methods - un buff");
+        Debug.Log("card methods - 상태이상 회복");
     }
 
     public void PickCard(int num)
