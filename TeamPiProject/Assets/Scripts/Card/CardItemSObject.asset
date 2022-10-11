@@ -282,7 +282,7 @@ MonoBehaviour:
     _cost: 1
     _distance: 2
     _useType: 1
-    _percentage: 9
+    _percentage: 1
   - _methods:
     - _tag: Card
       _methods:
@@ -333,7 +333,7 @@ MonoBehaviour:
     _cost: 0
     _distance: 0
     _useType: 4
-    _percentage: 1
+    _percentage: 0
   - _methods:
     - _tag: Character
       _methods:
@@ -359,4 +359,4 @@ MonoBehaviour:
     _cost: 0
     _distance: 0
     _useType: 0
-    _percentage: 1
+    _percentage: 0
