@@ -130,6 +130,14 @@ public class Character : MonoBehaviour
         Vector3 pos = transform.position;
         transform.position = target.transform.position;
 
+        if (target.tag == "Tile")
+        {
+            if(_curTile != null)
+                _curTile._ObjectOnTile = null;
+            _curTile = target.GetComponent<Tile>();
+            _curTile._ObjectOnTile = gameObject;
+        }
+            
         if (targetIsCharacter)
         {
             target.transform.position = pos;
