@@ -175,9 +175,9 @@ public class PathFinder : SingleTone<PathFinder>
         Vector3 vec = nodes[tileCount, tileCount]._tile.transform.position + _mapPos;
         Pos worldOrigin = new Pos((int)vec.x, (int)vec.y);
 
-        if (IsOutOfRange(_mapWidth, _mapHeight, origin + pos, worldOrigin)   // 맵 바깥이거나
-            || !nodes[calX, calY]._isPass                       // 지나갈 수 없는 타일이거나
-            || close.Contains(nodes[calX, calY]))               // 닫힌 리스트에 들어간 노드라면
+        if (IsOutOfRange(_mapWidth, _mapHeight, origin + pos, worldOrigin)              // 맵 바깥이거나
+            || (!nodes[calX, calY]._isPass || !nodes[calX,calY]._tile._tileIsActive)    // 지나갈 수 없는 타일이거나
+            || close.Contains(nodes[calX, calY]))                                       // 닫힌 리스트에 들어간 노드라면
             return;
 
         Node neighbor = nodes[calX, calY];
@@ -227,7 +227,7 @@ public class PathFinder : SingleTone<PathFinder>
     }
 
     // 길찾기 알고리즘을 적용해 이동 가능한 범위를 계산
-    public List<Node> GetMovableRangeBasePathFinding(Node[,] nodes, int range)
+    public List<Node> GetMovableRangeBasePathFinding(Node[,] nodes, int range, bool usePass)
     {
         List<Node> result = new List<Node>();
         int origin = (int)(nodes.GetLength(0) * 0.5f);
@@ -235,7 +235,7 @@ public class PathFinder : SingleTone<PathFinder>
         {
             for (int j = 0; j < nodes.GetLength(1); j++)
             {
-                if (nodes[i, j] != null && nodes[i, j]._isPass)
+                if (nodes[i, j] != null && (nodes[i, j]._isPass || !usePass) && nodes[i,j]._tile._tileIsActive)
                 {
                     CalculatePath(nodes, nodes[origin, origin]._pos, nodes[i, j]._pos, _maxRoadLenght);
                     if (_finalList.Count - 1 <= range)
@@ -257,7 +257,7 @@ public class PathFinder : SingleTone<PathFinder>
     }
 
     // 해당하는 범위 내의 타일을 지정한 색으로 변경
-    public void DrawRange(Node[,] nodes, Color drawColor, int range)
+    public void DrawRange(Node[,] nodes, Color drawColor, int range, bool usePass)
     {
         DrawTileDeafult();
 
@@ -266,7 +266,7 @@ public class PathFinder : SingleTone<PathFinder>
             _tiles[i].ChangeColor(_tiles[i]._DefaultColor);
         }
 
-        List<Node> activeNodes = GetMovableRangeBasePathFinding(nodes, range);
+        List<Node> activeNodes = GetMovableRangeBasePathFinding(nodes, range, usePass);
 
         for (int i = 0; i < activeNodes.Count; i++)
         {
@@ -275,7 +275,7 @@ public class PathFinder : SingleTone<PathFinder>
     }
 
     // 이동 가능한 타일을 구하고, 그 후 Draw
-    public void ProcMovableRange(int range, Color drawColor)
+    public void ProcMovableRange(int range, Color drawColor, bool usePass)
     {
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
         RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 20, _tileLayer);
@@ -283,7 +283,7 @@ public class PathFinder : SingleTone<PathFinder>
         if (hit.collider != null)
         {
             Node[,] nodes = CalculateMovableRange(hit.transform.position, _maxRoadLenght);
-            DrawRange(nodes, drawColor, range);
+            DrawRange(nodes, drawColor, range, usePass);
         }
     }
 

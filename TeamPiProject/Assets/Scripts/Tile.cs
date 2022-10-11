@@ -30,10 +30,11 @@ public class Tile : MonoBehaviour
     {
         _rend = GetComponent<SpriteRenderer>();
         _coll = GetComponent<BoxCollider2D>();
-        ChangeColor(_defaultColor);
-        ChangeSprite(_defaultSprite);
+        //ChangeColor(_defaultColor);
+        //ChangeSprite(_defaultSprite);
         _rend.size = _size;
         _objectOnTile = null;
+        _tileIsActive = (_rend.sprite != null);
     }
 
     public void ChangeColor(Color color)
