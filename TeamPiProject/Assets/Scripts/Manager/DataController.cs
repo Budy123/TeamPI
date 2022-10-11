@@ -1,0 +1,32 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class DataController : SingleTone<DataController>
+{
+    // new를 통한 생성 방지
+    protected DataController() { }
+
+    // AP
+    public int _CurrentAP { get { return _currentAP; } }
+    [SerializeField]private int _currentAP; // ap는 ConsumeAP 함수로 사용할 것.
+    public int _MaxAP { get { return _maxAP; } set { _maxAP = value; } }
+    [SerializeField] private int _maxAP;
+
+    // UI
+    [SerializeField] private NumberUI _apUI;
+
+    // AP 사용 함수
+    public bool ComsumeAP(int ap = 1)
+    {
+        bool apExistance = _currentAP >= ap;
+        if (apExistance)
+            _currentAP -= ap;
+
+        _apUI.UpdateUI(_currentAP, _maxAP);
+
+        return apExistance;
+    }
+
+    public void SetAP(int value) => _currentAP = value;
+}

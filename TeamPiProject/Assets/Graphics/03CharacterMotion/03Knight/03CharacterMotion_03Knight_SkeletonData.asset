@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
+  m_Name: 03CharacterMotion_03Knight_SkeletonData
+  m_EditorClassIdentifier: 
+  atlasAssets:
+  - {fileID: 11400000, guid: c124a6a8017015e4b92c20c74ac7953e, type: 2}
+  scale: 0.0025
+  skeletonJSON: {fileID: 4900000, guid: 5d3744de9289e744d8948f4e4519cc9a, type: 3}
+  isUpgradingBlendModeMaterials: 0
+  blendModeMaterials:
+    requiresBlendModeMaterials: 1
+    applyAdditiveMaterial: 0
+    additiveMaterials: []
+    multiplyMaterials:
+    - pageName: 03CharacterMotion_03Knight.png
+      material: {fileID: 2100000, guid: 1f8484726423c9f4182515c386575022, type: 2}
+    screenMaterials:
+    - pageName: 03CharacterMotion_03Knight.png
+      material: {fileID: 2100000, guid: 81c4721bf7b41d44aaabb3a6382ef21f, type: 2}
+  skeletonDataModifiers: []
+  fromAnimation: []
+  toAnimation: []
+  duration: []
+  defaultMix: 0.2
+  controller: {fileID: 9100000, guid: f09a6301cb142a94eb3ce5cb4488d4eb, type: 2}
