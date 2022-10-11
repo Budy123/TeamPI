@@ -24,6 +24,8 @@ public class CardItem
     public int _caster; //시전 직업
     public int _cost; //ap비용
     public int _distance; //사거리 범위
+    public int _useType; //사거리 타입
+
     public float _percentage = 1; //뽑힐 확률
 }
 
