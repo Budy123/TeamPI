@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using Spine.Unity;
 
 public class PlayerInteraction : SingleTone<PlayerInteraction>
 {
@@ -193,6 +194,9 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 입력 리셋
     private void ResetInteraction()
     {
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
+        pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = false; //out line
+
         _isCardMethod = false;
         _curCardEvent = null;
         _curCardData = null;
@@ -261,6 +265,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             if(_curCardData._cardItem._caster != 0)
                 PlayerManager._Instance.SetPlayer(pc);
 
+            pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true; //out line
             CardManager._Instance.GetCardEnlarge(_curCardData);
             _cardIsUp = true;
             _isCardMethod = true;

@@ -6,11 +6,6 @@ using Spine.Unity;
 
 public class CardMethods : MonoBehaviour
 {
-    public void OutLine()
-    {
-        gameObject.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
-    }
-
     public void HpChanged()
     {
         Debug.Log("card methods - hp changed");
