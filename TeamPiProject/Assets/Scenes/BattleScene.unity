@@ -4460,6 +4460,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 743175448}
     m_Modifications:
+    - target: {fileID: 5502196108823903412, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: buffPrefab
+      value: 
+      objectReference: {fileID: 7566451457599820489, guid: 823d2391cba3cf54298a2cf1a0e08817, type: 3}
     - target: {fileID: 5502196110471841317, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_Name
       value: MemberStatusPanel

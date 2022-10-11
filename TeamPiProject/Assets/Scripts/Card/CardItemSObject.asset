@@ -245,7 +245,7 @@ MonoBehaviour:
     _caster: 5
     _cost: 1
     _distance: 2
-    _percentage: 9
+    _percentage: 1
   - _methods:
     - _tag: 
       _methods:
