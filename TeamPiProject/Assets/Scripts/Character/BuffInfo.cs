@@ -5,31 +5,31 @@ using UnityEngine.UI;
 
 public class BuffInfo : MonoBehaviour
 {
-    public float _duration;
-    public float _currentTime;
-    public Image _icon;
+    public float duration;
+    public float currentTime;
+    public Image icon;
 
     private void Awake()
     {
-        _icon = GetComponent<Image>();
+        icon = GetComponent<Image>();
     }
 
     public void Init(float du)
     {
-        _duration = du;
-        _currentTime = _duration;
+        duration = du;
+        currentTime = duration;
 
         Execute();
     }
 
     public void Execute()
     {
-        BuffManager._Instance._buffList.Add(this);
+        Character._Instance._buffList.Add(this);
     }
 
     public void DeActivation()
     {
-        BuffManager._Instance._buffList.Remove(this);
+        //_buffList.Remove(this);
         Destroy(gameObject);
     }
 }
