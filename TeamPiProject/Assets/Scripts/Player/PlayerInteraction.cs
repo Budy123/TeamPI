@@ -102,20 +102,27 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
                 if (_curCardEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
                 {
-                    // 범위 내에 존재하는지 검사
-                    PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
-                    PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-                    List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance, hitTag == "Tile");
-
                     bool isExist = false;
-                    for (int i = 0; i < list.Count; i++)
+
+                    // 범위 내에 존재하는지 검사
+                    if (_curCardData._cardItem._useType != 0)
                     {
-                        if ((Vector2)list[i]._tile.transform.position == (Vector2)_selectedTargets[1].transform.position)
+                        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
+                        PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+                        List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance, hitTag == "Tile");
+
+
+                        for (int i = 0; i < list.Count; i++)
                         {
-                            isExist = true;
-                            break;
+                            if ((Vector2)list[i]._tile.transform.position == (Vector2)_selectedTargets[1].transform.position)
+                            {
+                                isExist = true;
+                                break;
+                            }
                         }
                     }
+                    else { isExist = true; }
+                    
 
                     // 존재한다면 이벤트 실행
                     if (isExist)
@@ -308,10 +315,21 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 PlayerManager._Instance.SetPlayer(pc);
             }
 
-            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance, _selectedTargets[0].CompareTag("Tile"));
+            switch (_curCardData._cardItem._useType)
+            {
+                case 0: // 즉발사용
 
-            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+                    break;
+                case 1: // 적선택
+                case 2: // 아군 선택
+                case 3: // 타일 선택
+                case 4: // 맵 전체
+                    PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+                    PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance, _selectedTargets[0].CompareTag("Tile"));
+                    _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+                    break;
+            }
+
             CardManager._Instance.GetCardEnlarge(_curCardData);
             _cardIsUp = true;
             _isCardMethod = true;
