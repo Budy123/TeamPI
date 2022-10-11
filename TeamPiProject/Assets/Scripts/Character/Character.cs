@@ -147,10 +147,8 @@ public class Character : MonoBehaviour
         _currentHp -= finalDamage;
     }
 
-    public virtual void AttackCharacter(Character defenser)
+    public virtual void AttackCharacter(Character defenser, float damage)
     {
-        float damage = _originDamage;
-
         // 공격 데미지 처리(데미지 뻥튀기 버프 등)
 
         defenser.HitCharacter(this, damage);
