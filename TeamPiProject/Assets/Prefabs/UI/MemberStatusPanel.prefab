@@ -88,8 +88,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8c6994f408648a42ab530bf769b93a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _buffList: []
-  buffPrefab: {fileID: 7566451457599820489, guid: ec30eef80c0d31a48b2fe756892ea43c, type: 3}
+  _buffPrefab: {fileID: 0}
+  _buffPanel: {fileID: 0}
 --- !u!1 &5502196109596729674
 GameObject:
   m_ObjectHideFlags: 0
@@ -611,6 +611,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3423220852174014717, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 24ee95d0ce62ee74b830e83da023700b, type: 3}
     - target: {fileID: 3901166958587281557, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
       propertyPath: m_Name
       value: MemberStatusUI_3
@@ -726,6 +730,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3423220852174014717, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 4e4dfd3f45299de479fcef3f02020f6a, type: 3}
     - target: {fileID: 3901166958587281557, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
       propertyPath: m_Name
       value: MemberStatusUI_2

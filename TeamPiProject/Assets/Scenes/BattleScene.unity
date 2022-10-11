@@ -2957,17 +2957,6 @@ MonoBehaviour:
   _statusUI: {fileID: 305287457}
   _facecut: {fileID: 0}
   _casterID: 4
---- !u!114 &1147775425 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3792880090031574373, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
-  m_PrefabInstance: {fileID: 1388832573}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1156678741 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5246090965561165537, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -2984,17 +2973,6 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 3605562794551279804, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
   m_PrefabInstance: {fileID: 820891247}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1171438076 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3792880090982667157, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
-  m_PrefabInstance: {fileID: 1388832573}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1179040545 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 920990754752179752, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -3050,18 +3028,42 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 523466843}
     m_Modifications:
+    - target: {fileID: 26246321269599478, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_RootOrder
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2382219734049240920, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: m_Name
       value: EnemyStatusUI
       objectReference: {fileID: 0}
+    - target: {fileID: 2438055349135137195, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_RootOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3444536932460727422, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3792880090031574362, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3792880090982667146, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: _hpGauge._gaugeText
       value: 
-      objectReference: {fileID: 1171438076}
+      objectReference: {fileID: 0}
     - target: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: _hpGauge._gaugeImage
       value: 
-      objectReference: {fileID: 1147775425}
+      objectReference: {fileID: 0}
+    - target: {fileID: 4500769318263365355, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_RootOrder
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 4922784855161062179, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3779,7 +3781,7 @@ GameObject:
   - component: {fileID: 1875791756}
   m_Layer: 3
   m_Name: Spine Mecanim GameObject (Nomal_monster(Quiddy))
-  m_TagString: Character
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
