@@ -36,7 +36,9 @@ public class CardMethods : MonoBehaviour
 
     public void DmgBuff(Sprite icon)
     {
-        BuffManager._Instance.CreateBuff(1, icon);
+        //엄청많이수정해야함
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        objs[1].GetComponent<PlayerCharacter>()._statusUI.GetComponent<BuffManager>().CreateBuff(1, icon);
 
         Debug.Log("Buff-공격력 상승 1");
     }
@@ -48,7 +50,7 @@ public class CardMethods : MonoBehaviour
 
     public void UnBuff()
     {
-        Debug.Log("card methods - un buff");
+        Debug.Log("card methods - 상태이상 회복");
     }
 
     public void PickCard(int num)

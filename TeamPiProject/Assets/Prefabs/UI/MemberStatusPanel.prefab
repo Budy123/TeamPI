@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 5502196108823903415}
   - component: {fileID: 5502196108823903418}
   - component: {fileID: 5502196108823903413}
-  - component: {fileID: 5502196108823903412}
   m_Layer: 5
   m_Name: Buff
   m_TagString: Untagged
@@ -76,20 +75,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &5502196108823903412
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5502196108823903414}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f8c6994f408648a42ab530bf769b93a2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _buffList: []
-  buffPrefab: {fileID: 7566451457599820489, guid: ec30eef80c0d31a48b2fe756892ea43c, type: 3}
 --- !u!1 &5502196109596729674
 GameObject:
   m_ObjectHideFlags: 0
