@@ -24,6 +24,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 캐릭터 관련
     [Tooltip("플레이어가 AP 소모 이동 시 이동 가능한 칸 수")]
     [SerializeField] private int moveCount;
+    private PlayerCharacter _curSelectedCharacter;
 
     #region UnityEventMethod
     // 유니티 이벤트 함수
@@ -104,7 +105,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                     // 범위 내에 존재하는지 검사
                     PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
                     PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-                    List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance);
+                    List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance, hitTag == "Tile");
 
                     bool isExist = false;
                     for (int i = 0; i < list.Count; i++)
@@ -225,14 +226,19 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 입력 리셋
     private void ResetInteraction()
     {
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
-        if(pc)
-            pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
+        if (_curSelectedCharacter != null)
+        {
+            if (_curSelectedCharacter)
+                _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
 
-        _isCardMethod = false;
+            _curSelectedCharacter = null;
+            
+        }
+
         _curCardEvent = null;
         _curCardData = null;
         _curCardEventStack = null;
+        _isCardMethod = false;
         _selectedTargets.Clear();
         PathFinder._Instance.DrawTileDeafult();
     }
@@ -249,13 +255,15 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.red, moveCount);
+            PathFinder._Instance.DrawRange(nodes, Color.red, moveCount, true);
+            _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
+            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }
 
         if(_selectedTargets.Count == 2) // 딱 타겟이 둘일 때만
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, moveCount);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, moveCount, true);
 
             bool isExist = false;
             Tile t = _selectedTargets[1].GetComponent<Tile>();
@@ -295,12 +303,15 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_curCardData._cardItem._caster == 0 || pc != null)
         {
             if(_curCardData._cardItem._caster != 0)
+            {
+                _curSelectedCharacter = pc;
                 PlayerManager._Instance.SetPlayer(pc);
+            }
 
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance);
+            PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance, _selectedTargets[0].CompareTag("Tile"));
 
-            pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
             CardManager._Instance.GetCardEnlarge(_curCardData);
             _cardIsUp = true;
             _isCardMethod = true;
