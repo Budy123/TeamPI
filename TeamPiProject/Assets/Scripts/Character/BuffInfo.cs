@@ -5,19 +5,19 @@ using UnityEngine.UI;
 
 public class BuffInfo : MonoBehaviour
 {
-    public float duration;
-    public float currentTime;
-    public Image icon;
+    public float _duration;
+    public float _currentTime;
+    public Image _icon;
 
     private void Awake()
     {
-        icon = GetComponent<Image>();
+        _icon = GetComponent<Image>();
     }
 
     public void Init(float du)
     {
-        duration = du;
-        currentTime = duration;
+        _duration = du;
+        _currentTime = _duration;
 
         Execute();
     }
