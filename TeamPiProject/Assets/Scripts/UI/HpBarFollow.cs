@@ -1,10 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class HpBarFollow : MonoBehaviour
 {
+
     /*hp바가 캐릭터 머리 위에 붙어 따라다니도록 함*/
+
 
     public GameObject _hpBarFollow;
     public GameObject _canvas;

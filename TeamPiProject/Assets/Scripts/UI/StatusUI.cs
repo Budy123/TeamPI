@@ -21,4 +21,9 @@ public class StatusUI : MonoBehaviour
         _hpGauge.UpdateUI(refCharacter._CurrentHp, refCharacter._MaxHp);
         _shieldGaugeText.text = refCharacter._CurrentShield.ToString();
     }
+
+    public void UpdateEnemyUI(Enemy refCharacter)
+    {
+        _hpGauge.UpdateUI(refCharacter._CurrentHp, refCharacter._MaxHp);
+    }
 }
