@@ -282,7 +282,7 @@ MonoBehaviour:
     _cost: 1
     _distance: 2
     _useType: 1
-    _percentage: 1
+    _percentage: 9
   - _methods:
     - _tag: Card
       _methods:
