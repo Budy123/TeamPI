@@ -262,7 +262,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.red, moveCount, true);
+            PathFinder._Instance.DrawRange(nodes, Color.green, moveCount, true);
             _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
             _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }
@@ -325,7 +325,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 case 3: // 타일 선택
                 case 4: // 맵 전체
                     PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-                    PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance, _selectedTargets[0].CompareTag("Tile"));
+                    PathFinder._Instance.DrawRange(nodes, Color.green, _curCardData._cardItem._distance, _selectedTargets[0].CompareTag("Tile"));
                     _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
                     break;
             }

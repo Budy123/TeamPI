@@ -9,9 +9,9 @@ public class Enemy : Character
     [SerializeField] public StatusUI _statusUI;
     [SerializeField] private Sprite _facecut;
 
-    protected override void Start()
+    protected override void Update()
     {
-        base.Start();
+        base.Update();
         _statusUI.UpdateEnemyUI(this);
     }
 }

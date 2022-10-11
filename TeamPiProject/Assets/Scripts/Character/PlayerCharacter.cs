@@ -44,5 +44,6 @@ public class PlayerCharacter : Character
     public void AddSheild(float shieldValue)
     {
         _CurrentShield += shieldValue;
+        _statusUI.UpdateUI(this);
     }
 }
