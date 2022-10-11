@@ -24,12 +24,12 @@ public class BuffInfo : MonoBehaviour
 
     public void Execute()
     {
-        Character._Instance._buffList.Add(this);
+        BuffManager._Instance._buffList.Add(this);
     }
 
     public void DeActivation()
     {
-        //_buffList.Remove(this);
+        BuffManager._Instance._buffList.Remove(this);
         Destroy(gameObject);
     }
 }

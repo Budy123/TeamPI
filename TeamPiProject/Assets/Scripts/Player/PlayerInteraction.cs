@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
-using Spine.Unity;
 
 public class PlayerInteraction : SingleTone<PlayerInteraction>
 {
@@ -64,10 +63,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
     #region Card
     // 카드
-    public void InvokeCardMethod()
-    {
-        _isCardMethod = true;
-    }
     private void CardRearrangement()
     {
         //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
@@ -105,13 +100,48 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
                 if (_curCardEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
                 {
-                    _curCardEvent._methods.Invoke(); // 이벤트 실행
+                    // 범위 내에 존재하는지 검사
+                    PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
+                    PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+                    List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance);
 
-                    if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+                    bool isExist = false;
+                    for (int i = 0; i < list.Count; i++)
                     {
-                        // 초기화 코드
-                        ResetInteraction();
-                        CardManager._Instance.DoCard(); // 카드 삭제
+                        if ((Vector2)list[i]._tile.transform.position == (Vector2)_selectedTargets[1].transform.position)
+                        {
+                            isExist = true;
+                            break;
+                        }
+                    }
+
+                    // 존재한다면 이벤트 실행
+                    if (isExist)
+                    {
+                        if (DataController._Instance.ComsumeAP(_curCardData._cardItem._cost)) // ap 검사
+                        {
+                            _curCardEvent._methods.Invoke(); // 이벤트 실행
+
+                            if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+                            {
+                                // 초기화 코드
+                                ResetInteraction();
+                                CardManager._Instance.DoCard(); // 카드 삭제
+                            }
+                        }
+                        else 
+                        { 
+                            Debug.Log("AP 없음");
+                            // 초기화
+                            CardRearrangement(); // 카드 재정렬
+                            ResetInteraction();
+                        }
+                    }
+                    else
+                    {
+                        _selectedTargets.RemoveAt(1);
+                        _curCardEventStack.Push(_curCardEvent); // 다시 스택에 넣어줌
+                        _curCardEvent = null;
                     }
                 }
                 else
@@ -194,9 +224,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 입력 리셋
     private void ResetInteraction()
     {
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
-        pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = false; //out line
-
         _isCardMethod = false;
         _curCardEvent = null;
         _curCardData = null;
@@ -265,7 +292,9 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             if(_curCardData._cardItem._caster != 0)
                 PlayerManager._Instance.SetPlayer(pc);
 
-            pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true; //out line
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+            PathFinder._Instance.DrawRange(nodes, Color.red, _curCardData._cardItem._distance);
+
             CardManager._Instance.GetCardEnlarge(_curCardData);
             _cardIsUp = true;
             _isCardMethod = true;
