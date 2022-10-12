@@ -83,7 +83,7 @@ public class Character : MonoBehaviour
     {
         _isMoving = false;
         testTrigger = false;
-        _currentHp = _maxHp;
+        //_currentHp = _maxHp;
     }
 
     protected virtual void Update()

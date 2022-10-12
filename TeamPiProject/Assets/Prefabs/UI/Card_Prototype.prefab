@@ -417,7 +417,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1586636125
   m_SortingLayer: 1
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: 21300000, guid: 179d391dcd9ce2648b3f7e80b6f92f33, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -476,9 +476,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _backRenderers:
-  - {fileID: 6553292111472164797}
-  _middleRenderers:
   - {fileID: 8221898461657554985}
+  _middleRenderers:
+  - {fileID: 6553292111472164797}
   - {fileID: 5573608422781320317}
   - {fileID: 7841572796214049849}
   _sortingLayerName: Card
@@ -622,9 +622,9 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 926437265
-  m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingLayerID: -1586636125
+  m_SortingLayer: 1
+  m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 59464dc233e5d7e409405d4f988568db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

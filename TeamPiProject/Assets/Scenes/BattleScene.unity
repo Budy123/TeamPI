@@ -995,7 +995,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHp: 70
-  _currentHp: 70
+  _currentHp: 50
   _originDamage: 20
   _round: 1
   _buffList: []
@@ -2199,7 +2199,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 783346774}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 10, y: -4.8, z: 0}
+  m_LocalPosition: {x: 10, y: -4.8, z: 85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1826645201}
@@ -2777,11 +2777,11 @@ PrefabInstance:
       objectReference: {fileID: 1593514494}
     - target: {fileID: 6915886854968378578, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
       propertyPath: _maxAP
-      value: 100
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 6915886854968378578, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
       propertyPath: _currentAP
-      value: 100
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
@@ -3026,7 +3026,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHp: 70
-  _currentHp: 70
+  _currentHp: 50
   _originDamage: 20
   _round: 1
   _buffList: []
@@ -4951,7 +4951,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHp: 70
-  _currentHp: 70
+  _currentHp: 50
   _originDamage: 20
   _round: 1
   _buffList: []
