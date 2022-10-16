@@ -28,60 +28,6 @@ public class CardInfo : MonoBehaviour
         return caster == _cardItem._caster;
     }
 
-    void Update()
-    {
-        if (_isCardUp)
-        {
-            if (Input.GetMouseButtonDown(0))
-            {
-                //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
-                if (!_isMouseOnCard)
-                {
-                    CardManager._Instance.SetOriginOrderCM();
-                    CardManager._Instance.HandAlignment();
-                    _isCardUp = false;
-                }
-
-                else if (_isMouseOnCard && _isCardSecondClick)
-                {
-                    CardManager._Instance.DoCard();
-                    _isCardUp = false;
-                    _isCardSecondClick = false;
-                }
-            }
-        }
-    }
-
-    #region MouseEvent
-    
-    /*private void OnMouseUpAsButton()
-    {
-        _isCardUp = true;
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-        else if (_isCardUp)
-            _isCardSecondClick = true;
-    }*/
-    
-   /* private void OnMouseEnter()
-    {
-        _isMouseOnCard = true;
-    
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-    }
-    
-    private void OnMouseExit()
-    {
-        _isMouseOnCard = false;
-    
-        if (!_isCardUp)
-            CardManager._Instance.GetCardSmall(this);
-    }*/
-    
-    #endregion
-
-
     public void MakeCard(CardItem cardItem)
     {
         _cardItem = cardItem;

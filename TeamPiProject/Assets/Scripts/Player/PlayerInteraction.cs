@@ -27,7 +27,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private PlayerCharacter _curSelectedCharacter;
 
 
-
     // 임시
     public void OnClickReset()
     {
@@ -46,26 +45,25 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     {
         RaycastHit2D hit;
         bool isCollision = CheckMousePointEnter(out hit);
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButtonDown(0)) // 마우스가 클릭되었을 경우
         {
-            PlayMethodBasedTag(hit, isCollision);
+            PlayMethodBasedTag(hit, isCollision); // 해당 이벤트 실행
         }
         else
         {
-            if (isCollision)
+            if (isCollision) // 클릭되지는 않았지만, 레이가 충돌했을 경우 (호버링)
             {
-                if (hit.transform.gameObject != _hoverObj)
+                if (hit.transform.gameObject != _hoverObj) // 만약 현재 충돌 오브젝트와 과거 충돌 오브젝트가 다르다면
                 {
-                    OnHoverExit();
-                    OnHoverEnter(hit);
+                    OnHoverExit(); // 호버링 해제하고
+                    OnHoverEnter(hit); // 새로 호버링
                 }
             }
-            else
+            else // 클릭과 충돌이 모두 없다면
             {
-                if (_hoverObj != null)
+                if (_hoverObj != null) // 이전 오브젝트가 남아있을 경우
                 {
-                    OnHoverExit();
-                    _hoverObj = null;
+                    OnHoverExit(); // 호버링 해제
                 }
             }
         }
@@ -81,11 +79,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         CardManager._Instance.HandAlignment();
         _isCardMethod = false;
         _selectedTargets.Clear();
-    }
-
-    public void SelectCard() // 카드 사용 테스트용 임시 함수
-    {
-        Debug.Log("ddd");
     }
     #endregion
 
@@ -237,6 +230,8 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 }
                 break;
         }
+
+        _hoverObj = null;
     }
 
     // 입력 리셋
@@ -244,11 +239,8 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     {
         if (_curSelectedCharacter != null)
         {
-            if (_curSelectedCharacter)
-                _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
-
+            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
             _curSelectedCharacter = null;
-            
         }
 
         _curCardEvent = null;
