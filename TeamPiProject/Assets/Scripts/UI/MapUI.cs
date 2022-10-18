@@ -1,29 +1,43 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class MapUI : MonoBehaviour
+public class MapUI : MonoBehaviour, IDragHandler, IBeginDragHandler, IEndDragHandler
 {
-    private Camera cam;
+    private Vector2 _prevPos;
+    private RectTransform _rectTransform;
+    private RectTransform _parentRectTransform;
 
-    void Awake()
+
+    private void Awake()
     {
-        cam = Camera.main; // 이렇게 카메라를 지정해주는 이유는, 함수 실행마다 찾아가는 수고를 덜어 주기 위해!
+        _rectTransform = GetComponent<RectTransform>();
+        _parentRectTransform = _rectTransform.parent as RectTransform;
     }
 
- //드래그를 하는 동안
-    void OnMouseDrag()
+
+    public void OnBeginDrag(PointerEventData eventData)
     {
-        transform.position = GetMousePos(); // object의 위치를 마우스 위치로 이동
+        _prevPos = _rectTransform.anchoredPosition;
     }
 
-    Vector3 GetMousePos()
+    public void OnDrag(PointerEventData eventData)
     {
-// 아주 중요한 부분
-        var mousePos = cam.ScreenToWorldPoint(Input.mousePosition);
-        // 현재 보여지는 화면안에서 마우스의 좌표값을 가져와 mousePos에 할당
+        Vector2 localPosition = GetLocalPosition(eventData.position);
+        _rectTransform.anchoredPosition = localPosition;
+    }
 
-        mousePos.z = 0; // 2D이기 때문에 z값 0으로
-        return mousePos; // 마우스의 현제 좌표값은 반환
+    public void OnEndDrag(PointerEventData eventData)
+    {
+        //rectTransform.anchoredPosition = prevPos;
+    }
+
+    private Vector2 GetLocalPosition(Vector2 screenPosition)
+    {
+        Vector2 result = Vector2.zero;
+        RectTransformUtility.ScreenPointToLocalPointInRectangle(_parentRectTransform, screenPosition, Camera.main, out result);
+
+        return result;
     }
 }
