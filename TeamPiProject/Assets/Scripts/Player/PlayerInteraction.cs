@@ -17,7 +17,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
     // 카드 관련
     public CardInfo _curCardData;
-    private TagUEvent _curCardEvent;
+    //private TagUEvent _curCardEvent;
     private Stack<TagUEvent> _curCardEventStack;
     private bool _cardIsUp;
 
@@ -45,26 +45,33 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     {
         RaycastHit2D hit;
         bool isCollision = CheckMousePointEnter(out hit);
-        if (Input.GetMouseButtonDown(0)) // 마우스가 클릭되었을 경우
+
+        if (isCollision)// 레이가 충돌했을 경우
         {
-            PlayMethodBasedTag(hit, isCollision); // 해당 이벤트 실행
-        }
-        else
-        {
-            if (isCollision) // 클릭되지는 않았지만, 레이가 충돌했을 경우 (호버링)
+            if (Input.GetMouseButtonDown(0))// 마우스가 클릭되었을 경우
+            {
+                PlayMethodBasedTag(hit); // 해당 이벤트 실행
+            }
+            else // 클릭되지는 않았지만, 레이가 충돌했을 경우 (호버링)
             {
                 if (hit.transform.gameObject != _hoverObj) // 만약 현재 충돌 오브젝트와 과거 충돌 오브젝트가 다르다면
                 {
-                    OnHoverExit(); // 호버링 해제하고
+                    OnHoverExit(); // 기존 오브젝트 호버링 해제하고
                     OnHoverEnter(hit); // 새로 호버링
                 }
             }
-            else // 클릭과 충돌이 모두 없다면
+        }
+        else // 충돌이 없다면
+        {
+            if (Input.GetMouseButtonDown(0)) // 마우스가 허공을 클릭했다면
             {
-                if (_hoverObj != null) // 이전 오브젝트가 남아있을 경우
-                {
-                    OnHoverExit(); // 호버링 해제
-                }
+                CardRearrangement();
+                ResetInteraction();
+            }
+                
+            if (_hoverObj != null) // 이전 오브젝트가 남아있을 경우
+            {
+                OnHoverExit(); // 호버링 해제
             }
         }
     }
@@ -83,114 +90,108 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     #endregion
 
     #region Interaction
+
+    private bool CheckExistance(string hitTag)
+    {
+        bool isExist = false;
+
+        // 범위 내에 존재하는지 검사
+        if (_curCardData._cardItem._useType != 0)
+        {
+            PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance, hitTag == "Tile");
+
+
+            for (int i = 0; i < list.Count; i++)
+            {
+                if ((Vector2)list[i]._tile.transform.position == (Vector2)_selectedTargets[1].transform.position)
+                {
+                    isExist = true;
+                    break;
+                }
+            }
+        }
+        else { isExist = true; }
+
+        return isExist;
+    }
+
     // 상호작용
     // 태그에 기반해 유니티 이벤트 실행
-    private void PlayMethodBasedTag(RaycastHit2D hit, bool isCollision)
+    private void PlayMethodBasedTag(RaycastHit2D hit)
     {
-        if (isCollision) // 충돌 체크
+        string hitTag = hit.transform.tag;
+
+        _selectedTargets.Add(hit.collider.gameObject); // 타겟에 충돌체 추가
+
+        if (_isCardMethod) // 카드 동작
         {
-            string hitTag = hit.transform.tag;
+            PlayCardEvent(hitTag);
+            return;
+        }
+        else // 일반 동작
+        {
+            TagUEvent[] normalEvents = _eventsByTag;
 
-            _selectedTargets.Add(hit.collider.gameObject); // 타겟에 충돌체 추가
-
-            if (_isCardMethod) // 카드 동작
+            // 정해진 동작 실행
+            for (int i = 0; i < normalEvents.Length; i++)
             {
-                if (_curCardEventStack == null) // 스택이 비어있을 경우 할당(= 카드가 이제 막 시작 작동했을 경우)
+                if (hitTag == normalEvents[i]._tag) // 순회하며 같은 태그 탐색
                 {
-                    _curCardEventStack = new Stack<TagUEvent>(_curCardData._methods);
-                }  
+                    normalEvents[i]._methods.Invoke(); // 해당하는 유니티 이벤트 실행
+                    return;
+                }
+            }
+        }
 
-                _curCardEvent = _curCardEventStack.Pop();
+        ResetInteraction(); // 같은 태그 없을 경우 리셋
+    }
 
-                if (_curCardEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
+    private void PlayCardEvent(string hitTag)
+    {
+        if (_curCardEventStack == null) // 스택이 비어있을 경우 할당(= 카드가 이제 막 시작 작동했을 경우)
+        {
+            _curCardEventStack = new Stack<TagUEvent>(_curCardData._methods);
+        }
+
+        TagUEvent cardEvent = _curCardEventStack.Peek();
+
+        if (cardEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
+        {
+            // 범위 내에 대상이 존재한다면 이벤트 실행
+            if (CheckExistance(hitTag))
+            {
+                if (DataController._Instance.ComsumeAP(_curCardData._cardItem._cost)) // ap 검사
                 {
-                    bool isExist = false;
+                    cardEvent._methods.Invoke(); // 이벤트 실행
+                    _curCardEventStack.Pop();
 
-                    // 범위 내에 존재하는지 검사
-                    if (_curCardData._cardItem._useType != 0)
+                    if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
                     {
-                        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
-                        PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-                        List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance, hitTag == "Tile");
-
-
-                        for (int i = 0; i < list.Count; i++)
-                        {
-                            if ((Vector2)list[i]._tile.transform.position == (Vector2)_selectedTargets[1].transform.position)
-                            {
-                                isExist = true;
-                                break;
-                            }
-                        }
-                    }
-                    else { isExist = true; }
-                    
-
-                    // 존재한다면 이벤트 실행
-                    if (isExist)
-                    {
-                        if (DataController._Instance.ComsumeAP(_curCardData._cardItem._cost)) // ap 검사
-                        {
-                            _curCardEvent._methods.Invoke(); // 이벤트 실행
-
-                            if (_curCardEventStack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
-                            {
-                                // 초기화 코드
-                                ResetInteraction();
-                                CardManager._Instance.DoCard(); // 카드 삭제
-                            }
-                        }
-                        else 
-                        { 
-                            Debug.Log("AP 없음");
-                            // 초기화
-                            CardRearrangement(); // 카드 재정렬
-                            ResetInteraction();
-                        }
-                    }
-                    else
-                    {
-                        _selectedTargets.RemoveAt(1);
-                        _curCardEventStack.Push(_curCardEvent); // 다시 스택에 넣어줌
-                        _curCardEvent = null;
+                        // 초기화 코드
+                        ResetInteraction();
+                        CardManager._Instance.DoCard(); // 카드 삭제
                     }
                 }
                 else
                 {
-                    _curCardEventStack.Push(_curCardEvent); // 다시 스택에 넣어줌
-                    _curCardEvent = null;
-
-                    if (hitTag != "Card") // 카드 이외의 오브젝트를 클릭했을 때
-                    {
-                        CardRearrangement(); // 카드 재정렬
-                        ResetInteraction();
-                        return;
-                    }
+                    Debug.Log("AP 없음");
+                    // 초기화
+                    CardRearrangement(); // 카드 재정렬
+                    ResetInteraction();
                 }
-
-                return;
             }
-            else // 일반 동작
+            else
             {
-                TagUEvent[] normalEvents = _eventsByTag;
-
-                // 정해진 동작 실행
-                for (int i = 0; i < normalEvents.Length; i++)
-                {
-                    if (hitTag == normalEvents[i]._tag) // 순회하며 같은 태그 탐색
-                    {
-                        normalEvents[i]._methods.Invoke(); // 해당하는 유니티 이벤트 실행
-                        return;
-                    }
-                }
+                _selectedTargets.RemoveAt(1);
             }
         }
-        else
+        else if (hitTag != "Card") // 해당되는 이벤트가 아니라면(카드 이외의 오브젝트를 클릭했을 때)
         {
-            CardRearrangement();
+            CardRearrangement(); // 카드 재정렬
+            ResetInteraction();
         }
-
-        ResetInteraction(); // 같은 태그 없을 경우 클리어
     }
 
     // 마우스 포인터가 현재 위치에서 콜라이더와 충돌했는지 검사
@@ -243,7 +244,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             _curSelectedCharacter = null;
         }
 
-        _curCardEvent = null;
         _curCardData = null;
         _curCardEventStack = null;
         _isCardMethod = false;
