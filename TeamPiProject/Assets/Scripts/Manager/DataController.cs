@@ -16,6 +16,19 @@ public class DataController : SingleTone<DataController>
     // UI
     [SerializeField] private NumberUI _apUI;
 
+    // Setting
+    private float mainSoundVolumn;
+    public float MainSoundVolumn { get { return mainSoundVolumn; } set { mainSoundVolumn = Mathf.Clamp(value, 0f, 1f); } }
+
+    private float backgorundMusicVolumn;
+    public float BackgorundMusicVolumn { get { return backgorundMusicVolumn; } set { backgorundMusicVolumn = Mathf.Clamp(value, 0f, 1f); } }
+
+    private float soundEffectVolumn;
+    public float SoundEffectVolumn { get { return soundEffectVolumn; } set { soundEffectVolumn = Mathf.Clamp(value, 0f, 1f); } }
+
+    private float uiVolumn;
+    public float UIVolumn { get { return uiVolumn; } set { uiVolumn = Mathf.Clamp(value, 0f, 1f); } }
+
     // AP 사용 함수
     public bool ComsumeAP(int ap = 1)
     {
@@ -29,4 +42,9 @@ public class DataController : SingleTone<DataController>
     }
 
     public void SetAP(int value) => _currentAP = value;
+
+    private void Start()
+    {
+        DataSaver._Instance.LoadData();   
+    }
 }
