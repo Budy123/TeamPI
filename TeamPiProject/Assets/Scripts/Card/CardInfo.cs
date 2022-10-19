@@ -3,15 +3,15 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 using System;
 using UnityEngine;
-using TMPro;
+using UnityEngine.UI;
 using DG.Tweening;
 
 public class CardInfo : MonoBehaviour
 {
-    [SerializeField] SpriteRenderer _cardBackground; //카드 배경
-    [SerializeField] SpriteRenderer _characterImage; //카트 기타 이미지
-    [SerializeField] TMP_Text _nameTMP; //이름
-    [SerializeField] TMP_Text _descriptionTMP; //설명
+    [SerializeField] Image _cardBackground; //카드 배경
+    [SerializeField] Image _characterImage; //카트 기타 이미지
+    [SerializeField] Text _nameTMP; //이름
+    [SerializeField] Text _descriptionTMP; //설명
 
     public Stack<TagUEvent> _methods; //기능 함수
 
@@ -65,5 +65,15 @@ public class CardInfo : MonoBehaviour
             transform.rotation = prs._rotation;
             transform.localScale = prs._scale;
         }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        Debug.Log("COllisito");
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Trigger");
     }
 }
