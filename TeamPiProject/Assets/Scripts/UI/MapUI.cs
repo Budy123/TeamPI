@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class MapUI : MonoBehaviour, IDragHandler, IBeginDragHandler, IEndDragHandler
+public class MapUI : MonoBehaviour, IDragHandler, IBeginDragHandler
 {
     private Vector2 _prevPos;
     private RectTransform _rectTransform;
@@ -19,18 +19,14 @@ public class MapUI : MonoBehaviour, IDragHandler, IBeginDragHandler, IEndDragHan
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        _prevPos = _rectTransform.anchoredPosition;
+        Vector2 currentPos = Input.mousePosition;
+        _prevPos = currentPos;
     }
 
     public void OnDrag(PointerEventData eventData)
     {
         Vector2 localPosition = GetLocalPosition(eventData.position);
-        _rectTransform.anchoredPosition = localPosition;
-    }
-
-    public void OnEndDrag(PointerEventData eventData)
-    {
-        //rectTransform.anchoredPosition = prevPos;
+        _rectTransform.localPosition = localPosition;
     }
 
     private Vector2 GetLocalPosition(Vector2 screenPosition)
