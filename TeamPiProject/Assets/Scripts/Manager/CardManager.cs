@@ -152,11 +152,11 @@ public class CardManager : SingleTone<CardManager>
                 break;
         }
 
-        //차후 수정 필요 (원의 방정식 적용하는 것)
+        //차후 수정 필요
         for (int i = 0; i< objCount; i++)
         {
             var targetPos = Vector3.Lerp(leftT.position, rightT.position, objLerps[i]);
-            var targetRot = Quaternion.identity;
+            var targetRot = Static.QI;
             if(objCount >= 4)
             {
                 float curve = Mathf.Sqrt(Mathf.Pow(height, 2) - Mathf.Pow(objLerps[i] = 0.5f, 2));
@@ -193,10 +193,10 @@ public class CardManager : SingleTone<CardManager>
         if (isEnlarge)
         {
             Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, _enLargeHeight, -10f);
-            card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), false);
+            card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), true, 0.4f);
         }
         else
-            card.MoveTransform(card._originPosRotSc, false);
+            card.MoveTransform(card._originPosRotSc, true, 0.4f);
 
         card.GetComponent<TMPOrderInLayer>().SetCardMostFront(isEnlarge);
     }
