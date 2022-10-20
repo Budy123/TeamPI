@@ -156,7 +156,7 @@ public class CardManager : SingleTone<CardManager>
         for (int i = 0; i< objCount; i++)
         {
             var targetPos = Vector3.Lerp(leftT.position, rightT.position, objLerps[i]);
-            var targetRot = Quaternion.identity;
+            var targetRot = Static.QI;
             if(objCount >= 4)
             {
                 float curve = Mathf.Sqrt(Mathf.Pow(height, 2) - Mathf.Pow(objLerps[i] = 0.5f, 2));
