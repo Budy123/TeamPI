@@ -19,37 +19,9 @@ public class CardInfo : MonoBehaviour
 
     public PosRotSc _originPosRotSc;
 
-    static bool _isCardUp = false;
-    static bool _isMouseOnCard = false;
-    static bool _isCardSecondClick = false;
-
     public bool CheckCaster(int caster)
     {
         return caster == _cardItem._caster;
-    }
-
-    void Update()
-    {
-        if (_isCardUp)
-        {
-            if (Input.GetMouseButtonDown(0))
-            {
-                //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
-                if (!_isMouseOnCard)
-                {
-                    CardManager._Instance.SetOriginOrderCM();
-                    CardManager._Instance.HandAlignment();
-                    _isCardUp = false;
-                }
-
-                else if (_isMouseOnCard && _isCardSecondClick)
-                {
-                    CardManager._Instance.DoCard();
-                    _isCardUp = false;
-                    _isCardSecondClick = false;
-                }
-            }
-        }
     }
 
     #region MouseEvent
