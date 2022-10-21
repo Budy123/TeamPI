@@ -1,8 +1,8 @@
-using System.Collections;
+using Spine.Unity;
 using System.Collections.Generic;
 using UnityEngine;
-using Spine.Unity;
-using UnityEngine.Events;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 public class PlayerInteraction : SingleTone<PlayerInteraction>
 {
@@ -26,6 +26,11 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     [SerializeField] private int moveCount;
     private PlayerCharacter _curSelectedCharacter;
 
+    // 캔버스 관련
+    [SerializeField] private GraphicRaycaster _uiRaycaster;
+    private PointerEventData _eventData;
+    private List<RaycastResult> _raycastResults;
+
 
     // 임시
     public void OnClickReset()
@@ -39,25 +44,32 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private void Start()
     {
         _selectedTargets = new List<GameObject>();
+        _eventData = new PointerEventData(EventSystem.current);
+        _raycastResults = new List<RaycastResult>(5);
     }
 
     private void Update()
     {
         RaycastHit2D hit;
         bool isCollision = CheckMousePointEnter(out hit);
+        bool isCollisionUI = CheckMousePointEnterUI();
 
-        if (isCollision)// 레이가 충돌했을 경우
+        // 충돌된 게임 오브젝트를 불러옴. 이때 우선순위는 UI > Normal
+        GameObject collObj = isCollisionUI ? _raycastResults[0].gameObject : null;
+        collObj = isCollision && !isCollisionUI ? hit.collider.gameObject : collObj;
+
+        if (collObj != null)// 레이가 충돌했을 경우
         {
             if (Input.GetMouseButtonDown(0))// 마우스가 클릭되었을 경우
             {
-                PlayMethodBasedTag(hit); // 해당 이벤트 실행
+                PlayMethodBasedTag(collObj); // 해당 이벤트 실행
             }
             else // 클릭되지는 않았지만, 레이가 충돌했을 경우 (호버링)
             {
-                if (hit.transform.gameObject != _hoverObj) // 만약 현재 충돌 오브젝트와 과거 충돌 오브젝트가 다르다면
+                if (collObj != _hoverObj) // 만약 현재 충돌 오브젝트와 과거 충돌 오브젝트가 다르다면
                 {
                     OnHoverExit(); // 기존 오브젝트 호버링 해제하고
-                    OnHoverEnter(hit); // 새로 호버링
+                    OnHoverEnter(collObj); // 새로 호버링
                 }
             }
         }
@@ -119,11 +131,11 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
     // 상호작용
     // 태그에 기반해 유니티 이벤트 실행
-    private void PlayMethodBasedTag(RaycastHit2D hit)
+    private void PlayMethodBasedTag(GameObject collObj)
     {
-        string hitTag = hit.transform.tag;
+        string hitTag = collObj.transform.tag;
 
-        _selectedTargets.Add(hit.collider.gameObject); // 타겟에 충돌체 추가
+        _selectedTargets.Add(collObj); // 타겟에 충돌체 추가
 
         if (_isCardMethod) // 카드 동작
         {
@@ -197,16 +209,32 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 마우스 포인터가 현재 위치에서 콜라이더와 충돌했는지 검사
     private bool CheckMousePointEnter(out RaycastHit2D hit)
     {
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        Vector3 vec = Input.mousePosition;
+        Ray ray = Camera.main.ScreenPointToRay(vec);
         hit = Physics2D.GetRayIntersection(ray, _rayLength, _interactableLayer);
 
         return hit.collider != null;
     }
 
-    private void OnHoverEnter(RaycastHit2D hit)
+    private bool CheckMousePointEnterUI()
     {
-        string hitTag = hit.transform.tag;
-        _hoverObj = hit.transform.gameObject;
+        _raycastResults.Clear();
+        _eventData.position = Input.mousePosition;
+        _uiRaycaster.Raycast(_eventData, _raycastResults);
+        EventSystem.current.RaycastAll(_eventData, _raycastResults);
+
+        if(_raycastResults.Count > 0)
+        {
+            Debug.Log("");
+        }
+
+        return _raycastResults.Count > 0;
+    }
+
+    private void OnHoverEnter(GameObject collObj)
+    {
+        string hitTag = collObj.transform.tag;
+        _hoverObj = collObj;
 
         switch (hitTag)
         {
