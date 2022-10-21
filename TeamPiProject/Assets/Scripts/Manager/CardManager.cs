@@ -98,7 +98,7 @@ public class CardManager : SingleTone<CardManager>
             card.MakeCard(DecForHand());
             _myCardInHand.Add(card);
 
-            SetOriginOrderCM();
+            //SetOriginOrderCM();
 
             HandAlignment();
         }
@@ -198,7 +198,7 @@ public class CardManager : SingleTone<CardManager>
         else
             card.MoveTransform(card._originPosRotSc, false);
 
-        card.GetComponent<TMPOrderInLayer>().SetCardMostFront(isEnlarge);
+        //card.GetComponent<TMPOrderInLayer>().SetCardMostFront(isEnlarge);
     }
 
     #endregion

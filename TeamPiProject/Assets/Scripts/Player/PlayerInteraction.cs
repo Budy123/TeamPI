@@ -94,7 +94,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private void CardRearrangement()
     {
         //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
-        CardManager._Instance.SetOriginOrderCM();
+        //CardManager._Instance.SetOriginOrderCM();
         CardManager._Instance.HandAlignment();
         _isCardMethod = false;
         _selectedTargets.Clear();
