@@ -3,15 +3,15 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 using System;
 using UnityEngine;
-using TMPro;
+using UnityEngine.UI;
 using DG.Tweening;
 
 public class CardInfo : MonoBehaviour
 {
-    [SerializeField] SpriteRenderer _cardBackground; //카드 배경
-    [SerializeField] SpriteRenderer _characterImage; //카트 기타 이미지
-    [SerializeField] TMP_Text _nameTMP; //이름
-    [SerializeField] TMP_Text _descriptionTMP; //설명
+    [SerializeField] Image _cardBackground; //카드 배경
+    [SerializeField] Image _characterImage; //카트 기타 이미지
+    [SerializeField] Text _nameTMP; //이름
+    [SerializeField] Text _descriptionTMP; //설명
 
     public Stack<TagUEvent> _methods; //기능 함수
 
@@ -19,40 +19,14 @@ public class CardInfo : MonoBehaviour
 
     public PosRotSc _originPosRotSc;
 
+    static bool _isCardUp = false;
+    static bool _isMouseOnCard = false;
+    static bool _isCardSecondClick = false;
+
     public bool CheckCaster(int caster)
     {
         return caster == _cardItem._caster;
     }
-
-    #region MouseEvent
-    
-    /*private void OnMouseUpAsButton()
-    {
-        _isCardUp = true;
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-        else if (_isCardUp)
-            _isCardSecondClick = true;
-    }*/
-    
-   /* private void OnMouseEnter()
-    {
-        _isMouseOnCard = true;
-    
-        if (!_isCardUp)
-            CardManager._Instance.GetCardEnlarge(this);
-    }
-    
-    private void OnMouseExit()
-    {
-        _isMouseOnCard = false;
-    
-        if (!_isCardUp)
-            CardManager._Instance.GetCardSmall(this);
-    }*/
-    
-    #endregion
-
 
     public void MakeCard(CardItem cardItem)
     {
@@ -91,5 +65,15 @@ public class CardInfo : MonoBehaviour
             transform.rotation = prs._rotation;
             transform.localScale = prs._scale;
         }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        Debug.Log("COllisito");
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("Trigger");
     }
 }
