@@ -1050,7 +1050,7 @@ MonoBehaviour:
   _cardSpawnPoint: {fileID: 783346775}
   _handLeftEnd: {fileID: 2076582880}
   _handRightEnd: {fileID: 400766999}
-  _GenerateTransform: {fileID: 0}
+  _GenerateTransform: {fileID: 74377910}
   _myCardInHand: []
 --- !u!4 &534287241
 Transform:
