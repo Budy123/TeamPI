@@ -52,4 +52,79 @@ public class PlayerCharacter : Character
         _CurrentShield += shieldValue;
         _statusUI.UpdateUI(this);
     }
+
+    #region Passive
+
+    public void ActivePassive()
+    {
+        switch(_casterID)
+        {
+            case 0:
+                break;
+            case 1:
+                //Archer
+                ArcherPassive();
+                break;
+            case 2:
+                //Berserker
+                BerserkerPassive(30);
+                break;
+            case 3:
+                //Knight
+                KnightPassive(10);
+                break;
+            case 4:
+                //Wizard...인데 사용 안 하게 된 듯?
+                break;
+            case 5:
+                //Shaman
+                ShamanPassive();
+                break;
+            case 6:
+                //Wiseman
+                WisemanPassive();
+                break;
+
+            default:
+                break;
+        }
+    }
+
+    private void ArcherPassive()
+    {
+        //전투 시작할 때 적 랜덤 1인에게 타겟팅이 되고, 그 적에겐 추가 대미지가 붙는다.
+    }
+
+    private void BerserkerPassive(float limit)
+    {
+        if(_CurrentHp < limit) //일정 이하 수치로 체력 내려갈 경우
+        {
+            //턴 시작시 카드 추가 수급 가능
+        }
+    }
+
+    private void KnightPassive(float value)
+    {
+        //게임 시작시 자신에게 쉴드 부여
+        this.AddSheild(value);
+    }
+
+    private void ShamanPassive()
+    {
+        //한번 죽을 정도로 큰 피해를 받았을 때 1로 살아남는다.
+    }
+
+    private void WisemanPassive()
+    {
+        bool active = false;
+
+        if(!active)
+        {
+            //스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
+            active = true;
+        }
+    }
+
+
+    #endregion
 }
