@@ -12,6 +12,7 @@ public class GaugeUI
     public void UpdateUI(float value, float max)
     {
         _gaugeImage.fillAmount = value / max;
-        _gaugeText.text = value + "/" + max;
+        if(_gaugeText)
+            _gaugeText.text = value + "/" + max;
     }
 }

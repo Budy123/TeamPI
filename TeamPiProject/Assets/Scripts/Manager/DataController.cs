@@ -13,6 +13,12 @@ public class DataController : SingleTone<DataController>
     public int _MaxAP { get { return _maxAP; } set { _maxAP = value; } }
     [SerializeField] private int _maxAP;
 
+    // Special move
+    public int _CurrentSpecialPoint { get { return _currentSpecialPoint; } set { _currentSpecialPoint = Mathf.Clamp(value, 0, _maxSpecialPoint); } }
+    [SerializeField] private int _currentSpecialPoint; // ap는 ConsumeAP 함수로 사용할 것.
+    public int _MaxSpecialPoint { get { return _maxSpecialPoint; } set { _maxSpecialPoint = value; } }
+    [SerializeField] private int _maxSpecialPoint;
+
     // UI
     [SerializeField] private NumberUI _apUI;
 

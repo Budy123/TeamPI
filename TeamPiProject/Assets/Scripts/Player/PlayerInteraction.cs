@@ -184,6 +184,8 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                         // 초기화 코드
                         ResetInteraction();
                         CardManager._Instance.DoCard(); // 카드 삭제
+                        GameManager._Instance.specialMoveUI.UpdateUI();
+                        DataController._Instance._CurrentSpecialPoint++;
                     }
                 }
                 else
@@ -223,11 +225,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         _uiRaycaster.Raycast(_eventData, _raycastResults);
         EventSystem.current.RaycastAll(_eventData, _raycastResults);
 
-        if(_raycastResults.Count > 0)
-        {
-            Debug.Log("");
-        }
-
         return _raycastResults.Count > 0;
     }
 
@@ -239,8 +236,23 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         switch (hitTag)
         {
             case "Card":
-                CardInfo info = _hoverObj.GetComponent<CardInfo>();
-                CardManager._Instance.GetCardEnlarge(info);
+                if(_curCardData == null)
+                {
+                    CardInfo info = _hoverObj.GetComponent<CardInfo>();
+                    CardManager._Instance.GetCardEnlarge(info);
+                }
+                /*else if(_curCardData.gameObject == _hoverObj)
+                {
+                    UIEffecter effecter = _hoverObj.GetComponent<UIEffecter>();
+                    effecter.SetAlpha(false);
+                    *//*//if (effecter.isActive)
+                    {
+                        _curCardData.SetCardState(true);
+                    }*//*
+                }*/
+                break;
+            case "Status":
+                _hoverObj.GetComponent<SpecialMoveData>().SetPanel(true);
                 break;
         }
     }
@@ -257,6 +269,14 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 {
                     CardManager._Instance.GetCardSmall(info);
                 }
+                /*else if (_curCardData.gameObject == _hoverObj)
+                {
+                    _hoverObj.GetComponent<UIEffecter>().SetAlpha(true);
+                    _curCardData.SetCardState(false);
+                }*/
+                break;
+            case "Status":
+                _hoverObj.GetComponent<SpecialMoveData>().SetPanel(false);
                 break;
         }
 
@@ -272,7 +292,12 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             _curSelectedCharacter = null;
         }
 
-        _curCardData = null;
+        if (_curCardData)
+        {
+            //_curCardData.SetCardState(false);
+            _curCardData = null;
+        }
+        
         _curCardEventStack = null;
         _isCardMethod = false;
         _selectedTargets.Clear();
@@ -334,6 +359,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     public void SetCardState()
     {
         _curCardData = _selectedTargets[0].GetComponent<CardInfo>();
+        //_hoverObj.GetComponent<UIEffecter>().SetAlpha(false);
 
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
         if(_curCardData._cardItem._caster == 0 || pc != null)
