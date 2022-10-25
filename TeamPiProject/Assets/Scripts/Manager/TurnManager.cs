@@ -2,28 +2,31 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+public enum Condition { START, PLAYER_TURN, ENEMY_TURN }
+
 public class TurnManager : SingleTone<TurnManager>
 {
-    [Header("UI Option")]
-    [SerializeField] private GameObject _enemyTurn;
+    public Condition _state;
+    public int _round = 0;
 
-    private bool _whoseTurn = false; //현재 턴 (플레이어:0 / 적:1)
-
-    ProductionUI _ui;
-
-    public void EndTurnBtn()
+    public void Start()
     {
-        SetEnemyTurn();
-        _ui.ActiveFadeOut(_enemyTurn);
+        _state = Condition.START;
+        _round = 0;
+    }
+
+    public void Update()
+    {
     }
 
     public void SetPlayerTurn()
     {
-        _whoseTurn = false;
+        _state = Condition.PLAYER_TURN;
+        _round++;
     }
 
     public void SetEnemyTurn()
     {
-        _whoseTurn = true;
+        _state = Condition.ENEMY_TURN;
     }
 }

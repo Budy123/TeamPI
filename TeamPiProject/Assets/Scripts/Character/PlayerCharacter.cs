@@ -53,6 +53,23 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
     }
 
+    #region BuffSystem
+
+    public void GetDmgBuff(Character target, float damage)
+    {
+        _OriginDamage += damage * 0.5f;
+    }
+
+    public void CreateBuff(Character character, int round, int icon)
+    {
+        GameObject obj = Instantiate(_buffPrefab, _buffPanel.position, Static.QI, transform);
+        obj.GetComponent<RectTransform>().anchoredPosition = _buffPanel.anchoredPosition;
+        obj.GetComponent<BuffInfo>().Init(character, round);
+        obj.GetComponent<UnityEngine.UI.Image>().sprite = _buffIcons[icon];
+    }
+
+    #endregion
+
     #region Passive
 
     public void ActivePassive()

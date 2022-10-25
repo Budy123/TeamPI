@@ -12,7 +12,7 @@ public class CardMethods : MonoBehaviour
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target, pc._originDamage);
+        pc.AttackCharacter(target, pc._OriginDamage);
         Debug.Log("card methods - hp changed");
     }
 
@@ -22,7 +22,7 @@ public class CardMethods : MonoBehaviour
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target, -pc._originDamage);
+        pc.AttackCharacter(target, -pc._OriginDamage);
         Debug.Log("card methods - hp changed");
     }
 
@@ -53,36 +53,56 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - target move");
     }
 
-    public void DmgBuff(Sprite icon)
-    {
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        objs[1].GetComponent<PlayerCharacter>()._statusUI.GetComponent<BuffManager>().CreateBuff(1, icon);
-
-        Debug.Log("Buff-공격력 상승 1");
-    }
-
-    public void DmgDeBuff(Sprite icon)
-    {
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        objs[1].GetComponent<Enemy>()._statusUI.GetComponent<BuffManager>().CreateBuff(1, icon);
-        Debug.Log("Buff-약화");
-    }
-
-    public void UnBuff()
-    {
-        Debug.Log("card methods - 상태이상 회복");
-    }
-
     public void PickCard(int num)
-    { 
+    {
         CardManager._Instance.CardToHand(num);
 
         Debug.Log("card methods - pick card");
     }
 
-    public void MakeTile()
+
+    #region status ailment
+
+    public void Get_Stun()
     {
-        Debug.Log("card methods - makeTile");
+        //기절
     }
 
+    public void Get_Leashed()
+    {
+        //속박
+    }
+
+    public void Get_DmgBuff(int order)
+    {
+        int round = TurnManager._Instance._round;
+
+        //피해량 증가
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        PlayerCharacter target = objs[order].GetComponent<PlayerCharacter>();
+        target.GetDmgBuff(target, target._OriginDamage);
+        target.CreateBuff(target, 3, 2);
+
+    }
+
+    public void Get_DmgWeaked(int order)
+    {
+        //피해량 감소
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        PlayerCharacter target = objs[order].GetComponent<PlayerCharacter>();
+        target.GetDmgBuff(target, -target._OriginDamage);
+        target.CreateBuff(target, 3, 2);
+    }
+
+    public void Get_Weaked()
+    {
+        //받는 피해량 증가 (약점)
+    }
+
+    public void Get_Poisoned()
+    {
+        //독 (도트뎀)
+    }
+
+    #endregion
 }

@@ -42,11 +42,6 @@ public class BattleCondition : Condition
 [RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
 {
-    public static Character _Instance;
-    private void Awake()
-    {
-        _Instance = this;
-    }
 
     [Header("HP option")]
 
@@ -57,12 +52,17 @@ public class Character : MonoBehaviour
     public float _CurrentHp { get { return _currentHp; } set { _currentHp = Mathf.Clamp(value, 0, _maxHp); } }
 
     [Header("Damage option")]
-    [SerializeField] public float _originDamage = 20f;
-    [SerializeField] public int _round = 1;
+    [SerializeField] private float _originDamage = 20f;
+    [SerializeField] private float _maxDamage = 100f;
+
+    public float _OriginDamage { get { return _originDamage; } set { _originDamage = Mathf.Clamp(value, 0, _maxDamage); } }
     //[SerializeField] public List<Condition> _conditions;
 
     [Header("Buff option")]
     public List<BuffInfo> _buffList = new List<BuffInfo>();
+    public List<Sprite> _buffIcons = new List<Sprite>();
+    public GameObject _buffPrefab;
+    public RectTransform _buffPanel;
 
     // 이동 관련
     [Header("Moving option")]

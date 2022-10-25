@@ -8,6 +8,17 @@ public class ProductionUI : MonoBehaviour
     [Header("Fade Option")]
     [SerializeField] private float _speed = 0.001f; //페이드인아웃 속도
 
+    [Header("UI Option")]
+    [SerializeField] private GameObject _test = null;
+
+    public void EndTurnBtn()
+    {
+        ActiveFadeOut(_test);
+        TurnManager._Instance.SetEnemyTurn();
+    }
+
+
+    #region FadeI/O
 
     public void ActiveFadeIn(GameObject obj)
     {
@@ -20,8 +31,6 @@ public class ProductionUI : MonoBehaviour
         //이미지 서서히 사라짐
         StartCoroutine(ImageFadeOut(obj));
     }
-
-    #region FadeI/O
 
     //점차 나타남: 이미지와 하위 텍스트의 색 투명도를 속도만큼 올림
     private IEnumerator ImageFadeIn(GameObject obj)
