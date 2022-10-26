@@ -25,6 +25,11 @@ public class PlayerCharacter : Character
         _statusUI.SetFace(_facecut);
     }
 
+    private void Update()
+    {
+        
+    }
+
     public override void HitCharacter(Character attacker, float damage)
     {
         Debug.Log("공격 계산");
@@ -62,10 +67,10 @@ public class PlayerCharacter : Character
 
     public void CreateBuff(Character character, int round, int icon)
     {
-        GameObject obj = Instantiate(_buffPrefab, _buffPanel.position, Static.QI, transform);
-        obj.GetComponent<RectTransform>().anchoredPosition = _buffPanel.anchoredPosition;
+        GameObject obj = Instantiate(BuffPanel._Instance._buffPrefab, BuffPanel._Instance._buffPanel.position, Static.QI, transform);
+        obj.GetComponent<RectTransform>().anchoredPosition = BuffPanel._Instance._buffPanel.anchoredPosition;
         obj.GetComponent<BuffInfo>().Init(character, round);
-        obj.GetComponent<UnityEngine.UI.Image>().sprite = _buffIcons[icon];
+        obj.GetComponent<UnityEngine.UI.Image>().sprite = BuffPanel._Instance._buffIcons[icon];
     }
 
     #endregion

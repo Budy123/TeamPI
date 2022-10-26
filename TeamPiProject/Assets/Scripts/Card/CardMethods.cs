@@ -6,6 +6,9 @@ using Spine.Unity;
 
 public class CardMethods : MonoBehaviour
 {
+    [Header("Player Order Num")]
+    [SerializeField] private int _playerOrder = 1;
+
     public void HpChanged(int order)
     {
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
@@ -73,16 +76,13 @@ public class CardMethods : MonoBehaviour
         //속박
     }
 
-    public void Get_DmgBuff(int order)
+    public void Get_DmgBuff(int round)
     {
-        int round = TurnManager._Instance._round;
-
         //피해량 증가
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        PlayerCharacter target = objs[order].GetComponent<PlayerCharacter>();
+        PlayerCharacter target = objs[_playerOrder].GetComponent<PlayerCharacter>();
         target.GetDmgBuff(target, target._OriginDamage);
-        target.CreateBuff(target, 3, 2);
-
+        target.CreateBuff(target, round, 2); //target, round, icon[]
     }
 
     public void Get_DmgWeaked(int order)
@@ -91,7 +91,6 @@ public class CardMethods : MonoBehaviour
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
         PlayerCharacter target = objs[order].GetComponent<PlayerCharacter>();
         target.GetDmgBuff(target, -target._OriginDamage);
-        target.CreateBuff(target, 3, 2);
     }
 
     public void Get_Weaked()

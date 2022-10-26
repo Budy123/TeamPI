@@ -13,6 +13,22 @@ public class BuffInfo : MonoBehaviour
         _icon = GetComponent<Image>();
     }
 
+    private void Update()
+    {
+        while (TurnManager._Instance._Round > 0)
+        {
+            if(TurnManager._Instance._state == Condition.PLAYER_TURN)
+            {
+                _round--;
+
+                if(_round < 1)
+                {
+                    Destroy(this);
+                }
+            }
+        }
+    }
+
     public void Init(Character character, int round)
     {
         _round = round;

@@ -362,6 +362,7 @@ MonoBehaviour:
     _gaugeImage: {fileID: 3090042481053475983}
     _gaugeText: {fileID: 5924696199565442425}
   _shieldGaugeText: {fileID: 8125859375081857398}
+  _buffRound: {fileID: 0}
 --- !u!1 &4455789614674089739
 GameObject:
   m_ObjectHideFlags: 0
@@ -865,6 +866,7 @@ GameObject:
   - component: {fileID: 3391973953587007441}
   - component: {fileID: 5892602491768013864}
   - component: {fileID: 5688254091479544381}
+  - component: {fileID: 3076547187319494882}
   m_Layer: 5
   m_Name: BuffPanel
   m_TagString: Untagged
@@ -929,3 +931,22 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3076547187319494882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8046825854386648451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 888ebce98a1b5f7489e08d63a1f34397, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _buffList: []
+  _buffIcons:
+  - {fileID: 21300000, guid: 990206a20bf14de47a8fd4095125ad0b, type: 3}
+  - {fileID: 21300000, guid: 96424fd5b5b4af244909ffb7e3cf4b82, type: 3}
+  - {fileID: 21300000, guid: b484b93a308b10c45a728470425c7fa6, type: 3}
+  _buffPrefab: {fileID: 4540459980262045251, guid: e1a6e91c1d43fc644a05757426473a83, type: 3}
+  _buffPanel: {fileID: 3391973953587007441}

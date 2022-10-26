@@ -60,9 +60,6 @@ public class Character : MonoBehaviour
 
     [Header("Buff option")]
     public List<BuffInfo> _buffList = new List<BuffInfo>();
-    public List<Sprite> _buffIcons = new List<Sprite>();
-    public GameObject _buffPrefab;
-    public RectTransform _buffPanel;
 
     // 이동 관련
     [Header("Moving option")]

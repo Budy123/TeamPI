@@ -7,7 +7,9 @@ public enum Condition { START, PLAYER_TURN, ENEMY_TURN }
 public class TurnManager : SingleTone<TurnManager>
 {
     public Condition _state;
-    public int _round = 0;
+
+    [SerializeField] private int _round = 0;
+    public int _Round => _round;
 
     public void Start()
     {
@@ -15,9 +17,6 @@ public class TurnManager : SingleTone<TurnManager>
         _round = 0;
     }
 
-    public void Update()
-    {
-    }
 
     public void SetPlayerTurn()
     {
