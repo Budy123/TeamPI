@@ -1,5 +1,28 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4634421677181680104
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ce0a9cb886b37d488ee4224fe0d7282, type: 3}
+  m_Name: PostProcessOutlineComponenet
+  m_EditorClassIdentifier: 
+  active: 1
+  m_AdvancedMode: 0
+  _thickness:
+    m_OverrideState: 1
+    m_Value: 1
+  _depthMin:
+    m_OverrideState: 0
+    m_Value: 0
+  _depthMax:
+    m_OverrideState: 0
+    m_Value: 1
 --- !u!114 &-1703607992849883170
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -32,4 +55,4 @@ MonoBehaviour:
   m_Name: Main Camera (1) Profile
   m_EditorClassIdentifier: 
   components:
-  - {fileID: -1703607992849883170}
+  - {fileID: -4634421677181680104}

@@ -83,7 +83,7 @@ Shader "Hidden/Custom/OutlineEffectShader"
 	{
         //_MainTex ("Main Texture", 2D) = "white"{}
 		_OutlineColor ("Outline Color", Color) = (0,0,0,1)
-		_Outline ("Outline width", Range (.002, 0.03)) = .005
+		_Outline ("Outline width", Range (0, 1.0)) = .5
 	}
 	SubShader 
 	{
@@ -115,6 +115,7 @@ Shader "Hidden/Custom/OutlineEffectShader"
             CBUFFER_START(UnityPerMaterial)
             float _Outline;
             float4 _OutlineColor;
+            float4 _depthBuffer;
             CBUFFER_END
 			
             struct Attributes 
@@ -188,14 +189,14 @@ Shader "Hidden/Custom/OutlineEffectShader"
                 float2 uv3 = i.uv + float2(left, bottom);
 
                 // smaple depth
-                float d0 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv0));
-                float d1 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv1));
-                float d2 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv2));
-                float d3 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv3));
+                float d0 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv0), _depthBuffer);
+                float d1 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv1), _depthBuffer);
+                float d2 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv2), _depthBuffer);
+                float d3 = Linear01Depth(SAMPLE_DEPTH_TEXTURE(_CameraDepthTexture, sampler_CameraDepthTexture, uv3), _depthBuffer);
                 float d = length(float2(d1 - d0, d3 - d2));
-                d = smoothstep(_MinDepth, _MaxDepth, d);
+                d = smoothstep(0, 1, d);
                 half4 output = d;
-                return output;
+                return output * i.color;
 				//return i.color;
 			}
             ENDHLSL

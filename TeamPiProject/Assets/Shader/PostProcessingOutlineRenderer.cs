@@ -26,7 +26,7 @@ public class PostProcessingOutlineRenderer : ScriptableRendererFeature
 
 	public override void Create()
 	{
-        _pass = new CustomPostProcessPass("OutlinePass", RenderPassEvent.AfterRenderingPostProcessing);
+        _pass = new CustomPostProcessPass("OutlinePass", RenderPassEvent.AfterRenderingPrePasses);
 	}
 
 	public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)

@@ -4,21 +4,25 @@ using UnityEngine.Rendering.Universal;
 
 public class CustomPostProcessPass : ScriptableRenderPass
 {
-	/*private RenderTargetIdentifier _source;
-	private RenderTargetIdentifier _destA;
-	private RenderTargetIdentifier _destB;
-	private RenderTargetIdentifier _latestDest;
-
-	private readonly int tempRTIdA = Shader.PropertyToID("_TempRTA");
-	private readonly int tempRTIdB = Shader.PropertyToID("_TempRTB");*/
-
 	protected const string _TEMP_BUFFER_NAME = "_TempThicknessBuffer";
+	//protected const string _TEMP_ZBUFFER_NAME = "_TempZBuffer";
 
 	protected PostProcessOutlineComponenet _component;
 	protected string _RenderTag { get; }
 
 	private RenderTargetIdentifier _source;
 	private RenderTargetHandle _tempTexture;
+	//private RenderTargetHandle _tempZTexture;
+
+	private int kDepthBufferBits = 32;
+	private RenderTargetHandle depthAttachmentHandle { get; set; }
+	internal RenderTextureDescriptor descriptor { get; private set; }
+
+	private Material depthNormalMatrtial = null;
+	private FilteringSettings m_FilteringSttings;
+	string m_ProfilerTag = "DepthNoramls Prepass";
+	ShaderTagId m_ShaderTagId = new ShaderTagId("DepthOnly");
+	
 
 	public CustomPostProcessPass(string renderTag, RenderPassEvent passEvent)
 	{
@@ -30,6 +34,7 @@ public class CustomPostProcessPass : ScriptableRenderPass
 	{
 		_source = source;
 		_tempTexture.Init(_TEMP_BUFFER_NAME);
+		//_tempZTexture.Init(_TEMP_ZBUFFER_NAME);
 	}
 
 	/*public override void OnCameraSetup(CommandBuffer cmd, ref RenderingData renderingData)
@@ -48,7 +53,7 @@ public class CustomPostProcessPass : ScriptableRenderPass
 
 	public override void Execute(ScriptableRenderContext context, ref RenderingData renderingData)
 	{
-		if (renderingData.cameraData.isSceneViewCamera || !renderingData.postProcessingEnabled)
+		if (/*renderingData.cameraData.isSceneViewCamera ||*/ !renderingData.postProcessingEnabled)
 			return;
 
 		/*CustomPostProcessingMaterials mats = CustomPostProcessingMaterials.Instance;
@@ -68,19 +73,23 @@ public class CustomPostProcessPass : ScriptableRenderPass
 
 		CommandBuffer cmd = CommandBufferPool.Get(_RenderTag);
 		RenderTargetIdentifier dest = _tempTexture.Identifier();
+		//RenderTargetIdentifier zBuffer = _tempTexture.Identifier();
 
 		// 렌더 텍스처 설정
 		CameraData camData = renderingData.cameraData;
 		RenderTextureDescriptor descriptor = new RenderTextureDescriptor(camData.camera.scaledPixelWidth, camData.camera.scaledPixelHeight);
 		descriptor.colorFormat = camData.isHdrEnabled ? RenderTextureFormat.DefaultHDR : RenderTextureFormat.Default; // HDR 설정인 듯...?
 		cmd.GetTemporaryRT(_tempTexture.id, descriptor);
+		//cmd.GetTemporaryRT(_tempZTexture.id, descriptor);
 
 		// 임시 버퍼 생성
 		cmd.Blit(_source, dest);
+		//cmd.Blit(_source, zBuffer);
 
 		// Pass Rendering
 		_component.Render(cmd, ref renderingData, dest, _source);
 		cmd.ReleaseTemporaryRT(_tempTexture.id);
+		//cmd.ReleaseTemporaryRT(_tempZTexture.id);
 
 		/*#region Local Methods
 		void BlitTo(Material mat, int pass = 0)

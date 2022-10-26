@@ -30,7 +30,7 @@ public class PostProcessOutlineComponenet : VolumeComponent, IPostProcessCompone
 	//public ClampedFloatParameter amount = new ClampedFloatParameter(0f, 0f, 1f);
 
     // Shader Data
-    private const string _SHADER_NAME = "Hidden/NewOutlineShader";
+    private const string _SHADER_NAME = "Hidden/Custom/OutlineEffectShader";
     private const string _PROPERTY_THICKNESS = "_Thickness";
     private const string _PROPERTY_DEPTHMIN = "_MinDepth";
     private const string _PROPERTY_DEPTHMAX = "_MaxDepth";
