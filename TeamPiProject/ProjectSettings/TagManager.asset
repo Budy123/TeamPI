@@ -15,7 +15,7 @@ TagManager:
   - Interactable
   - Water
   - UI
-  - 
+  - Map
   - 
   - 
   - 
@@ -47,4 +47,7 @@ TagManager:
     locked: 0
   - name: Card
     uniqueID: 2708331171
+    locked: 0
+  - name: EnemyHPBar
+    uniqueID: 4223251547
     locked: 0
