@@ -13,7 +13,7 @@ public class PostProcessOutline : PostProcessEffectSettings
     public FloatParameter depthMin = new FloatParameter { value = 0f };
     public FloatParameter depthMax = new FloatParameter { value = 1f };
 }
-*/
+*//*
 
 using System;
 using UnityEngine;
@@ -72,4 +72,4 @@ public class PostProcessOutlineComponenet : VolumeComponent, IPostProcessCompone
 
         command.Blit(source, dest, _material);
 	}
-}
+}*/

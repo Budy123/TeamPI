@@ -20,7 +20,7 @@ public class PathFinder : SingleTone<PathFinder>
     // 노드 데이터
     [SerializeField] private List<Node> _finalList;
     private Node[,] _mapNodes;
-    public readonly int _maxRoadLenght = 6; // 최대 이동 가능 거리
+    public readonly int _maxRoadLenght = 8; // 최대 이동 가능 거리
 
     // 디버그
     [SerializeField] private GameObject _start;
@@ -175,7 +175,8 @@ public class PathFinder : SingleTone<PathFinder>
         Vector3 vec = nodes[tileCount, tileCount]._tile.transform.position + _mapPos;
         Pos worldOrigin = new Pos((int)vec.x, (int)vec.y);
 
-        if (IsOutOfRange(_mapWidth, _mapHeight, origin + pos, worldOrigin)              // 맵 바깥이거나
+        if (nodes[calX, calY] == null                                                   // 존재하지 않거나
+            || IsOutOfRange(_mapWidth, _mapHeight, origin + pos, worldOrigin)           // 맵 바깥이거나
             || (!nodes[calX, calY]._isPass || !nodes[calX,calY]._tile._tileIsActive)    // 지나갈 수 없는 타일이거나
             || close.Contains(nodes[calX, calY]))                                       // 닫힌 리스트에 들어간 노드라면
             return;
@@ -220,7 +221,8 @@ public class PathFinder : SingleTone<PathFinder>
 
         if (coor._y < -halfHeight || coor._y > halfHeight) // 지정된 높이를 넘어갔을 경우
             return true;
-        else if (coor._x < -(wCorrec + downHalfWidth) || coor._x > (wCorrec + downHalfWidth)) // y값에 따른 너비를 넘어갔을 경우
+        else if (coor._x < -width || coor._x > width)
+        //else if (coor._x < -(wCorrec + downHalfWidth) || coor._x > (wCorrec + downHalfWidth)) // y값에 따른 너비를 넘어갔을 경우
             return true;
         else // 범위 내에 있을 경우
             return false;

@@ -15,7 +15,7 @@ public class PostProcessOutlineRenderer : PostProcessEffectRenderer<PostProcessO
         context.command.BlitFullscreenTriangle(context.source, context.destination, sheet, 0);
     }
 }
-*/
+*//*
 
 using UnityEngine.Rendering.Universal;
 using UnityEngine.Rendering;
@@ -34,4 +34,4 @@ public class PostProcessingOutlineRenderer : ScriptableRendererFeature
         _pass.Setup(renderer.cameraColorTarget);
 		renderer.EnqueuePass(_pass);
 	}
-}
+}*/

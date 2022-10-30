@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 
 [System.Serializable, CreateAssetMenu(fileName = "CustomPostProcessingMaterials", menuName = "Game/CustomPostProcessingMaterials")]
 public class CustomPostProcessingMaterials : UnityEngine.ScriptableObject
@@ -18,3 +18,4 @@ public class CustomPostProcessingMaterials : UnityEngine.ScriptableObject
 		}
 	}
 }
+*/
