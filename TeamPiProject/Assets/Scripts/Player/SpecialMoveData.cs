@@ -10,6 +10,7 @@ public class SpecialMoveData : MonoBehaviour
     [SerializeField] private Vector3 _uiOffset;
     [SerializeField] private string _descText;
     public Stack<TagUEvent> _methods; //기능 함수
+    [HideInInspector] public int _casterID;
 
 
     private void Start()

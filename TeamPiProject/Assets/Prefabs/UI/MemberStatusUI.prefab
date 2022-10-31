@@ -278,6 +278,7 @@ GameObject:
   - component: {fileID: 6173773428440897201}
   - component: {fileID: 122944662835173623}
   - component: {fileID: 8730696581494226882}
+  - component: {fileID: 2790132617451498229}
   m_Layer: 5
   m_Name: MemberStatusUI
   m_TagString: Status
@@ -361,6 +362,25 @@ MonoBehaviour:
     _gaugeImage: {fileID: 3090042481053475983}
     _gaugeText: {fileID: 5924696199565442425}
   _shieldGaugeText: {fileID: 8125859375081857398}
+--- !u!114 &2790132617451498229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3901166958587281557}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 992bb650908aed241ae6d3202458d771, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _descPanel: {fileID: 0}
+  _desc: {fileID: 0}
+  _uiOffset: {x: 350, y: 0, z: 0}
+  _descText: "[1]\uC774 \uD544\uC0B4\uAE30\uB294 \uCD08\uAC15\uB825\uD569\uB2C8\uB2E4.
+    \uD0B9\uC655\uC9F1 \uC384\uC11C \uB2E4 \uBFCC\uC229\uB2C8\uB2E4. \uBAAC\uC2A4\uD130\uB3C4
+    \uBFCC\uC218\uACE0, \uC81C\uC6B0\uC2A4\uB3C4 \uBFCC\uC218\uACE0, \uC544\uBB34\uD2BC
+    \uB2E4 \uBD80\uC248\uC2B5\uB2C8\uB2E4."
 --- !u!1 &4455789614674089739
 GameObject:
   m_ObjectHideFlags: 0

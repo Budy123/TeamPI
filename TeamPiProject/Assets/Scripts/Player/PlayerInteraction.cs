@@ -11,15 +11,13 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     [SerializeField] private TagUEvent[] _eventsByTag;
     [SerializeField, Range(0, float.MaxValue)] private float _rayLength;
 
-    private bool _isCardMethod; // 카드 기능을 발현하는 중인지, 일반 기능(이동)을 구현하는 중인지
+    public bool _isProcEvent; // 카드 기능을 발현하는 중인지, 일반 기능(이동)을 구현하는 중인지
     public List<GameObject> _selectedTargets; // 선택된 타겟들
     private GameObject _hoverObj;
 
     // 카드 관련
-    public CardInfo _curCardData;
-    //private TagUEvent _curCardEvent;
-    private Stack<TagUEvent> _curCardEventStack;
-    private bool _cardIsUp;
+    [HideInInspector] public CardInfo _curCardData;
+    public bool _cardIsUp;
 
     // 캐릭터 관련
     [Tooltip("플레이어가 AP 소모 이동 시 이동 가능한 칸 수")]
@@ -31,6 +29,11 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private PointerEventData _eventData;
     private List<RaycastResult> _raycastResults;
 
+    // 구조화 중...
+    [SerializeField] private InteractEvent[] _events;
+    private InteractEvent _currentEvent;
+    private Stack<TagUEvent> _currentStack;
+    public int _curCaster;
 
     // 임시
     public void OnClickReset()
@@ -91,12 +94,12 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
     #region Card
     // 카드
-    private void CardRearrangement()
+    public void CardRearrangement()
     {
         //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
         //CardManager._Instance.SetOriginOrderCM();
         CardManager._Instance.HandAlignment();
-        _isCardMethod = false;
+        _isProcEvent = false;
         _selectedTargets.Clear();
     }
     #endregion
@@ -108,7 +111,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         bool isExist = false;
 
         // 범위 내에 존재하는지 검사
-        if (_curCardData._cardItem._useType != 0)
+        if (_curCardData._cardItem._useType != 0) // 즉발형인 경우는 제외
         {
             PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
@@ -117,7 +120,9 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
             for (int i = 0; i < list.Count; i++)
             {
-                if ((Vector2)list[i]._tile.transform.position == (Vector2)_selectedTargets[1].transform.position)
+                Vector2 tilePos = (Vector2)list[i]._tile.transform.position;
+                Vector2 targetPos = (Vector2)_selectedTargets[1].transform.position;
+                if (tilePos == targetPos) // 타일과 타겟의 위치가 같다면(= 타겟이 타일 내에 있는 대상이라면)
                 {
                     isExist = true;
                     break;
@@ -131,15 +136,16 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
     // 상호작용
     // 태그에 기반해 유니티 이벤트 실행
+    // -> 나중에 가능하면 일반 동작도 InvokeStack 체계로 편입시켜보자. Move도 스택으로 구현하면 되겠더라
     private void PlayMethodBasedTag(GameObject collObj)
     {
         string hitTag = collObj.transform.tag;
 
         _selectedTargets.Add(collObj); // 타겟에 충돌체 추가
 
-        if (_isCardMethod) // 카드 동작
-        {
-            PlayCardEvent(hitTag);
+        if (_isProcEvent) // 카드 동작
+        { 
+            InvokeStack(ref _currentStack, hitTag);
             return;
         }
         else // 일반 동작
@@ -159,8 +165,8 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
         ResetInteraction(); // 같은 태그 없을 경우 리셋
     }
-
-    private void PlayCardEvent(string hitTag)
+    
+    /*private void PlayCardEvent(string hitTag)
     {
         if (_curCardEventStack == null) // 스택이 비어있을 경우 할당(= 카드가 이제 막 시작 작동했을 경우)
         {
@@ -206,6 +212,58 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             CardRearrangement(); // 카드 재정렬
             ResetInteraction();
         }
+    }*/
+    
+    /// <summary>
+    /// 스택 내의 이벤트를 Invoke 하는 함수
+    /// </summary>
+    /// <param name="hitTag">충돌한 오브젝트의 태그</param>
+    /// <param name="stack">사용할 스택. 원본을 그대로 주지 말고 복사한 스택이어야 함.</param>
+    /// <returns>스택이 비어있는지 여부</returns>
+    private bool InvokeStack(ref Stack<TagUEvent> stack, in string hitTag)
+    {
+        if (stack == null) // 스택이 없을 경우 예외 처리
+        {
+            Debug.Log("Stack is NULL");
+            return true;
+        }
+
+        TagUEvent curEvent = stack.Peek(); // 현재 비교할 이벤트
+        InteractEvent iEvent = _currentEvent;
+        bool isConsume = true;
+
+        if (curEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
+        {
+            if (!CheckExistance(hitTag)) // 대상이 타일 내에 있는 오브젝트인지 검사하여 아니라면 반환
+            {
+                _selectedTargets.RemoveAt(1);
+                return false;
+            }
+
+            isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
+            if (isConsume) // ap 검사
+            {
+                curEvent._methods.Invoke(); // 이벤트 실행
+                stack.Pop();
+
+                if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+                {
+                    _currentEvent = null;
+                    iEvent.SuccessEvent(this);
+                }
+                return true;
+            }
+        }
+
+        if (!isConsume) // AP 체크하여 AP가 없을 때의 이벤트
+		{
+            Debug.Log("AP 없음");
+        }
+            
+        iEvent.FailEvent(this);
+        // 태그가 맞지 않는 경우엔 true인 isConsume을 뒤집어 다시 해당 함수에 들어올 수 있도록 함
+        // 소비할 AP가 없는 경우엔 false일 isConsume을 뒤집어 아예 리셋시킴
+        return !isConsume; 
     }
 
     // 마우스 포인터가 현재 위치에서 콜라이더와 충돌했는지 검사
@@ -284,7 +342,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     }
 
     // 입력 리셋
-    private void ResetInteraction()
+    public void ResetInteraction()
     {
         if (_curSelectedCharacter != null)
         {
@@ -298,8 +356,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             _curCardData = null;
         }
         
-        _curCardEventStack = null;
-        _isCardMethod = false;
+        _isProcEvent = false;
         _selectedTargets.Clear();
         PathFinder._Instance.DrawTileDeafult();
     }
@@ -355,7 +412,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         }
     }
 
-    // 카드가 눌렸을 경우 처리
+    /*// 카드가 눌렸을 경우 처리
     public void SetCardState()
     {
         _curCardData = _selectedTargets[0].GetComponent<CardInfo>();
@@ -385,11 +442,51 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                     break;
             }
 
+            _currentEvent = FindEventByTag("Card");
+            _currentStack = _currentEvent.GetEventStack(this);
             CardManager._Instance.GetCardEnlarge(_curCardData);
             _cardIsUp = true;
             _isCardMethod = true;
         }
+    }*/
+
+    // 스킬(카드/필살기)이 사용될 때의 이벤트
+    public void TriggerEvent()
+	{
+        // 이벤트, 스택 생성 및 초기 이벤트 발생
+        _currentEvent = FindEventByTag(_hoverObj.tag);
+        if (_currentEvent == null) // 해당 태그가 존재하지 않는다면
+            _currentEvent = FindEventByTag("Normal"); // 기본(Normal) 태그를 찾아옴
+        _currentEvent.Initialize(this);
+
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
+        // 캐스터가 0인 경우 GetPlayer에서 얻어지지 않으므로 해당 경우를 포함
+        if (_curCaster == 0 || pc != null) // 캐스터가 존재하는 경우
+        {
+            if (_curCaster != 0)
+            {
+                _curSelectedCharacter = pc;
+                PlayerManager._Instance.SetPlayer(pc);
+            }
+
+            _currentEvent.PreEvent(this);
+            _currentStack = _currentEvent.GetEventStack(this);
+        }
     }
-    #endregion
+	#endregion
+
+	#region Structurizations...
+    private InteractEvent FindEventByTag(in string tagToFind)
+	{
+        for(int i = 0; i < _events.Length; i++)
+		{
+            if (_events[i]._eventTag == tagToFind)
+                return _events[i];
+		}
+
+        Debug.Log("Correct Tag is Null");
+        return null;
+	}
+	#endregion
 }
 

@@ -13,7 +13,8 @@ public class PlayerCharacter : Character
     public float _CurrentShield { get { return _currentShield; } set { _currentShield = Mathf.Clamp(value, 0, _MaxShield); } }
 
     [Header("UI Option")]
-    [SerializeField] public StatusUI _statusUI;
+    public StatusUI _statusUI;
+    private SpecialMoveData _smData;
     [SerializeField] private Sprite _facecut;
 
     public int _casterID;
@@ -23,6 +24,8 @@ public class PlayerCharacter : Character
         base.Start();
         _statusUI.UpdateUI(this);
         _statusUI.SetFace(_facecut);
+        _smData = _statusUI.gameObject.GetComponent<SpecialMoveData>();
+        _smData._casterID = _casterID;
     }
 
     public override void HitCharacter(Character attacker, float damage)
