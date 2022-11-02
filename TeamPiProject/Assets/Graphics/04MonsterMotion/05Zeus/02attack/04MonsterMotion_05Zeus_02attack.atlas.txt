@@ -1,4 +1,4 @@
-Boss_Zeus(ani_part).png
+04MonsterMotion_05Zeus_02attack.png
 size:2048,1984
 filter:Linear,Linear
 pma:true
@@ -296,7 +296,7 @@ spine9
 bounds:148,1626,250,115
 offsets:1,1,252,117
 
-Boss_Zeus(ani_part)_2.png
+04MonsterMotion_05Zeus_02attack_2.png
 size:1893,1995
 filter:Linear,Linear
 pma:true
@@ -350,14 +350,14 @@ bounds:2,1706,287,1365
 offsets:0,13,287,1378
 rotate:90
 
-Boss_Zeus(ani_part)_3.png
+04MonsterMotion_05Zeus_02attack_3.png
 size:1544,1906
 filter:Linear,Linear
 pma:true
 red_robe
 bounds:2,2,1540,1902
 
-Boss_Zeus(ani_part)_4.png
+04MonsterMotion_05Zeus_02attack_4.png
 size:1976,1832
 filter:Linear,Linear
 pma:true

@@ -1,4 +1,4 @@
-제목 없음-12.png
+07Effect_03Hit_03Hit3.png
 size:1779,713
 filter:Linear,Linear
 pma:true
