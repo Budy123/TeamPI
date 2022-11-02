@@ -1963,6 +1963,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MemberStatusUI_3
       objectReference: {fileID: 0}
+    - target: {fileID: 7208683758474072516, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
 --- !u!224 &814735351 stripped
@@ -4040,6 +4044,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MemberStatusUI_2
       objectReference: {fileID: 0}
+    - target: {fileID: 7208683758474072516, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
 --- !u!224 &1959034262 stripped
@@ -4837,6 +4845,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4897371894456594843, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7208683758474072516, guid: 9f400da738d79824e99af22785b4e9b6, type: 3}
+      propertyPath: m_RootOrder
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
