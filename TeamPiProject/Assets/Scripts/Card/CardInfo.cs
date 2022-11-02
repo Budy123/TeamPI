@@ -3,15 +3,15 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 using System;
 using UnityEngine;
-using UnityEngine.UI;
+using TMPro;
 using DG.Tweening;
 
 public class CardInfo : MonoBehaviour
 {
-    [SerializeField] Image _cardBackground; //카드 배경
-    [SerializeField] Image _characterImage; //카트 기타 이미지
-    [SerializeField] Text _nameTMP; //이름
-    [SerializeField] Text _descriptionTMP; //설명
+    [SerializeField] SpriteRenderer _cardBackground; //카드 배경
+    [SerializeField] SpriteRenderer _characterImage; //카트 기타 이미지
+    [SerializeField] TMP_Text _nameTMP; //이름
+    [SerializeField] TMP_Text _descriptionTMP; //설명
 
     public Stack<TagUEvent> _methods; //기능 함수
 
@@ -27,6 +27,60 @@ public class CardInfo : MonoBehaviour
     {
         return caster == _cardItem._caster;
     }
+
+    void Update()
+    {
+        if (_isCardUp)
+        {
+            if (Input.GetMouseButtonDown(0))
+            {
+                //카드 선택시 때 다른곳 클릭하면 핸드 재정렬
+                if (!_isMouseOnCard)
+                {
+                    CardManager._Instance.SetOriginOrderCM();
+                    CardManager._Instance.HandAlignment();
+                    _isCardUp = false;
+                }
+
+                else if (_isMouseOnCard && _isCardSecondClick)
+                {
+                    CardManager._Instance.DoCard();
+                    _isCardUp = false;
+                    _isCardSecondClick = false;
+                }
+            }
+        }
+    }
+
+    #region MouseEvent
+    
+    /*private void OnMouseUpAsButton()
+    {
+        _isCardUp = true;
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
+        else if (_isCardUp)
+            _isCardSecondClick = true;
+    }*/
+    
+   /* private void OnMouseEnter()
+    {
+        _isMouseOnCard = true;
+    
+        if (!_isCardUp)
+            CardManager._Instance.GetCardEnlarge(this);
+    }
+    
+    private void OnMouseExit()
+    {
+        _isMouseOnCard = false;
+    
+        if (!_isCardUp)
+            CardManager._Instance.GetCardSmall(this);
+    }*/
+    
+    #endregion
+
 
     public void MakeCard(CardItem cardItem)
     {
@@ -65,15 +119,5 @@ public class CardInfo : MonoBehaviour
             transform.rotation = prs._rotation;
             transform.localScale = prs._scale;
         }
-    }
-
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        Debug.Log("COllisito");
-    }
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        Debug.Log("Trigger");
     }
 }

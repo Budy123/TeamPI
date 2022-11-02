@@ -16,7 +16,7 @@ public class CardManager : SingleTone<CardManager>
     [SerializeField] Transform _cardSpawnPoint; //뽑힌 카드 생성 지점
     [SerializeField] Transform _handLeftEnd; //핸드 좌측 끝
     [SerializeField] Transform _handRightEnd; //핸드 우측 끝
-    [SerializeField] private Transform _GenerateTransform; // 카드 생성 지점
+
     [SerializeField] List<CardInfo> _myCardInHand; //핸드 리스트
 
     List<CardItem> _cardDeck; //덱
@@ -93,12 +93,12 @@ public class CardManager : SingleTone<CardManager>
     {
         for (int i = 0; i < num; i++)
         {
-            var cardObject = Instantiate(_cardPrefab, _cardSpawnPoint.position, Static.QI, _GenerateTransform);
+            var cardObject = Instantiate(_cardPrefab, _cardSpawnPoint.position, Static.QI);
             var card = cardObject.GetComponent<CardInfo>();
             card.MakeCard(DecForHand());
             _myCardInHand.Add(card);
 
-            //SetOriginOrderCM();
+            SetOriginOrderCM();
 
             HandAlignment();
         }
@@ -111,7 +111,7 @@ public class CardManager : SingleTone<CardManager>
         for(int i = 0; i<count; i++)
         {
             var targetCard = _myCardInHand[i];
-            //targetCard?.GetComponent<TMPOrderInLayer>().SetOriginLayerOrder(i);
+            targetCard?.GetComponent<TMPOrderInLayer>().SetOriginLayerOrder(i);
         }
     }
 
@@ -152,11 +152,11 @@ public class CardManager : SingleTone<CardManager>
                 break;
         }
 
-        //차후 수정 필요
+        //차후 수정 필요 (원의 방정식 적용하는 것)
         for (int i = 0; i< objCount; i++)
         {
             var targetPos = Vector3.Lerp(leftT.position, rightT.position, objLerps[i]);
-            var targetRot = Static.QI;
+            var targetRot = Quaternion.identity;
             if(objCount >= 4)
             {
                 float curve = Mathf.Sqrt(Mathf.Pow(height, 2) - Mathf.Pow(objLerps[i] = 0.5f, 2));
@@ -193,12 +193,12 @@ public class CardManager : SingleTone<CardManager>
         if (isEnlarge)
         {
             Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, _enLargeHeight, -10f);
-            card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), true, 0.4f);
+            card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), false);
         }
         else
-            card.MoveTransform(card._originPosRotSc, true, 0.4f);
+            card.MoveTransform(card._originPosRotSc, false);
 
-        //card.GetComponent<TMPOrderInLayer>().SetCardMostFront(isEnlarge);
+        card.GetComponent<TMPOrderInLayer>().SetCardMostFront(isEnlarge);
     }
 
     #endregion

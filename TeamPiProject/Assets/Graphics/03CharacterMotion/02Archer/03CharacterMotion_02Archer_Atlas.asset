@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
   m_Name: 03CharacterMotion_02Archer_Atlas
   m_EditorClassIdentifier: 
-  atlasFile: {fileID: 4900000, guid: 2bd9dc03d0bd6ba478ca284d647d963a, type: 3}
+  atlasFile: {fileID: 4900000, guid: 94d990d9bfe53324c9816bd8dfe6aad3, type: 3}
   materials:
-  - {fileID: 2100000, guid: 287306f5b63a4754e82b194250bb0b1d, type: 2}
+  - {fileID: 2100000, guid: d0bef1d9bebd21b4fb6251624ffbce89, type: 2}

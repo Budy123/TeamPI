@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
   m_Name: 03CharacterMotion_03Knight_Atlas
   m_EditorClassIdentifier: 
-  atlasFile: {fileID: 4900000, guid: a38628a1da3dd5e4fbde19190587b195, type: 3}
+  atlasFile: {fileID: 4900000, guid: 37192cda05ac82640ba58cb64a606874, type: 3}
   materials:
-  - {fileID: 2100000, guid: c8ae83ff350db2d4ba080e8879020f5d, type: 2}
+  - {fileID: 2100000, guid: 2bf17c2ec881757478d501836001ce03, type: 2}
