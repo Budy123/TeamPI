@@ -15,7 +15,7 @@ public class CardMethods : MonoBehaviour
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target, pc._OriginDamage);
+        pc.AttackCharacter(target, pc._CurrentDamage);
         Debug.Log("card methods - hp changed");
     }
 
@@ -25,7 +25,7 @@ public class CardMethods : MonoBehaviour
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target, -pc._OriginDamage);
+        pc.AttackCharacter(target, -pc._CurrentDamage);
         Debug.Log("card methods - hp changed");
     }
 
@@ -66,23 +66,32 @@ public class CardMethods : MonoBehaviour
 
     #region status ailment
 
-    public void Get_Stun()
+    public void Get_Stun(int round)
     {
         //기절
+        int curRound = TurnManager._Instance._Round;
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        Character target = objs[_playerOrder].GetComponent<Character>();
+        target.CreateBuff(target, 0, curRound + round, 2); //target, type, round, icon[]
     }
 
-    public void Get_Leashed()
+    public void Get_Leashed(int round)
     {
         //속박
+        int curRound = TurnManager._Instance._Round;
+        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+        Character target = objs[_playerOrder].GetComponent<Character>();
+        target.CreateBuff(target, 0, curRound + round, 2);
     }
 
     public void Get_DmgBuff(int round)
     {
         //피해량 증가
+        int curRound = TurnManager._Instance._Round;
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
         PlayerCharacter target = objs[_playerOrder].GetComponent<PlayerCharacter>();
-        target.GetDmgBuff(target, target._OriginDamage);
-        target.CreateBuff(target, round, 2); //target, round, icon[]
+        target.GetDmgBuff(target, target._CurrentDamage);
+        target.CreateBuff(target, 0, curRound + round, 2);
     }
 
     public void Get_DmgWeaked(int order)
@@ -90,7 +99,7 @@ public class CardMethods : MonoBehaviour
         //피해량 감소
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
         PlayerCharacter target = objs[order].GetComponent<PlayerCharacter>();
-        target.GetDmgBuff(target, -target._OriginDamage);
+        target.GetDmgBuff(target, -target._CurrentDamage);
     }
 
     public void Get_Weaked()

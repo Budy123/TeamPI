@@ -1,8 +1,11 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
-public enum Condition { START, PLAYER_TURN, ENEMY_TURN }
+public enum Condition { PRE_TURN, PLAYER_TURN, ENEMY_TURN }
 
 public class TurnManager : SingleTone<TurnManager>
 {
@@ -11,12 +14,17 @@ public class TurnManager : SingleTone<TurnManager>
     [SerializeField] private int _round = 0;
     public int _Round => _round;
 
+
     public void Start()
     {
-        _state = Condition.START;
+        _state = Condition.PRE_TURN;
         _round = 0;
     }
 
+    private void Awake()
+    {
+        
+    }
 
     public void SetPlayerTurn()
     {

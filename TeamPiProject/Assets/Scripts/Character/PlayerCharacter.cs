@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -15,6 +16,9 @@ public class PlayerCharacter : Character
     [Header("UI Option")]
     [SerializeField] public StatusUI _statusUI;
     [SerializeField] private Sprite _facecut;
+
+    [Header("Passive Option")]
+    [SerializeField] private bool _canShamanSave = true;
 
     public int _casterID;
 
@@ -62,24 +66,16 @@ public class PlayerCharacter : Character
 
     public void GetDmgBuff(Character target, float damage)
     {
-        _OriginDamage += damage * 0.5f;
-    }
-
-    public void CreateBuff(Character character, int round, int icon)
-    {
-        GameObject obj = Instantiate(BuffPanel._Instance._buffPrefab, BuffPanel._Instance._buffPanel.position, Static.QI, transform);
-        obj.GetComponent<RectTransform>().anchoredPosition = BuffPanel._Instance._buffPanel.anchoredPosition;
-        obj.GetComponent<BuffInfo>().Init(character, round);
-        obj.GetComponent<UnityEngine.UI.Image>().sprite = BuffPanel._Instance._buffIcons[icon];
+        _CurrentDamage += damage * 0.5f;
     }
 
     #endregion
 
     #region Passive
 
-    public void ActivePassive()
+    public void ActivePassive(int caster)
     {
-        switch(_casterID)
+        switch(caster)
         {
             case 0:
                 break;
@@ -122,6 +118,11 @@ public class PlayerCharacter : Character
         if(_CurrentHp < limit) //일정 이하 수치로 체력 내려갈 경우
         {
             //턴 시작시 카드 추가 수급 가능
+            if(TurnManager._Instance._state == Condition.PLAYER_TURN)
+            {
+                Debug.Log("Berserker Passive : 카드 추가 수급");
+                CardManager._Instance.CardToHand(1);
+            }
         }
     }
 
@@ -134,16 +135,22 @@ public class PlayerCharacter : Character
     private void ShamanPassive()
     {
         //한번 죽을 정도로 큰 피해를 받았을 때 1로 살아남는다.
+        if(_canShamanSave)
+        {
+            if(_CurrentHp <= 0)
+            {
+                _CurrentHp = 1;
+                _canShamanSave = false;
+            }
+        }
     }
 
     private void WisemanPassive()
     {
-        bool active = false;
-
-        if(!active)
+        //스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
+        if(TurnManager._Instance._state == Condition.PLAYER_TURN)
         {
-            //스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
-            active = true;
+
         }
     }
 

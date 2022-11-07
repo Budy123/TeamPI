@@ -1,4 +1,4 @@
-using System.Collections;
+/*using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -7,16 +7,6 @@ public class ProductionUI : MonoBehaviour
 {
     [Header("Fade Option")]
     [SerializeField] private float _speed = 0.001f; //페이드인아웃 속도
-
-    [Header("UI Option")]
-    [SerializeField] private GameObject _test = null;
-
-    public void EndTurnBtn()
-    {
-        ActiveFadeOut(_test);
-        TurnManager._Instance.SetEnemyTurn();
-    }
-
 
     #region FadeI/O
 
@@ -69,3 +59,4 @@ public class ProductionUI : MonoBehaviour
 
     #endregion
 }
+*/
