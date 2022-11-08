@@ -2142,6 +2142,7 @@ MonoBehaviour:
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _name: 
   testTrigger: 0
   testTarget: {fileID: 0}
   _maxShield: 10
@@ -2407,6 +2408,7 @@ RectTransform:
   - {fileID: 646400837}
   - {fileID: 1894874106}
   - {fileID: 820907883}
+  - {fileID: 1234093631}
   m_Father: {fileID: 0}
   m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3202,6 +3204,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981cf79aada35d54885008ced698b486, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1234093630
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1234093631}
+  m_Layer: 5
+  m_Name: SpecialMoveUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1234093631
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1234093630}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 743175448}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1236746784 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5150141541666485282, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -3531,6 +3568,7 @@ MonoBehaviour:
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _name: 
   testTrigger: 0
   testTarget: {fileID: 0}
   _maxShield: 10
@@ -4510,10 +4548,16 @@ MonoBehaviour:
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _name: 
   testTrigger: 0
   testTarget: {fileID: 0}
   _statusUI: {fileID: 619157660}
   _uiPos: {x: 0, y: 1, z: 0}
+  _damageRange: 10
+  _distance: 1
+  _moveCount: 1
+  _attackRange: 1
+  _attackType: 0
 --- !u!61 &1875791757
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5304,6 +5348,7 @@ MonoBehaviour:
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _name: 
   testTrigger: 0
   testTarget: {fileID: 0}
   _maxShield: 10

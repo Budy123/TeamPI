@@ -75,6 +75,10 @@ public class Character : MonoBehaviour
     private Vector2 _targetPos;
     private Tile _curTile;
 
+    // 개체 정보
+    [Header("Character Status")]
+    [SerializeField] private string _name;
+
     [Header("Test Only")]
     public bool testTrigger;
     public GameObject testTarget;
