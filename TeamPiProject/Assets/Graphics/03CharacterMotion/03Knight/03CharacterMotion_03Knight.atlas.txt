@@ -106,8 +106,8 @@ mouse1
 bounds:240,907,28,11
 offsets:2,3,31,15
 mouse2
-bounds:174,912,21,6
-offsets:4,4,29,14
+bounds:174,910,24,8
+offsets:3,3,29,14
 mouse3
 bounds:174,813,29,20
 offsets:4,4,37,28
