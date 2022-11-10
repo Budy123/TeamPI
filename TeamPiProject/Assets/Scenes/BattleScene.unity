@@ -3284,10 +3284,10 @@ RectTransform:
   m_Father: {fileID: 743175448}
   m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 40, y: -460}
-  m_SizeDelta: {x: 150, y: 150}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -900, y: 500}
+  m_SizeDelta: {x: 180, y: 180}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1241242990
 MonoBehaviour:
@@ -4779,7 +4779,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bc6f9286c0c79fb43872447ac9cfaa5b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2bf07a92cd75a5f4180919d6b7820d0c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5387,6 +5387,14 @@ PrefabInstance:
       propertyPath: _descPanel
       value: 
       objectReference: {fileID: 820907882}
+    - target: {fileID: 665635260794620133, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -20
+      objectReference: {fileID: 0}
+    - target: {fileID: 665635260794620133, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 255
+      objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841317, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_Name
       value: MemberStatusPanel
@@ -5405,19 +5413,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_SizeDelta.x
@@ -5457,11 +5465,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 35
+      value: -670
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -188
+      value: 324
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5474,6 +5482,22 @@ PrefabInstance:
     - target: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7934349948861367327, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -65
+      objectReference: {fileID: 0}
+    - target: {fileID: 7934349948861367327, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 150
+      objectReference: {fileID: 0}
+    - target: {fileID: 7934349950007043708, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -110
+      objectReference: {fileID: 0}
+    - target: {fileID: 7934349950007043708, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 50
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
