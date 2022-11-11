@@ -193,7 +193,7 @@ public class CardManager : SingleTone<CardManager>
         if (isEnlarge)
         {
             Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, _enLargeHeight, -10f);
-            card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), true, 0.4f);
+            card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), true, 0.2f);
         }
         else
             card.MoveTransform(card._originPosRotSc, true, 0.4f);

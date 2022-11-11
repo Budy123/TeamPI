@@ -72,7 +72,7 @@ public class Character : MonoBehaviour
     private float _distanceForEndMove;
     [SerializeField] private float _moveSpeed = 10f;
     private bool _isMoving;
-    private Vector2 _targetPos;
+    private GameObject _target;
     private Tile _curTile;
 
     // 개체 정보
@@ -95,16 +95,16 @@ public class Character : MonoBehaviour
         // 캐릭터 이동
         if (_isMoving) // 캐릭터가 움직이는 상태라면
         {
-            float dis = Vector3.Distance(_targetPos, transform.position);
+            float dis = Vector3.Distance(_target.transform.position, transform.position);
             if (dis < _distanceForEndMove) // 타겟과의 거리가 설정한 값 미만이라면
             {
                 _isMoving = false;
-                transform.position = _targetPos; // 오차 제거
+                transform.position = _target.transform.position; // 오차 제거
             }
             else
             {
                 // 이동속도에 맞춰선형 보간으로 이동
-                transform.position = Vector2.Lerp(transform.position, _targetPos, Time.deltaTime * _moveSpeed);
+                transform.position = Vector2.Lerp(transform.position, _target.transform.position, Time.deltaTime * _moveSpeed);
             }
         }
 
@@ -122,8 +122,9 @@ public class Character : MonoBehaviour
         {
             _curTile._ObjectOnTile = null;
         }
-        
-        _targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
+
+        //_targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
+        _target = target.gameObject;
         target._ObjectOnTile = gameObject;
         _curTile = target;
         _isMoving = true;

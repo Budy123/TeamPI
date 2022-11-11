@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: fc404b2740cbfbc488dffd335467c91d
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - KoPubWorldBatang
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: b8bf13d4d6cbd2842a7bc06c27a6bbaf, type: 3}
+  - {fileID: 12800000, guid: 778274813b0bbcf4ba56ef590ef559e7, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

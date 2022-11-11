@@ -384,6 +384,7 @@ MonoBehaviour:
   - {fileID: 5534670327361432454}
   - {fileID: 8755163281786531851}
   _alpha: 0.25
+  isActive: 0
 --- !u!1 &8755163281786531852
 GameObject:
   m_ObjectHideFlags: 0
@@ -455,7 +456,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 66
     m_Alignment: 0
     m_AlignByGeometry: 0
     m_RichText: 1
