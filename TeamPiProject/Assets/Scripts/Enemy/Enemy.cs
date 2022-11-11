@@ -10,9 +10,9 @@ public class Enemy : Character
     [SerializeField] private Vector3 _uiPos;
 
     // state
-    private EnemyAttackState _attackState;
-    private EnemyReadyState _readyState;
-    private EnemyTraceState _traceState;
+    private EnemyAttackState _attackState = new EnemyAttackState();
+    private EnemyReadyState _readyState = new EnemyReadyState();
+    private EnemyTraceState _traceState = new EnemyTraceState();
     private EnemyState _currentState;
 
     // Status
