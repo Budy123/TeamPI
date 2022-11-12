@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Runtime.InteropServices.WindowsRuntime;
 using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 
@@ -42,11 +43,6 @@ public class BattleCondition : Condition
 [RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
 {
-    public static Character _Instance;
-    private void Awake()
-    {
-        _Instance = this;
-    }
 
     [Header("HP option")]
 
@@ -57,11 +53,14 @@ public class Character : MonoBehaviour
     public float _CurrentHp { get { return _currentHp; } set { _currentHp = Mathf.Clamp(value, 0, _maxHp); } }
 
     [Header("Damage option")]
-    [SerializeField] public float _originDamage = 20f;
-    [SerializeField] public int _round = 1;
+    [SerializeField] private float _currentDamage = 20f;
+    [SerializeField] private float _originDamage = 20f;
+    [SerializeField] private float _maxDamage = 100f;
+
+    public float _CurrentDamage { get { return _currentDamage; } set { _currentDamage = Mathf.Clamp(value, 0, _maxDamage); } }
     //[SerializeField] public List<Condition> _conditions;
 
-    [Header("Buff option")]
+    [Header("Condition option")]
     public List<BuffInfo> _buffList = new List<BuffInfo>();
 
     // 이동 관련
@@ -114,6 +113,11 @@ public class Character : MonoBehaviour
             //RegistTargetForMoving(testTarget);
             testTrigger = false;
         }
+    }
+
+    private void Awake()
+    {
+        
     }
 
     public void RegistTargetForMoving(Tile target)
@@ -197,5 +201,13 @@ public class Character : MonoBehaviour
         {
             RegistTargetForMoving(tile);
         }
+    }
+
+    public void CreateBuff(Character character, int type, int round, int icon)
+    {
+        GameObject obj = Instantiate(BuffPanel._Instance._buffPrefab, BuffPanel._Instance._buffPanel.position, Static.QI, transform);
+        obj.GetComponent<RectTransform>().anchoredPosition = BuffPanel._Instance._buffPanel.anchoredPosition;
+        obj.GetComponent<BuffInfo>().Init(character, type, round);
+        obj.GetComponent<UnityEngine.UI.Image>().sprite = BuffPanel._Instance._buffIcons[icon];
     }
 }

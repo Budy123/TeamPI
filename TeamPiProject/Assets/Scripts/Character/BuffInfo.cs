@@ -5,31 +5,66 @@ using UnityEngine.UI;
 
 public class BuffInfo : MonoBehaviour
 {
-    public float duration;
-    public float currentTime;
-    public Image icon;
+    public Character _target;
+    public Image _icon;
+    public int _type;
+    public int _round;
+    public bool _isActive;
+
+    private void Start()
+    {
+        Func(_type);
+    }
 
     private void Awake()
     {
-        icon = GetComponent<Image>();
+        _icon = GetComponent<Image>();
     }
 
-    public void Init(float du)
+    private void Update()
     {
-        duration = du;
-        currentTime = duration;
-
-        Execute();
+        if (TurnManager._Instance._Round == _round)
+        {
+            UnExecute(_target);
+        }
     }
 
-    public void Execute()
+    public void Init(Character character, int type, int round)
     {
-        Character._Instance._buffList.Add(this);
+        _type = type;
+        _round = round;
+        _isActive = true;
+        _target = character;
+        Execute(character);
     }
 
-    public void DeActivation()
+    public void Execute(Character character)
     {
-        //_buffList.Remove(this);
-        Destroy(gameObject);
+        character._buffList.Add(this);
+    }
+
+    public void UnExecute(Character character)
+    {
+        character._buffList.Remove(this);
+        Destroy(this);
+    }
+
+    public void Func(int type)
+    {
+        switch (type)
+        {
+            case 0:
+                break;
+            case 1:
+                break;
+            case 2:
+                break;
+            case 3:
+                break;
+            case 4:
+                break;
+            case 5:
+                break;
+        }
     }
 }

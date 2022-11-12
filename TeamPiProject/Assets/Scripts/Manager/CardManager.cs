@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using DG.Tweening;
+using System.Linq;
 
 public class CardManager : SingleTone<CardManager>
 {
@@ -19,7 +20,8 @@ public class CardManager : SingleTone<CardManager>
     [SerializeField] private Transform _GenerateTransform; // Ä«µå »ý¼º ÁöÁ¡
     [SerializeField] List<CardInfo> _myCardInHand; //ÇÚµå ¸®½ºÆ®
 
-    List<CardItem> _cardDeck; //µ¦
+    [SerializeField] List<CardItem> _cardDeck; //µ¦
+    [SerializeField] List<CardInfo> _equipmentDeck; //µ¦¿¡¼­ ÀåºñÄ«µå »Ì¾Æ¿È
 
     CardInfo _selectCard;
 
