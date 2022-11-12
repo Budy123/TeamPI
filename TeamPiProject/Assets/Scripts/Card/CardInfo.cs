@@ -19,9 +19,17 @@ public class CardInfo : MonoBehaviour
 
     public PosRotSc _originPosRotSc;
 
-    static bool _isCardUp = false;
-    static bool _isMouseOnCard = false;
-    static bool _isCardSecondClick = false;
+    private Image cardCollider;
+
+    private void Start()
+    {
+        cardCollider = GetComponent<Image>();
+    }
+
+    public void SetCardState(bool isSelected)
+    {
+        cardCollider.enabled = !isSelected;
+    }
 
     public bool CheckCaster(int caster)
     {
@@ -65,15 +73,5 @@ public class CardInfo : MonoBehaviour
             transform.rotation = prs._rotation;
             transform.localScale = prs._scale;
         }
-    }
-
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        Debug.Log("COllisito");
-    }
-
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        Debug.Log("Trigger");
     }
 }
