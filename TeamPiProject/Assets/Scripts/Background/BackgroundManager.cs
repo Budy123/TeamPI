@@ -13,7 +13,7 @@ public class BackgroundManager : MonoBehaviour
 		[HideInInspector] public float _width;
 		public bool _isUI;
 		public int _synchronizingDataIndex = -1;
-		[HideInInspector] public float _prevSpeed;
+		 public float _prevSpeed;
 		public bool _isScroll;
 
 		public void SyncData(BackgroundData syncData)
@@ -26,6 +26,9 @@ public class BackgroundManager : MonoBehaviour
 	private bool _curDirIsRight;
 	public float _moveTime;
 	public float _curMoveTime;
+	[Tooltip("이 값은 런타임에 값 변경이 적용되지 않습니다.")] public float _waitTime;
+	private bool _isWait;
+	private WaitForSeconds _waitSeconds;
 	private bool _isInitial;
 	private const int _cameraWidth = 1920;
 	[SerializeField] private bool _scrollDirectionIsRight;
@@ -47,6 +50,9 @@ public class BackgroundManager : MonoBehaviour
 
 		_moveTime *= 0.5f;
 		_isInitial = true;
+		_waitSeconds = new WaitForSeconds(_waitTime);
+
+		StartCoroutine(WaitCoroutine());
 	}
 
 	private void Scroll(BackgroundData data, Vector2 dirX)
@@ -95,7 +101,8 @@ public class BackgroundManager : MonoBehaviour
 		float lerpSpeed = 1 - (Mathf.Abs(curPos.x - parentPos.x) / w); // 서서히 멈추거나 움직이기 시작하도록 하는 속도값
 
 		float curSpeed = dirX.x * data._moveSpeed * Time.deltaTime * lerpSpeed; // 실제 스피드
-		Vector2 moveVec = new Vector2(Mathf.Lerp(curSpeed, data._prevSpeed, 0.75f), 0); // 이전 스피드와 보간
+		curSpeed = Mathf.Lerp(curSpeed, data._prevSpeed, 0.75f); // 이전 스피드와 보간
+		Vector2 moveVec = new Vector2(curSpeed, 0); 
 		data._prevSpeed = curSpeed;
 
 		// 최대치(화면 바운더리)를 넘어가는 이동이면 수행하지 않음
@@ -103,10 +110,26 @@ public class BackgroundManager : MonoBehaviour
 			data._sprite.transform.Translate(moveVec); // 이동 수행
 	}
 
+	IEnumerator WaitCoroutine()
+	{
+		while (true)
+		{
+			if (_isWait)
+			{
+				_waitSeconds = new WaitForSeconds(_waitTime);
+				yield return _waitSeconds;
+				_isWait = false;
+			}
+			yield return new WaitForEndOfFrame();
+		}
+	}
+
 
 	private void Update()
 	{
-		_curMoveTime += Time.deltaTime;
+		if (!_isWait)
+			_curMoveTime += Time.deltaTime;
+
 		if (_curMoveTime > _moveTime) // 원하는 시간이 지나면
 		{
 			// 초기화 
@@ -121,19 +144,22 @@ public class BackgroundManager : MonoBehaviour
 				_moveTime *= 2;
 			}
 
+			_isWait = true;
+			return;
 		}
 
 		Vector2 dirX = _curDirIsRight ? Vector2.right : Vector2.left;
 		Vector2 sDirX = _scrollDirectionIsRight ? Vector2.right : Vector2.left;
 		for (int i = 0; i < _backgroundData.Length; i++)
 		{
-			MoveLR(_backgroundData[i], dirX);
+			if (!_isWait)
+				MoveLR(_backgroundData[i], dirX);
 
 			if (_backgroundData[i]._isScroll) // 스크롤 오브젝트라면
 				Scroll(_backgroundData[i], sDirX);
 			// option. 화면 전환에 따라 느려지고 빨라질 것인가.
 			//else // 평범한 이동 오브젝트라면
-				//MoveLR(_backgroundData[i], dirX);
+			//MoveLR(_backgroundData[i], dirX);
 
 		}
 	}

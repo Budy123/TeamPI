@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
   m_Name: 04MonsterMotion_03Spirits_Atlas
   m_EditorClassIdentifier: 
-  atlasFile: {fileID: 4900000, guid: b986dc7a3c6729642811bbc53f06a8aa, type: 3}
+  atlasFile: {fileID: 4900000, guid: d9cde668f09ccbb45b25d1e4c0551257, type: 3}
   materials:
   - {fileID: 2100000, guid: edf656f5c62995e45a8bc2bced9d23d8, type: 2}

@@ -1296,45 +1296,45 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _backgroundData:
   - _sprite: {fileID: 531879149}
-    _moveSpeed: 0.25
-    _width: 0
-    _isUI: 1
-    _synchronizingDataIndex: -1
-    _prevSpeed: 0
-    _isScroll: 0
-  - _sprite: {fileID: 1948089201}
-    _moveSpeed: 0.125
+    _moveSpeed: 0.5
     _width: 0
     _isUI: 1
     _synchronizingDataIndex: -1
     _prevSpeed: 0
     _isScroll: 0
   - _sprite: {fileID: 192067278}
-    _moveSpeed: 0.1
+    _moveSpeed: 0.4
+    _width: 0
+    _isUI: 1
+    _synchronizingDataIndex: -1
+    _prevSpeed: 0
+    _isScroll: 0
+  - _sprite: {fileID: 1562580334}
+    _moveSpeed: 0.25
+    _width: 0
+    _isUI: 1
+    _synchronizingDataIndex: 0
+    _prevSpeed: 0
+    _isScroll: 0
+  - _sprite: {fileID: 1948089201}
+    _moveSpeed: 0.075
     _width: 0
     _isUI: 1
     _synchronizingDataIndex: -1
     _prevSpeed: 0
     _isScroll: 0
   - _sprite: {fileID: 1096817361}
-    _moveSpeed: 0.1
+    _moveSpeed: 0.06
     _width: 0
     _isUI: 0
     _synchronizingDataIndex: 1
     _prevSpeed: 0
     _isScroll: 0
   - _sprite: {fileID: 881389740}
-    _moveSpeed: 0.1
+    _moveSpeed: 0.06
     _width: 0
     _isUI: 0
     _synchronizingDataIndex: 1
-    _prevSpeed: 0
-    _isScroll: 0
-  - _sprite: {fileID: 1562580334}
-    _moveSpeed: 0.2
-    _width: 0
-    _isUI: 1
-    _synchronizingDataIndex: 0
     _prevSpeed: 0
     _isScroll: 0
   - _sprite: {fileID: 894490548}
@@ -1346,6 +1346,7 @@ MonoBehaviour:
     _isScroll: 1
   _moveTime: 7.5
   _curMoveTime: 0
+  _waitTime: 0
   _scrollDirectionIsRight: 0
 --- !u!1 &531879149
 GameObject:
@@ -1461,6 +1462,8 @@ MonoBehaviour:
   _handRightEnd: {fileID: 400766999}
   _GenerateTransform: {fileID: 74377910}
   _myCardInHand: []
+  _cardDeck: []
+  _equipmentDeck: []
 --- !u!4 &534287241
 Transform:
   m_ObjectHideFlags: 0
@@ -2697,8 +2700,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 50
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
@@ -2710,6 +2714,7 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 2022640162}
   _facecut: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+  _canShamanSave: 1
   _casterID: 1
 --- !u!61 &694021747
 BoxCollider2D:
@@ -4479,8 +4484,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 50
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
@@ -4492,6 +4498,7 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 305287457}
   _facecut: {fileID: -275323430709717272, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+  _canShamanSave: 1
   _casterID: 4
 --- !u!61 &1391540819
 BoxCollider2D:
@@ -5912,8 +5919,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0
@@ -6938,8 +6946,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 50
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
@@ -6951,6 +6960,7 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 5502196109162951692}
   _facecut: {fileID: 1773388787479698057, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+  _canShamanSave: 1
   _casterID: 5
 --- !u!1001 &5502196109162951682
 PrefabInstance:

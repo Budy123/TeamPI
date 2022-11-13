@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: 04MonsterMotion_05Zeus_04skill-3_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 5cc67dea30683474992bd8e90770a579, type: 3}
+  materials:
+  - {fileID: 2100000, guid: e7d9772bba72f214d8bb028006782ea7, type: 2}
+  - {fileID: 2100000, guid: fe160e7479956ca418313e63fd6f0f07, type: 2}
+  - {fileID: 2100000, guid: 0cb2edbca3ad1aa4c998259df0150fc6, type: 2}
+  - {fileID: 2100000, guid: 506de36419db7a642aaa4f52e6a66773, type: 2}
+  - {fileID: 2100000, guid: a3876924c19ff62429e1f644fa73efa2, type: 2}
+  - {fileID: 2100000, guid: c8d34abad95961647888ff6a6c803546, type: 2}

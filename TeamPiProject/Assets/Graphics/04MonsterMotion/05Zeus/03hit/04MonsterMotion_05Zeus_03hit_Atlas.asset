@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: 04MonsterMotion_05Zeus_03hit_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: a57217721b152d443b0880f9299ea939, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 8c5030bdce4dbf54092168455e3f3c61, type: 2}
+  - {fileID: 2100000, guid: 30fe0db7b4bcaf74090f80235f7989c3, type: 2}
+  - {fileID: 2100000, guid: e60b4a5a3e75a2f45ba1eafb21a8d938, type: 2}
+  - {fileID: 2100000, guid: 52f239b0ea99f9742a86a3837bf4ecda, type: 2}
