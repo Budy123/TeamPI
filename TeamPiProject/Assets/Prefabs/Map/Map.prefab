@@ -414,7 +414,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3290773104946899011, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
       propertyPath: m_Name
-      value: Tile  (1)
+      value: 'Tile '
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 53d6b6be8dde1af4c8100b0dce227be3, type: 3}
