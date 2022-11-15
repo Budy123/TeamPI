@@ -21,7 +21,6 @@ public class CardManager : SingleTone<CardManager>
     [SerializeField] List<CardInfo> _myCardInHand; //ÇÚµå ¸®½ºÆ®
 
     [SerializeField] List<CardItem> _cardDeck; //µ¦
-    [SerializeField] List<CardInfo> _equipmentDeck; //µ¦¿¡¼­ ÀåºñÄ«µå »Ì¾Æ¿È
 
     CardInfo _selectCard;
 
@@ -29,7 +28,6 @@ public class CardManager : SingleTone<CardManager>
     {
         SuffleCardInDeck();
     }
-
 
     public void DoCard()
     {

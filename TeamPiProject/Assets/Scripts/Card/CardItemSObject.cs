@@ -26,7 +26,7 @@ public class CardItem
     public int _distance; //»ç°Å¸® ¹üÀ§
     public int _useType; //»ç°Å¸® Å¸ÀÔ
 
-    public float _percentage = 1; //»ÌÈú È®·ü
+    public float _percentage = 0; //»ÌÈú È®·ü
 }
 
 [CreateAssetMenu(fileName = "CardItemSObject", menuName = "Scriptable Object/CardItemSObject")]
