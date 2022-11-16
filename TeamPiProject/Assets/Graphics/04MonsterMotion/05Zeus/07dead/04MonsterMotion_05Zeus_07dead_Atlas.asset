@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: 04MonsterMotion_05Zeus_07dead_Atlas
+  m_EditorClassIdentifier: 
+  atlasFile: {fileID: 4900000, guid: 03af6c6ecbad1504488247c2faf1c4f8, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 38d901451b749cf46b25fb3c691273dc, type: 2}
+  - {fileID: 2100000, guid: 80f223b620181a24788923a4f183cfb0, type: 2}
+  - {fileID: 2100000, guid: 1e7eb65f57eb2094c88548026d8559bd, type: 2}
+  - {fileID: 2100000, guid: 1c4108b16cc25d14d9eb61d7a52b6889, type: 2}
