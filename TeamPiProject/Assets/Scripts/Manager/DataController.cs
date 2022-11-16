@@ -19,8 +19,13 @@ public class DataController : SingleTone<DataController>
     public int _MaxSpecialPoint { get { return _maxSpecialPoint; } set { _maxSpecialPoint = value; } }
     [SerializeField] private int _maxSpecialPoint;
 
+    //Gold
+    public int _CurrentGold { get { return _gold; } }
+    [SerializeField] private int _gold;
+
     // UI
     [SerializeField] private NumberUI _apUI;
+    [SerializeField] private NumberUI _goldUI;
 
     // Setting
     private float mainSoundVolumn;
@@ -48,6 +53,12 @@ public class DataController : SingleTone<DataController>
     }
 
     public void SetAP(int value) => _currentAP = value;
+
+    public void SetGold(int value)
+    {
+        _gold += value;
+        _goldUI.UpdateUI(_gold);
+    }
 
     private void Start()
     {
