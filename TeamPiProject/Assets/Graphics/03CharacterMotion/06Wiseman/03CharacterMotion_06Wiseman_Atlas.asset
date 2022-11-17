@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   atlasFile: {fileID: 4900000, guid: fd6c48ce065f6b840b52e7736246573e, type: 3}
   materials:
-  - {fileID: 2100000, guid: 48c3f65b36a64244e86bcea4675027a9, type: 2}
+  - {fileID: 2100000, guid: 2cfd0380b3730324e9caa0d98145aef3, type: 2}
