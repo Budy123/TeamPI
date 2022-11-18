@@ -112,7 +112,7 @@ public class DungeonUI : MonoBehaviour
 
     public void Gold(int value)
     {
-        DataController._Instance.SetGold(value);
+        DontDestroyData._Instance.SetGold(value);
     }
 
     public void HP(int percentage)

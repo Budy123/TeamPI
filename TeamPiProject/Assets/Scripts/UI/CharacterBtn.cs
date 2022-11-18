@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class CharacterBtn : MonoBehaviour, IPointerClickHandler
+public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, IPointerExitHandler
 {
     //1: Archer, 2: Berserker, 3: Knight, 4: Wizard, 5: Shaman, 6: Wiseman
     [Range(0, 6)] [SerializeField] private int _casterID;
@@ -13,27 +13,66 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler
     public bool _IsPicked { get { return _isPicked; } }
 
     [SerializeField] private GameObject _gradation = null;
+    [SerializeField] private GameObject _description = null;
 
-    private void Update()
-    {
-    }
 
     private void Select()
     {
         if (!_isPicked)
         {
+            if(_casterID == 4)
+            {
+                ProductionUI._Instance.ActiveFadeOut(CharacterPickUI._Instance._wizardExeption);
+                return;
+            }
+            else if (DontDestroyData._Instance._chosenCaster.Count > 2)
+            {
+                ProductionUI._Instance.ActiveFadeOut(CharacterPickUI._Instance._overReadyUI);
+                return;
+            }
             _gradation.SetActive(false);
             _isPicked = true;
+            DontDestroyData._Instance._chosenCaster.Add(_casterID);
         }
         else if (_isPicked)
         {
             _gradation.SetActive(true);
             _isPicked = false;
+            DontDestroyData._Instance._chosenCaster.Remove(_casterID);
         }
     }
 
+    private void MouseOn()
+    {
+        _description.SetActive(true);
+        CharacterPickUI._Instance._descriptions.Add(this);
+        CharacterPickUI._Instance._descriptions[0]._description.SetActive(false);
+        CharacterPickUI._Instance._descriptions.RemoveAt(0);
+    }
+
+    private void MouseExit()
+    {
+        if (CharacterPickUI._Instance._descriptions.Count > 1)
+        {
+            CharacterPickUI._Instance._descriptions[0]._description.SetActive(false);
+            CharacterPickUI._Instance._descriptions.RemoveAt(0);
+        }
+    }
+
+    #region Hover
     public void OnPointerClick(PointerEventData eventData)
     {
         Select();
     }
+
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        MouseOn();
+    }
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        MouseExit();
+    }
+    #endregion
 }

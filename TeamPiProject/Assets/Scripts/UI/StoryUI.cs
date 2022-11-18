@@ -44,10 +44,11 @@ public class StoryUI : MonoBehaviour
         yield return StartCoroutine(PlayerChat("인간이 비로소 코어를 통해 신에게 대적할 수 있는 힘을 얻게 된 것이다."));
 
         //4
-        //ChangeIllust(4);
+        ChangeIllust(4);
         yield return StartCoroutine(PlayerChat("이에 인간은 절대신 제우스를 쓰러트리고 이 신세계의 새로운 신이 되고자 한다."));
         yield return StartCoroutine(PlayerChat("우리는 이 땅의 주도권을 되찾을 것이다."));
         yield return StartCoroutine(PlayerChat("KILL THE SKY!"));
+        ChangeIllust(5);
     }
 
     IEnumerator PlayerChat(string text)
@@ -80,9 +81,11 @@ public class StoryUI : MonoBehaviour
         _illust[order].SetActive(true);
     }
 
-    public void Next_StageChoice()
+    public void NextScene(string nextScene)
     {
+        //NextScene("PickCharacter");으로 사용하면 됨
+
         Time.timeScale = 1f;
-        SceneManager.LoadScene("StageChoice");
+        SceneManager.LoadScene(nextScene);
     }
 }
