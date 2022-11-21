@@ -1,12 +1,12 @@
-/*using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class ProductionUI : MonoBehaviour
+public class ProductionUI : SingleTone<ProductionUI>
 {
     [Header("Fade Option")]
-    [SerializeField] private float _speed = 0.001f; //페이드인아웃 속도
+    [SerializeField] private float _speed = 0.0035f; //페이드인아웃 속도
 
     #region FadeI/O
 
@@ -59,4 +59,3 @@ public class ProductionUI : MonoBehaviour
 
     #endregion
 }
-*/

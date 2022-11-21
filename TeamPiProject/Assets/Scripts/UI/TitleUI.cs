@@ -9,12 +9,10 @@ public class TitleUI : MonoBehaviour
     public GameObject _optionUI;
     public GameObject _creditUI;
 
-    public string _startScene;
-
     public void StartGame()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(_startScene);
+        SceneManager.LoadScene("Tutorial");
     }
 
     public void Options()
