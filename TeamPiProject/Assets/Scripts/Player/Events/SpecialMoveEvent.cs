@@ -16,6 +16,9 @@ public class SpecialMoveEvent : InteractEvent
 		// 필살기 데이터 갱신
 		DataController._Instance._CurrentSpecialPoint = 0;
 		GameManager._Instance.specialMoveUI.UpdateUI();
+
+		// 컷씬 연출
+		PlayerManager._Instance._curPlayer.smIndicator.SetUI();
 	}
 	public override void FailEvent(PlayerInteraction interactor)
 	{
