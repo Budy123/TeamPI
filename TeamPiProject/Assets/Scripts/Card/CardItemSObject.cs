@@ -20,7 +20,9 @@ public class CardItem
     public string _name; //이름
     public string _description; //설명
     public Sprite _sprite; //이미지
+    public Sprite _emblemSprite; //이미지
 
+    public int _grade;
     public int _caster; //시전 직업
     public int _cost; //ap비용
     public int _distance; //사거리 범위

@@ -362,6 +362,7 @@ MonoBehaviour:
     _gaugeImage: {fileID: 3090042481053475983}
     _gaugeText: {fileID: 5924696199565442425}
   _shieldGaugeText: {fileID: 8125859375081857398}
+  _buffRound: {fileID: 0}
 --- !u!114 &2790132617451498229
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -689,7 +690,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_Font: {fileID: 12800000, guid: 8c1d66aa3a681b947b15d0029b812e03, type: 3}
     m_FontSize: 25
     m_FontStyle: 0
     m_BestFit: 0
@@ -812,8 +813,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 19.1, y: -34}
-  m_SizeDelta: {x: 150, y: 24}
+  m_AnchoredPosition: {x: 19.1, y: -35.5}
+  m_SizeDelta: {x: 150, y: 34.36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3953908825378099367
 CanvasRenderer:
@@ -844,11 +845,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
+    m_Font: {fileID: 12800000, guid: 8c1d66aa3a681b947b15d0029b812e03, type: 3}
     m_FontSize: 19
     m_FontStyle: 1
     m_BestFit: 0
-    m_MinSize: 1
+    m_MinSize: 0
     m_MaxSize: 40
     m_Alignment: 4
     m_AlignByGeometry: 0
@@ -872,5 +873,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_EffectColor: {r: 0.5377358, g: 0.5377358, b: 0.5377358, a: 1}
-  m_EffectDistance: {x: 2, y: -2}
+  m_EffectDistance: {x: 1, y: -1}
   m_UseGraphicAlpha: 1
