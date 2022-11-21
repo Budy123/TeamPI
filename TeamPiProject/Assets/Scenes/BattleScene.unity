@@ -182,8 +182,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _players:
   - {fileID: 694021746}
-  - {fileID: 1391540818}
   - {fileID: 2143281303}
+  - {fileID: 1391540818}
   _curPlayer: {fileID: 0}
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
@@ -1352,6 +1352,7 @@ MonoBehaviour:
     _isScroll: 1
   _moveTime: 7.5
   _curMoveTime: 0
+  _waitTime: 0
   _scrollDirectionIsRight: 0
 --- !u!1 &531879149
 GameObject:
@@ -1467,10 +1468,7 @@ MonoBehaviour:
   _handRightEnd: {fileID: 400766999}
   _GenerateTransform: {fileID: 74377910}
   _myCardInHand: []
-<<<<<<< Updated upstream
-=======
   _cardDeck: []
->>>>>>> Stashed changes
 --- !u!4 &534287241
 Transform:
   m_ObjectHideFlags: 0
@@ -2184,7 +2182,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1096817362}
-  m_RootOrder: 2
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &543406049
 MonoBehaviour:
@@ -2984,8 +2982,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 50
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
@@ -2997,8 +2996,6 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 2022640162}
   _facecut: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
-<<<<<<< Updated upstream
-=======
   smIndicator:
     _voidSpaceOpacity: 0.5
     _voidSpaceImage: {fileID: 1234093632}
@@ -3019,7 +3016,6 @@ MonoBehaviour:
     _lineUI:
       _uiSprite: {fileID: 21300000, guid: 91c01c1533b829b49844bad93b390114, type: 3}
   _canShamanSave: 1
->>>>>>> Stashed changes
   _casterID: 1
 --- !u!61 &694021747
 BoxCollider2D:
@@ -3278,8 +3274,8 @@ RectTransform:
   - {fileID: 1241242989}
   - {fileID: 646400837}
   - {fileID: 1894874106}
-  - {fileID: 1234093631}
   - {fileID: 820907883}
+  - {fileID: 1234093631}
   m_Father: {fileID: 0}
   m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3802,7 +3798,7 @@ RectTransform:
   m_Children:
   - {fileID: 430445310}
   m_Father: {fileID: 743175448}
-  m_RootOrder: 12
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -4397,10 +4393,11 @@ Transform:
   m_Children:
   - {fileID: 2118773016}
   - {fileID: 1747325583}
-  - {fileID: 543406048}
+  - {fileID: 1875791755}
   - {fileID: 2143281296}
   - {fileID: 694021745}
   - {fileID: 1391540817}
+  - {fileID: 543406048}
   m_Father: {fileID: 0}
   m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4539,7 +4536,7 @@ RectTransform:
   - {fileID: 2063616725}
   - {fileID: 652499692}
   m_Father: {fileID: 743175448}
-  m_RootOrder: 11
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -4908,8 +4905,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 50
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
@@ -4921,29 +4919,26 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 305287457}
   _facecut: {fileID: -275323430709717272, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
-<<<<<<< Updated upstream
-=======
   smIndicator:
-    _voidSpaceOpacity: 0
+    _voidSpaceOpacity: 0.5
     _voidSpaceImage: {fileID: 0}
     _ilustrationSize:
-      _width: 0
-      _height: 0
+      _width: 1537
+      _height: 2048
       _posX: 0
-      _posY: 0
+      _posY: -30
     _emblemSize:
-      _width: 0
-      _height: 0
-      _posX: 0
-      _posY: 0
+      _width: 335
+      _height: 335
+      _posX: -780
+      _posY: 155
     _ilustrationUI:
-      _uiSprite: {fileID: 0}
+      _uiSprite: {fileID: 21300000, guid: c610e15a691c27740ba4fd894359e30e, type: 3}
     _emblemUI:
-      _uiSprite: {fileID: 0}
+      _uiSprite: {fileID: 21300000, guid: 97331ad67642c9043b027d7a3515e8e2, type: 3}
     _lineUI:
-      _uiSprite: {fileID: 0}
+      _uiSprite: {fileID: 21300000, guid: 690f48122f903064b83af4f57d1f878a, type: 3}
   _canShamanSave: 1
->>>>>>> Stashed changes
   _casterID: 4
 --- !u!61 &1391540819
 BoxCollider2D:
@@ -5050,7 +5045,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 287306f5b63a4754e82b194250bb0b1d, type: 2}
+  - {fileID: 2100000, guid: 42f52762086c345498b25a99998ad308, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6215,7 +6210,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 981cf79aada35d54885008ced698b486, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-<<<<<<< Updated upstream
 --- !u!1 &1875791750
 GameObject:
   m_ObjectHideFlags: 0
@@ -6378,8 +6372,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0
@@ -6420,8 +6415,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1.5518584, y: 0.80964035}
   m_EdgeRadius: 0
-=======
->>>>>>> Stashed changes
 --- !u!1 &1894874105
 GameObject:
   m_ObjectHideFlags: 0
@@ -6440,7 +6433,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1894874106
 RectTransform:
   m_ObjectHideFlags: 0
@@ -7481,8 +7474,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 50
+  _currentDamage: 20
   _originDamage: 20
-  _round: 1
+  _maxDamage: 100
   _buffList: []
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
@@ -7494,8 +7488,6 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 5502196109162951692}
   _facecut: {fileID: 1773388787479698057, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
-<<<<<<< Updated upstream
-=======
   smIndicator:
     _voidSpaceOpacity: 0.5
     _voidSpaceImage: {fileID: 0}
@@ -7516,7 +7508,6 @@ MonoBehaviour:
     _lineUI:
       _uiSprite: {fileID: 21300000, guid: 9130b206fe800bd4b94d804ce57e34c5, type: 3}
   _canShamanSave: 1
->>>>>>> Stashed changes
   _casterID: 5
 --- !u!1001 &5502196109162951682
 PrefabInstance:

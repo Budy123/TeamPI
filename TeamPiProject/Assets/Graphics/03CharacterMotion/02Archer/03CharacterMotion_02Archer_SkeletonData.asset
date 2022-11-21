@@ -13,15 +13,12 @@ MonoBehaviour:
   m_Name: 03CharacterMotion_02Archer_SkeletonData
   m_EditorClassIdentifier: 
   atlasAssets:
-<<<<<<< Updated upstream
   - {fileID: 11400000, guid: 09879e21c8801ee4395f6aa1e75b7d5b, type: 2}
   scale: 0.0025
   skeletonJSON: {fileID: 4900000, guid: 2a5fe78c70bb9294a9a586313a8030c3, type: 3}
-=======
   - {fileID: 11400000, guid: 45b014574e3d9234a80ea82342f9c89a, type: 2}
   scale: 0.0025
   skeletonJSON: {fileID: 4900000, guid: e10f9aa14e8edc04cb28f267ee266531, type: 3}
->>>>>>> Stashed changes
   isUpgradingBlendModeMaterials: 0
   blendModeMaterials:
     requiresBlendModeMaterials: 0

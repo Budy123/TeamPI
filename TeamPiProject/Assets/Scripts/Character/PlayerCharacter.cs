@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -68,12 +69,9 @@ public class PlayerCharacter : Character
     [SerializeField] private Sprite _facecut;
     public SpecialMoveIndicator smIndicator;
 
-<<<<<<< Updated upstream
-=======
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;
 
->>>>>>> Stashed changes
     public int _casterID;
 
     protected override void Start()
@@ -85,14 +83,11 @@ public class PlayerCharacter : Character
         _smData._casterID = _casterID;
     }
 
-<<<<<<< Updated upstream
-=======
     protected override void Update() 
     {
         base.Update();
     }
 
->>>>>>> Stashed changes
     public override void HitCharacter(Character attacker, float damage)
     {
         Debug.Log("공격 계산");
@@ -120,4 +115,99 @@ public class PlayerCharacter : Character
         _CurrentShield += shieldValue;
         _statusUI.UpdateUI(this);
     }
+
+	#region BuffSystem
+
+	public void GetDmgBuff(Character target, float damage)
+	{
+		_CurrentDamage += damage * 0.5f;
+	}
+
+	#endregion
+
+	#region Passive
+
+	public void ActivePassive(int caster)
+	{
+		switch (caster)
+		{
+			case 0:
+				break;
+			case 1:
+				//Archer
+				ArcherPassive();
+				break;
+			case 2:
+				//Berserker
+				BerserkerPassive(30);
+				break;
+			case 3:
+				//Knight
+				KnightPassive(10);
+				break;
+			case 4:
+				//Wizard...인데 사용 안 하게 된 듯?
+				break;
+			case 5:
+				//Shaman
+				ShamanPassive();
+				break;
+			case 6:
+				//Wiseman
+				WisemanPassive();
+				break;
+
+			default:
+				break;
+		}
+	}
+
+	private void ArcherPassive()
+	{
+		//전투 시작할 때 적 랜덤 1인에게 타겟팅이 되고, 그 적에겐 추가 대미지가 붙는다.
+	}
+
+	private void BerserkerPassive(float limit)
+	{
+		if (_CurrentHp < limit) //일정 이하 수치로 체력 내려갈 경우
+		{
+			//턴 시작시 카드 추가 수급 가능
+			if (TurnManager._Instance._state == Condition.PLAYER_TURN)
+			{
+				Debug.Log("Berserker Passive : 카드 추가 수급");
+				CardManager._Instance.CardToHand(1);
+			}
+		}
+	}
+
+	private void KnightPassive(float value)
+	{
+		//게임 시작시 자신에게 쉴드 부여
+		this.AddSheild(value);
+	}
+
+	private void ShamanPassive()
+	{
+		//한번 죽을 정도로 큰 피해를 받았을 때 1로 살아남는다.
+		if (_canShamanSave)
+		{
+			if (_CurrentHp <= 0)
+			{
+				_CurrentHp = 1;
+				_canShamanSave = false;
+			}
+		}
+	}
+
+	private void WisemanPassive()
+	{
+		//스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
+		if (TurnManager._Instance._state == Condition.PLAYER_TURN)
+		{
+
+		}
+	}
+
+
+	#endregion
 }
