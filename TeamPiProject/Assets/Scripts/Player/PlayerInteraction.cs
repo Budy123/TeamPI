@@ -234,26 +234,31 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 
         if (curEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
         {
-            if (!CheckExistance(hitTag)) // 대상이 타일 내에 있는 오브젝트인지 검사하여 아니라면 반환
-            {
-                _selectedTargets.RemoveAt(1);
-                return false;
-            }
+			isConsume = DataController._Instance.CheckComsumeAP(iEvent.GetAPCost(this));
+			if (isConsume) // ap 검사
+			{
+				if (!CheckExistance(hitTag)) // 대상이 타일 내에 있는 오브젝트인지 검사하여 아니라면 반환
+				{
+					_selectedTargets.RemoveAt(1);
+					return false;
+				}
+				
+				if (isConsume) // ap 검사
+				{
+					curEvent._methods.Invoke(); // 이벤트 실행
+					stack.Pop();
+				}
 
-            isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
-            if (isConsume) // ap 검사
-            {
-                curEvent._methods.Invoke(); // 이벤트 실행
-                stack.Pop();
-
-                if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
-                {
-                    _currentEvent = null;
-                    iEvent.SuccessEvent(this);
-                }
-                return true;
-            }
-        }
+				if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+				{
+					isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
+                    if (!isConsume) Debug.LogWarning("AP가 존재한다 했으나, 소비되지 않음");
+					_currentEvent = null;
+					iEvent.SuccessEvent(this);
+				}
+				return true;
+			}
+		}
 
         if (!isConsume) // AP 체크하여 AP가 없을 때의 이벤트
 		{

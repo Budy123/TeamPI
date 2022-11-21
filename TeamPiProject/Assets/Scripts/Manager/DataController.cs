@@ -43,16 +43,23 @@ public class DataController : SingleTone<DataController>
     // AP 사용 함수
     public bool ComsumeAP(int ap = 1)
     {
-        bool apExistance = _currentAP >= ap;
-        if (apExistance)
+        bool isConsumed = CheckComsumeAP(ap);
+
+		if (isConsumed)
             _currentAP -= ap;
 
         _apUI.UpdateUI(_currentAP, _maxAP);
 
-        return apExistance;
+        return isConsumed;
     }
+	public bool CheckComsumeAP(int ap = 1)
+	{
+		bool apExistance = _currentAP >= ap;
 
-    public void SetAP(int value) => _currentAP = value;
+		return apExistance;
+	}
+
+	public void SetAP(int value) => _currentAP = value;
 
     public void SetGold(int value)
     {
