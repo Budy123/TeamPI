@@ -9,6 +9,8 @@ public class CardMethods : MonoBehaviour
     [Header("Player Order Num")]
     [SerializeField] private int _playerOrder = 1;
 
+
+    // 모든 함수는 (order, List<int>)의 형태로 매개변수를 받아야 함.
     public void HpChanged(int order)
     {
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;

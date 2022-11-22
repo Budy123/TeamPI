@@ -45,7 +45,7 @@ public class CardManager : SingleTone<CardManager>
 
 
         //덱에 카드를 확률만큼 채움
-        for (int i = 0; i<_itemSObject.items.Length; i++)
+        for (int i = 0; i<_itemSObject.items.Count; i++)
         {
             CardItem cardItem = _itemSObject.items[i];
             for (int j = 0; j < cardItem._percentage; j++)

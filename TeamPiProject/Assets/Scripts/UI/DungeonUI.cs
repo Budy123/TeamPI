@@ -100,7 +100,7 @@ public class DungeonUI : MonoBehaviour
         _equipmentCardList = new List<CardItem>(100);
 
         //장비카드 리스트 만듦
-        for (int i = 0; i < _itemSObject.items.Length; i++)
+        for (int i = 0; i < _itemSObject.items.Count; i++)
         {
             CardItem cardItem = _itemSObject.items[i];
             if(cardItem._caster == 0)

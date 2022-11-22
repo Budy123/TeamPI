@@ -7,8 +7,14 @@ using UnityEngine.Events;
 public class TagUEvent
 {
     public string _tag;
-    public UnityEvent _methods;
+	public List<int> _params;
+    public int _order;
+	public UnityEvent<int, List<int>> _methods;
 
+	public void InvokeMethods()
+    {
+        _methods.Invoke(_order, _params);
+    }
 }
 
 [System.Serializable]
@@ -25,11 +31,9 @@ public class CardItem
     public int _grade;
     public int _caster; //시전 직업
     public int _cost; //ap비용
-    public int _distance; //사거리 범위
-    public int _useType; //사거리 타입
 
     public float _percentage = 0; //뽑힐 확률
 }
 
 [CreateAssetMenu(fileName = "CardItemSObject", menuName = "Scriptable Object/CardItemSObject")]
-public class CardItemSObject : ScriptableObject { public CardItem[] items; }
+public class CardItemSObject : ScriptableObject { public List<CardItem> items; }
