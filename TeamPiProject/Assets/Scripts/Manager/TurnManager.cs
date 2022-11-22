@@ -9,7 +9,7 @@ public enum Condition { PRE_TURN, PLAYER_TURN, ENEMY_TURN }
 
 public class TurnManager : SingleTone<TurnManager>
 {
-    public Condition _state;
+    public Condition _curTurn;
 
     [SerializeField] private int _round = 0;
     public int _Round => _round;
@@ -17,23 +17,18 @@ public class TurnManager : SingleTone<TurnManager>
 
     public void Start()
     {
-        _state = Condition.PRE_TURN;
+        _curTurn = Condition.PRE_TURN;
         _round = 0;
-    }
-
-    private void Awake()
-    {
-        
     }
 
     public void SetPlayerTurn()
     {
-        _state = Condition.PLAYER_TURN;
-        _round++;
+        _curTurn = Condition.PLAYER_TURN;
     }
 
     public void SetEnemyTurn()
     {
-        _state = Condition.ENEMY_TURN;
+        _curTurn = Condition.ENEMY_TURN;
+        ++_round;
     }
 }

@@ -8,6 +8,7 @@ public class PlayerManager : SingleTone<PlayerManager>
     // Ä³¸¯ÅÍ
     [Header("Character")]
     [SerializeField] private List<PlayerCharacter> _players;
+    public List<PlayerCharacter> _PlayersList { get { return _players; } }
     public PlayerCharacter _curPlayer;
 
 	[Header("UI")]
