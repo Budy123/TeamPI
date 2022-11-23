@@ -15,348 +15,572 @@ MonoBehaviour:
   items:
   - _methods:
     - _tag: Enemy
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: HpChanged
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: KnockBack
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uACF5\uACA9(\uBC29\uD328\uAE30\uC0AC)"
-    _description: "\uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD574\uB97C 10\uC8FC\uACE0,
-      \uB300\uC0C1\uC744 1\uCE78 \uB4A4\uB85C \uB109\uBC31\uC2DC\uD0B5\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: ba0c3c2b5d8d8f0409bc6e19b449d100, type: 3}
+          m_Calls: []
+    _name: "\uC0AC\uACA9"
+    _description: "\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 6 \uC90D\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 1aacd9f5f43087143b53fce0692bb5bf, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 1
     _caster: 1
-    _cost: 1
-    _distance: 1
-    _useType: 1
-    _percentage: 1
-  - _methods:
-    - _tag: Card
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: GetShield
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uBC29\uC5B4\uD0DC\uC138"
-    _description: "\uBC29\uC5B4\uB3C4\uB97C 10 \uC5BB\uB294\uB2E4."
-    _sprite: {fileID: 21300000, guid: 360ed592b0dd2c543a9ac6c6dd015b0b, type: 3}
-    _caster: 1
-    _cost: 1
-    _distance: 1
-    _useType: 0
-    _percentage: 1
-  - _methods:
-    - _tag: Character
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: TargetMove
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: GetShield
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uB098\uC774\uC2A4 \uC138\uC774\uBE0C!"
-    _description: "\uC120\uD0DD\uD55C \uC544\uAD70\uACFC \uC704\uCE58\uB97C \uAD50\uD658\uD569\uB2C8\uB2E4.
-      \uC774\uD6C4 \uBC29\uC5B4\uB3C4\uB97C 10 \uC5BB\uC2B5\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 7189e81c03b35a84bb4bbbdca457fd69, type: 3}
-    _caster: 1
-    _cost: 1
-    _distance: 2
-    _useType: 2
-    _percentage: 1
-  - _methods:
-    - _tag: Enemy
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: HpChanged
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uACF5\uACA9(\uAD81\uC218)"
-    _description: "\uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 2f306d062ec8bba4da7d8a3dd6d06132, type: 3}
-    _caster: 4
-    _cost: 1
-    _distance: 4
-    _useType: 1
+    _cost: 0
     _percentage: 1
   - _methods:
     - _tag: Tile
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: TargetMove
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    - _tag: Enemy
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: HpChanged
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 2
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uBB34\uBE59\uC0F7"
-    _description: "1\uCE78 \uC774\uB3D9 \uD6C4, \uC801 1\uBA85\uC5D0\uAC8C \uD53C\uD574\uB97C
-      10 \uC90D\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: e3590ca3e2c534c4a8c9baad71779a59, type: 3}
-    _caster: 4
+          m_Calls: []
+    _name: "\uC2E0\uC18D"
+    _description: "\uCD5C\uB300 2\uCE78\uC744 \uC774\uB3D9\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 9cf98ee510d6c5e41975ebb8187720e6, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 1
+    _caster: 1
     _cost: 1
-    _distance: 3
-    _useType: 1
     _percentage: 1
   - _methods:
     - _tag: Enemy
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: HpChanged
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
+          m_Calls: []
+    _name: "\uC870\uC900\uC0AC\uACA9"
+    _description: "\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 20~30
+      \uC90D\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: a2e839c91695b204b93b4192e0715a4c, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 2
+    _caster: 1
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC57D\uC810\uD3EC\uCC29"
+    _description: "\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uC57D\uC8101 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 9a58631a1690d4b46bc570c5ebf99997, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 2
+    _caster: 1
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC5F0\uB9C9\uD0C4"
+    _description: "\uC8FC\uBCC0 \uC544\uAD70\uB4E4\uC5D0\uAC8C \uD53C\uD574\uBA74\uC5ED1
+      \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: b182d31ce6f944346b02e0c1ad58c053, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 3
+    _caster: 1
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: Tile
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
     _name: "\uD3ED\uBC1C \uD654\uC0B4"
-    _description: "\uBC94\uC704 \uB0B4 \uB300\uC0C1\uB4E4\uC5D0\uAC8C \uD53C\uD574\uB97C
-      10 \uC90D\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 8717774faf986d8479c490ae96cfa6c0, type: 3}
-    _caster: 4
+    _description: "\uC9C0\uC815\uD55C \uBC94\uC704\uB0B4 \uC801\uB4E4\uC5D0\uAC8C
+      \uD53C\uD574 10."
+    _sprite: {fileID: 21300000, guid: a081bbed49419034f911405cb867a7d0, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 3
+    _caster: 1
     _cost: 1
-    _distance: 2
-    _useType: 3
-    _percentage: 1
-  - _methods:
-    - _tag: Character
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: HpChangedHeal
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uCE58\uC720"
-    _description: "\uC544\uAD70 1\uBA85\uC5D0\uAC8C \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uC2DC\uD0B5\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: f62df6013457b0a428b76c069a4a72e4, type: 3}
-    _caster: 5
-    _cost: 1
-    _distance: 2
-    _useType: 2
-    _percentage: 1
-  - _methods:
-    - _tag: Character
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: Get_DmgBuff
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 2
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uC6A9\uAE30\uC758 \uCD95\uBCF5"
-    _description: "\uC544\uAD70 1\uBA85\uC5D0\uAC8C '\uACF5\uACA9\uB825 \uC0C1\uC2B9'
-      1\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 68ca3e3a11a97014095134531ddc164b, type: 3}
-    _caster: 5
-    _cost: 1
-    _distance: 2
-    _useType: 2
-    _percentage: 8
-  - _methods:
-    - _tag: Enemy
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: Get_DmgWeaked
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 1
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uC131\uAD11"
-    _description: "\uC801 1\uBA85\uC5D0\uAC8C '\uC57D\uD654' 1\uC744 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 68ca3e3a11a97014095134531ddc164b, type: 3}
-    _caster: 5
-    _cost: 1
-    _distance: 2
-    _useType: 1
-    _percentage: 1
-  - _methods:
-    - _tag: Card
-      _methods:
-        m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: PickCard
-            m_Mode: 3
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 2
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uBCF4\uAE09\uD488"
-    _description: "\uB371\uC5D0\uC11C \uCE74\uB4DC 2\uC7A5\uC744 \uBF51\uC2B5\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 59464dc233e5d7e409405d4f988568db, type: 3}
-    _caster: 0
-    _cost: 0
-    _distance: 0
-    _useType: 0
     _percentage: 1
   - _methods:
     - _tag: Tile
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: MakeTile
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uC0BD"
-    _description: "\uBE44\uC5B4\uC788\uB294 \uD0C0\uC77C \uCE78\uC5D0 \uD0C0\uC77C\uC744
-      1\uAC1C \uC0DD\uC131\uD569\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: a953e5347b6c8fb4ebba43d7b2af3b00, type: 3}
-    _caster: 0
+          m_Calls: []
+    - _tag: Enemy
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uAE30\uB3D9 \uC0AC\uACA9"
+    _description: "1\uCE78 \uC774\uB3D9\uD6C4 \uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C
+      \uD53C\uD574\uB97C 10\uC90D\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 0549cbf27d161f44da93d89863fe5649, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+    _grade: 2
+    _caster: 1
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uCE7C\uBD80\uB9BC"
+    _description: "\"\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 7\uC90D\uB2C8\uB2E4,
+      \uAD11\uC804\uC0AC\uC758 \uCCB4\uB825\uC774 50% \uC774\uD558\uC77C \uACBD\uC6B0
+      \uD53C\uD574\uB97C 14 \uC90D\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 48162b2fe83b2fd458298541501fbc5e, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 1
+    _caster: 2
     _cost: 0
-    _distance: 0
-    _useType: 4
-    _percentage: 0
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uD53C\uC758 \uAC08\uB9DD"
+    _description: "\"\uD578\uB4DC\uC758 \uCE74\uB4DC\uB97C 1\uC7A5\uC744 \uBB34\uC791\uC704\uB85C
+      \uBC84\uB9AC\uACE0, \uAC15\uD654 1 \uC5BB\uC2B5\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 5ca5e74456e74344eab4308e4cad9290, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 2
+    _caster: 2
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uD53C\uC758 \uC77C\uACA9"
+    _description: "\"\uCCB4\uB825\uC744 5 \uC783\uACE0, \uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C
+      \uD53C\uD574\uB97C 25 \uC90D\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 3fcf4ad44bf1bd54b833d7fc44311932, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 2
+    _caster: 2
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uB0B4\uC7A5 \uBD84\uD574"
+    _description: "\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 10 \uC8FC\uACE0
+      \uC785\uD78C \uD53C\uD574\uB7C9 \uB9CC\uD07C \uCCB4\uB825\uC744 \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 126bdaea7c946614e81f0270b8944022, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 1
+    _caster: 2
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uD3ED\uD608"
+    _description: "\"\uCCB4\uB825\uC744 30 \uC783\uACE0 , \uC8FC\uBCC0 \uC801\uB4E4\uC5D0\uAC8C
+      \uD53C\uD574\uB97C 30 \uC90D\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 48a3cbc11ea5e73428beed52440084b1, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 2
+    _caster: 2
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uB72F\uC5B4\uBA39\uAE30"
+    _description: "\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 20 \uC90D\uB2C8\uB2E4.
+      \uC774 \uACF5\uACA9\uC73C\uB85C \uC801\uC744 \uCC98\uCE58\uD560 \uACBD\uC6B0
+      \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 5a59abd767da42247974775cfc394190, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 3
+    _caster: 2
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uAD11\uD3ED\uD654"
+    _description: "AP 2 \uD68D\uB4DD. \uAD11\uC804\uC0AC\uC758 \uCCB4\uB825\uC774
+      50% \uC774\uD558\uC77C \uACBD\uC6B0 \uCD94\uAC00\uC801\uC73C\uB85C \uB371\uC5D0\uC11C
+      \uCE74\uB4DC\uB97C 2\uC7A5 \uBF51\uC2B5\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 8087714ffa3055d4a8ad22ca04abd302, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+    _grade: 3
+    _caster: 2
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uBC00\uCE58\uAE30"
+    _description: "\"\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 7 \uC8FC\uACE0,
+      1\uCE78 \uB109\uBC31\uC2DC\uD0B5\uB2C8\uB2E4.\""
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 1
+    _caster: 3
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uBC29\uC5B4\uD0DC\uC138"
+    _description: "\"\uBC29\uC5B4\uB97C 15 \uC5BB\uACE0, \uB371\uC5D0\uC11C \uCE74\uB4DC\uB97C
+      1\uC7A5\uBF51\uC2B5\uB2C8\uB2E4.\""
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 1
+    _caster: 3
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Player
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uB098\uC774\uC2A4 \uC138\uC774\uBE0C!"
+    _description: "\uC9C0\uC815\uD55C \uC544\uAD70\uACFC \uC704\uCE58\uB97C \uAD50\uD658\uD569\uB2C8\uB2E4.
+      \uBC29\uC5B4\uB97C 10 \uC5BB\uC2B5\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 2
+    _caster: 3
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Player
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC218\uD638"
+    _description: "\uC9C0\uC815\uD55C \uC544\uAD70\uC5D0\uAC8C \uBC29\uC5B4\uB97C
+      15 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 2
+    _caster: 3
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC6A9\uAE30"
+    _description: "\uC8FC\uBCC0\uC5D0 \uC874\uC7AC\uD558\uB294 \uC801 1\uB9C8\uB9AC\uB2F9
+      \uBC29\uC5B4\uB97C 10 \uC5BB\uC2B5\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 2
+    _caster: 3
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uB1CC\uC9C4\uD0D5 \uD380\uCE58"
+    _description: "\"\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 10
+      \uC8FC\uACE0, \uAE30\uC8081 \uBD80\uC5EC\uD569\uB2C8\uB2E4.\""
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 3
+    _caster: 3
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC704\uD611\uC758 \uD568\uC131"
+    _description: "\uC8FC\uBCC0\uC5D0 \uC874\uC7AC\uD558\uB294 \uC801\uB4E4\uC5D0\uAC8C
+      \uC57D\uD6542\uB97C \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+    _grade: 3
+    _caster: 3
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC601\uD63C \uCC29\uCDE8"
+    _description: "\"\uC9C0\uC815\uD55C \uB300\uC0C1\uC5D0\uAC8C \uD53C\uD574\uB97C
+      5 \uC8FC\uACE0, \uCCB4\uB825\uC744 5 \uD68C\uBCF5\uD569\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 974bf7139156e6c40a098d04a8b42190, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 1
+    _caster: 4
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uB3C4\uAD74"
+    _description: "\uCE74\uB4DC \uB354\uBBF8\uC5D0\uC11C \uCE74\uB4DC\uB97C 2\uC7A5\uC744
+      \uBF51\uC2B5\uB2C8\uB2E4."
+    _sprite: {fileID: 21300000, guid: 4b696d4f44965c54f827f113c7702607, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 2
+    _caster: 4
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Player
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC0DD\uBA85\uB825\uBD80\uC5EC"
+    _description: "\"\uCCB4\uB825\uC744 10 \uC783\uACE0, \uC9C0\uC815\uD55C \uC544\uAD70\uC758
+      \uCCB4\uB825\uC744 20\uD68C\uBCF5\uD569\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 9508438700505ed48a23248d5c63cf1c, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 1
+    _caster: 4
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC800\uC8FC"
+    _description: "\"\uC9C0\uC815\uD55C \uC801\uAD70\uC5D0\uAC8C \uC57D\uD6541 ,\uC57D\uC8101
+      \uBD80\uC5EC\uD569\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 140bc581eece24945b1bc7f5244fcbd9, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 2
+    _caster: 4
+    _cost: 1
+    _percentage: 1
   - _methods:
     - _tag: Character
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls:
-          - m_Target: {fileID: 6025471569229231322, guid: 92a56237e88bb9843be2b1a00c2cddc7, type: 3}
-            m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-            m_MethodName: UnBuff
-            m_Mode: 1
-            m_Arguments:
-              m_ObjectArgument: {fileID: 0}
-              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-              m_IntArgument: 0
-              m_FloatArgument: 0
-              m_StringArgument: 
-              m_BoolArgument: 0
-            m_CallState: 2
-    _name: "\uC0C1\uD0DC \uC774\uC0C1 \uD68C\uBCF5\uC81C"
-    _description: "\uC544\uAD70 1\uBA85\uC758 \uC0C1\uD0DC \uC774\uC0C1\uC744 \uBAA8\uB450
-      \uD68C\uBCF5\uC2DC\uD0B5\uB2C8\uB2E4."
-    _sprite: {fileID: 21300000, guid: 8d766e490f7d268468cc639255fc9931, type: 3}
-    _caster: 0
+          m_Calls: []
+    _name: "\uC0DD\uBA85 \uBD84\uBC30"
+    _description: "\"\uC9C0\uC815\uD55C \uB300\uC0C1\uC774 \uC544\uAD70\uC77C \uACBD\uC6B0
+      \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uC2DC\uD0A4\uACE0, \uC801\uC77C \uACBD\uC6B0
+      \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: a9d828ccf3a5d274faadd12678abe7be, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 2
+    _caster: 4
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC9D9\uC740 \uC548\uAC1C"
+    _description: "\"\uC9C0\uC815\uD55C \uBC94\uC704 \uB0B4\uC5D0 \uC704\uCE58\uD55C
+      \uC544\uAD70\uC740 \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uC2DC\uD0A4\uACE0,\uC801\uC740
+      \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4..\""
+    _sprite: {fileID: 21300000, guid: 7cb855139eff709419d515635f51c304, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 3
+    _caster: 4
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC8FD\uC74C\uC758 \uBA54\uC544\uB9AC"
+    _description: "\"\uBAA8\uB4E0 \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 10 \uC90D\uB2C8\uB2E4,
+      \uC774 \uACF5\uACA9\uC73C\uB85C \uC801\uC744 \uCC98\uCE58\uD560 \uACBD\uC6B0
+      \uC8FD\uC74C\uC758 \uBA54\uC544\uB9AC\uB97C \uC7AC\uC0AC\uC6A9 \uD569\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: 278bde6bdfd8d9b418093402b47e1823, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+    _grade: 3
+    _caster: 4
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uAC00\uB974\uCE68\uC758 \uC190\uAE38(\uBBF8\uC815)"
+    _description: "\"\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uD53C\uD574\uB97C 7 \uC8FC\uACE0,
+      \uC57D\uD6541 \uBD80\uC5EC\uD569\uB2C8\uB2E4.\""
+    _sprite: {fileID: 21300000, guid: e1b79bf23187d064db4574103042fd2f, type: 3}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 1
+    _caster: 5
     _cost: 0
-    _distance: 0
-    _useType: 0
-    _percentage: 0
+    _percentage: 1
+  - _methods:
+    - _tag: Player
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC751\uAE09\uCC98\uCE58"
+    _description: "\uC9C0\uC815\uD55C \uC544\uAD70\uC758 \uCCB4\uB825\uC744 10 \uD68C\uBCF5\uD569\uB2C8\uB2E4. 
+      \uC9C0\uC815 \uB300\uC0C1\uC758 \uCCB4\uB825\uC774 50% \uC774\uD558\uC77C \uACBD\uC6B0
+      \uCCB4\uB825\uC744 20 \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 1
+    _caster: 5
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: Tile
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uAD11\uC5ED\uCE58\uC720"
+    _description: "\uC9C0\uC815\uD55C \uBC94\uC704\uC758 \uC544\uAD70\uB4E4\uC5D0
+      \uCCB4\uB825\uC744 15 \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 3
+    _caster: 5
+    _cost: 2
+    _percentage: 1
+  - _methods:
+    - _tag: Player
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC815\uD654"
+    _description: "\"\uC9C0\uC815\uD55C \uC544\uAD70\uC758 \uC0C1\uD0DC\uC774\uC0C1\uC744
+      \uD574\uC81C\uD558\uACE0, \uB371\uC5D0\uC11C \uCE74\uB4DC 1\uC7A5\uC744 \uBF51\uC2B5\uB2C8\uB2E4.\""
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 2
+    _caster: 5
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: Player
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uACA9\uB824"
+    _description: " \uC9C0\uC815\uD55C \uC544\uAD70\uC5D0\uAC8C \uAC15\uD6541 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 2
+    _caster: 5
+    _cost: 1
+    _percentage: 1
+  - _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uBA85\uC0C1"
+    _description: "\uB371\uC5D0\uC11C \uCE74\uB4DC3\uC7A5\uC744 \uBF51\uC2B5\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 2
+    _caster: 5
+    _cost: 0
+    _percentage: 1
+  - _methods:
+    - _tag: Enemy
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+    _name: "\uC131\uAD11"
+    _description: "\uC9C0\uC815\uD55C \uC801\uC5D0\uAC8C \uAE30\uC808 1 \uBD80\uC5EC\uD569\uB2C8\uB2E4."
+    _sprite: {fileID: 0}
+    _emblemSprite: {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+    _grade: 3
+    _caster: 5
+    _cost: 1
+    _percentage: 1

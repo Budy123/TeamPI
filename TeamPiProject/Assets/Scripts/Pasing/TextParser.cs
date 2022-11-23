@@ -12,7 +12,8 @@ public class TextParser : MonoBehaviour
 	{
 		public int _actionNumber;
 		public string _tag;
-		public UnityAction<int, List<int>> _action;
+		[System.Serializable] public class CardAction : UnityEvent<int, List<int>> { }
+		public CardAction _event;
 	}
 
 	[SerializeField] private UMData[] _methods;
@@ -20,6 +21,8 @@ public class TextParser : MonoBehaviour
 	private Dictionary<string, int> _casterTable = new Dictionary<string, int>();
 	public Dictionary<string, int> _CasterTable { get { return _casterTable; } }
 
+	[Header("FileName")]
+	public string _cardDataName;
 	private void Start()
 	{
 		// 캐스터 테이블 할당
@@ -28,18 +31,21 @@ public class TextParser : MonoBehaviour
 		_casterTable.Add("Knight", 3);
 		_casterTable.Add("Shaman", 4);
 		_casterTable.Add("WiseMan", 5);
+
+		_cardDatas.items.Clear();
+		ParseCardData(_cardDataName);
+
 	}
 
 	public string GetAssetPathWithAssetName(string name)
 	{
-		name.Replace('_', '\\');
 		string[] names = name.Split('_');
-		string returnValue = "";
+		string returnValue = "Assets/Graphics/";
 		for (int i = 0; i < names.Length - 1; i++)
 		{
-			returnValue += names[i];
+			returnValue += names[i] + "/";
 		}
-
+		returnValue += name + ".png";
 		return returnValue;
 	}
 
@@ -52,6 +58,17 @@ public class TextParser : MonoBehaviour
 		}
 
 		return -1;
+	}
+
+	public List<int> ParamsToInts(List<TagUEvent.Parameter> paramList)
+	{
+		List<int> data = new List<int>();
+		for (int i = 0; i < paramList.Count; i++)
+		{
+			data.Add(paramList[i]._data);
+		}
+
+		return data;
 	}
 
 	// 대화 장소 상수
@@ -94,19 +111,23 @@ public class TextParser : MonoBehaviour
 			cardData._cost = int.Parse(row[CardCost]);
 			cardData._grade = int.Parse(row[CardGrade]);
 			cardData._percentage = 1;
+			cardData._methods = new List<TagUEvent>();
 
 			// 어빌리티 설정
 			for (int ac = 0; ac < AbilityCount; ac++)
 			{
 				int curAblPos = AbilityTypeStart + (ac * AbilityColumnCount); // 현재 어빌리티 시작 위치
 				int curAblEndPos = curAblPos + AbilityColumnCount - 1; // 현재 어빌리티 끝 위치
+
+				if (row[curAblPos] == "") // 만약 아무것도 없으면 종료
+					break;
+
 				int curOrder = int.Parse(row[curAblEndPos]); // 현재 어빌리티의 순서(order)
 				int umIndex = GetUMData(int.Parse(row[curAblPos]));
-				UnityAction<int, List<int>> action = umIndex < 0 ? null : _methods[umIndex]._action; // 현재 어빌리티의 델리게이트
-				List<int> actionParams = new List<int>(); // 현재 어빌리티의 파라미터들
+				UnityEvent<int, List<int>> action = umIndex < 0 ? null : _methods[umIndex]._event; // 현재 어빌리티의 델리게이트
+				List<TagUEvent.Parameter> actionParams = new List<TagUEvent.Parameter>(); // 현재 어빌리티의 파라미터들
 
-				if (action == null) // 만약 아무것도 없으면 종료
-					break;
+				
 
 				// 파라미터 획득
 				for (int typeCount = 0; typeCount < AbilityTypeCount; typeCount++) // 타입 순회
@@ -114,24 +135,27 @@ public class TextParser : MonoBehaviour
 					int typeIndex = curAblPos + (typeCount * 2) + 1;
 					string type = row[typeIndex]; // 파라미터 타입
 
-					if (type == null)
+					if (type == "")
 						break;
 
-					actionParams.Add(int.Parse(row[typeIndex + 1])); // 타입이 존재할 경우 그 값을 파라미터에 추가
+					TagUEvent.Parameter umParam = new TagUEvent.Parameter();
+					umParam._type = (TagUEvent.Parameter.ParamType)int.Parse(row[typeIndex]);
+					umParam._data = int.Parse(row[typeIndex + 1]);
+					actionParams.Add(umParam); // 타입이 존재할 경우 그 값을 파라미터에 추가
 				}
 
 				// 함수 할당
-				UnityAction<int, List<int>> newAction = (order, list) => { action(order, list); }; // 유니티 액션 할당
-
 				int eventCount = cardData._methods.Count;
 				if (eventCount < curOrder) // curOrder는 무조건 1이상. 이벤트 개수보다 오더가 작으면 생성, 크거나 같으면 넘어감.
 				{
 					cardData._methods.Add(new TagUEvent());
 					cardData._methods[eventCount]._tag = _methods[umIndex]._tag;
 					cardData._methods[eventCount]._order = curOrder;
+					cardData._methods[eventCount]._params = actionParams;
+					cardData._methods[cardData._methods.Count - 1]._methods = new UnityEvent();
 				}
 
-				cardData._methods[cardData._methods.Count - 1]._methods.AddListener(newAction); // 메소드 할당
+				cardData._methods[cardData._methods.Count - 1]._methods.AddListener(() => { action.Invoke(curOrder, ParamsToInts(actionParams)); }); // 메소드 할당
 			}
 
 			_cardDatas.items.Add(cardData);

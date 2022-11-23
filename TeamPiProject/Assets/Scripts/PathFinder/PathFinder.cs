@@ -233,6 +233,7 @@ public class PathFinder : SingleTone<PathFinder>
     {
         List<Node> result = new List<Node>();
         int origin = (int)(nodes.GetLength(0) * 0.5f);
+
         for (int i = 0; i < nodes.GetLength(0); i++)
         {
             for (int j = 0; j < nodes.GetLength(1); j++)

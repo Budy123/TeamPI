@@ -29,18 +29,18 @@ public class CardEvent : InteractEvent
 
 	public override void PreEvent(PlayerInteraction interactor)
 	{
-		switch (interactor._curCardData._cardItem._useType)
+		switch (interactor._curCardData._cardItem._methods[0]._tag)
 		{
-			case 0: // 즉발사용
+			case "": // 즉발사용
 
 				break;
-			case 1: // 적선택
-			case 2: // 아군 선택
-			case 3: // 타일 선택
-			case 4: // 맵 전체
+			case "Enemy": // 적선택
+			case "Player": // 아군 선택
+			case "Tile": // 타일 선택
 				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
+				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
 				PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-				PathFinder._Instance.DrawRange(nodes, Color.green, interactor._curCardData._cardItem._distance, interactor._selectedTargets[0].CompareTag("Tile"));
+				PathFinder._Instance.DrawRange(nodes, Color.green, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
 				pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}

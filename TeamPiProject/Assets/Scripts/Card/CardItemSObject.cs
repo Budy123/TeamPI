@@ -6,14 +6,22 @@ using UnityEngine.Events;
 [System.Serializable]
 public class TagUEvent
 {
-    public string _tag;
-	public List<int> _params;
-    public int _order;
-	public UnityEvent<int, List<int>> _methods;
-
-	public void InvokeMethods()
+    public class Parameter
     {
-        _methods.Invoke(_order, _params);
+        public enum ParamType { Damage = 1, Distance, Buff, RemainedTurn, Shield, CardCount, Hp, Ap };
+        public ParamType _type;
+        public int _data;
+    }
+    public string _tag;
+	public List<Parameter> _params;
+    public int _order;
+	public UnityEvent _methods;
+
+    
+
+    public void InvokeMethods()
+    {
+        _methods.Invoke();
     }
 }
 
@@ -33,6 +41,17 @@ public class CardItem
     public int _cost; //apºñ¿ë
 
     public float _percentage = 0; //»ÌÈú È®·ü
+
+    public TagUEvent.Parameter GetParameter(TagUEvent uEvent, TagUEvent.Parameter.ParamType type)
+    {
+        for (int i = 0; i < uEvent._params.Count; i++)
+        {
+            if (uEvent._params[i]._type == type)
+                return uEvent._params[i];
+        }
+
+        return null;
+    }
 }
 
 [CreateAssetMenu(fileName = "CardItemSObject", menuName = "Scriptable Object/CardItemSObject")]

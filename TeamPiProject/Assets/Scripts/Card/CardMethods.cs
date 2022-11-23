@@ -11,6 +11,8 @@ public class CardMethods : MonoBehaviour
 
 
     // 모든 함수는 (order, List<int>)의 형태로 매개변수를 받아야 함.
+    public void Test(int order, List<int> list) { } 
+
     public void HpChanged(int order)
     {
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;

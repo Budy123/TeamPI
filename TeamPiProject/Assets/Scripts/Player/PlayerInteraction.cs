@@ -111,11 +111,13 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         bool isExist = false;
 
         // 범위 내에 존재하는지 검사
-        if (_curCardData._cardItem._useType != 0) // 즉발형인 경우는 제외
+        if (_curCardData._cardItem._methods[0]._tag != "") // 즉발형인 경우는 제외
         {
             PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _curCardData._cardItem._distance, hitTag == "Tile");
+
+            TagUEvent.Parameter param = _curCardData._cardItem.GetParameter(_curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
+            List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, param._data, hitTag == "Tile");
 
 
             for (int i = 0; i < list.Count; i++)
@@ -275,6 +277,8 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         Ray ray = Camera.main.ScreenPointToRay(vec);
         hit = Physics2D.GetRayIntersection(ray, _rayLength, _interactableLayer);
 
+        Debug.DrawLine(ray.origin, ray.origin + ray.direction * _rayLength, Color.red);
+
         return hit.collider != null;
     }
 
@@ -369,7 +373,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     // 캐릭터 이동 처리
     public void MoveCharacter()
     {
-        if (!_selectedTargets[0].CompareTag("Character")) // 캐릭터가 선택된 경우가 아니면 클리어
+        if (!_selectedTargets[0].CompareTag("Player")) // 캐릭터가 선택된 경우가 아니면 클리어
             _selectedTargets.Clear();
 
         if(_selectedTargets.Count == 1)
