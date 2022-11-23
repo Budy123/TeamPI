@@ -30,6 +30,10 @@ public class EnemyTraceState : EnemyState
         List<PathFinder.Node> path = new List<PathFinder.Node>();
         //가장 가까운 타켓으로 가는 최단 경로 탐색? 한 칸 이동?
 
+        PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
+        List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _enemy._MoveCount, true);
+        _enemy.RegistTargetForMoving(list[0]._tile);
+
         Debug.Log("TracePlayer");
     }
 

@@ -2,20 +2,79 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using Spine.Unity;
 
 
 public class DungeonUI : MonoBehaviour
 {
     [SerializeField] private List<GameObject> _eventList = new List<GameObject>();
-
-    CardItemSObject _itemSObject;
+    [SerializeField] private GameObject _OptionUI = null;
+    [SerializeField] private GameObject _RecoveryUI = null;
+    [SerializeField] private List<Transform> _RecoveryPos = new List<Transform>();
+    [SerializeField] private List<SkeletonGraphic> _skeletonGraphics = new List<SkeletonGraphic>();
+    private List<SkeletonGraphic> _graphicsForActive = new List<SkeletonGraphic>();
+    [SerializeField] private GameObject _ShopUI = null;
+    [SerializeField] private CardItemSObject _itemSObject;
     private List<CardItem> _equipmentCardList = new List<CardItem>();
+
 
     private void Start()
     {
         Set_EquipmentCard();
     }
 
+    #region ActiveBtn
+    public void OptionOn()
+    {
+        _OptionUI.SetActive(true);
+    }
+
+    public void OptionOff()
+    {
+        _OptionUI.SetActive(false);
+    }
+
+    public void RecoveryOn()
+    {
+        _RecoveryUI.SetActive(true);
+        ShowCharactersRecover(true);
+    }
+
+    public void RecoveryOff()
+    {
+        _RecoveryUI.SetActive(false);
+        ShowCharactersRecover(false);
+    }
+
+
+    public void ShopOn()
+    {
+        _ShopUI.SetActive(true);
+    }
+
+    public void ShopOff()
+    {
+        _ShopUI.SetActive(false);
+    }
+    #endregion
+
+    private void ShowCharactersRecover(bool active)
+    {
+        for (int i = 0; i < DontDestroyData._Instance._ChosenCaster.Count; i++)
+        {
+            if (active)
+            {
+                int caster = DontDestroyData._Instance._ChosenCaster[i]._casterID;
+                SkeletonGraphic obj = Instantiate(_skeletonGraphics[caster], _RecoveryPos[i].transform.position, Static.QI, GameObject.FindGameObjectWithTag("Canvas").transform);
+                _graphicsForActive.Add(obj);
+            }
+            else if (!active)
+            {
+                Destroy(_graphicsForActive[i]);
+                _graphicsForActive.Remove(_graphicsForActive[i]);
+            }
+        }
+    }
 
     #region Events
     public void BackToMap()
@@ -117,7 +176,10 @@ public class DungeonUI : MonoBehaviour
 
     public void HP(int percentage)
     {
-
+        for (int i = 0; i< DontDestroyData._Instance._ChosenCaster.Count; i++)
+        {
+            DontDestroyData._Instance._ChosenCaster[i]._CurrentHp += percentage;
+        }
     }
     #endregion
 }

@@ -9,6 +9,7 @@ public class PlayerManager : SingleTone<PlayerManager>
     [Header("Character")]
     [SerializeField] private List<PlayerCharacter> _players;
     public List<PlayerCharacter> _PlayersList { get { return _players; } }
+    [SerializeField] private List<Transform> _startPos;
     public PlayerCharacter _curPlayer;
 
 	[Header("UI")]
@@ -21,12 +22,21 @@ public class PlayerManager : SingleTone<PlayerManager>
 
 	private void Start()
 	{
-		for(int i = 0; i < _players.Count; i++) { AddPlayer(_players[i]); }
+        for (int i = 0; i< DontDestroyData._Instance._ChosenCaster.Count; i++)
+        {
+            PlayerCharacter character = Instantiate(DontDestroyData._Instance._ChosenCaster[i], _startPos[i].transform.position, Static.QI);
+            _players.Add(character);
+            AddPlayer(_players[i]);
+        }
+
+        //for(int i = 0; i < _players.Count; i++) { AddPlayer(_players[i]); }
 
         _smPanel.gameObject.SetActive(false);
-	}
 
-	public void AddPlayer(PlayerCharacter pc)
+        
+    }
+
+    public void AddPlayer(PlayerCharacter pc)
     {
         pc.smIndicator._voidSpaceImage = _smPanel;
         pc.smIndicator._emblemSize.SetUITransform(_emblemRect);
@@ -41,11 +51,11 @@ public class PlayerManager : SingleTone<PlayerManager>
 
     public PlayerCharacter GetPlayer(int casterID)
     {
-        for(int i = 0; i < _players.Count; i++)
+        for(int i = 0; i < DontDestroyData._Instance._ChosenCaster.Count; i++)
         {
-            if(_players[i]._casterID == casterID)
+            if(DontDestroyData._Instance._ChosenCaster[i]._casterID == casterID)
             {
-                return _players[i];
+                return DontDestroyData._Instance._ChosenCaster[i];
             }
         }
 
@@ -55,7 +65,7 @@ public class PlayerManager : SingleTone<PlayerManager>
 
     public void SetPlayer(PlayerCharacter pc)
     {
-        if (_players.Contains(pc))
+        if (DontDestroyData._Instance._ChosenCaster.Contains(pc))
         {
             _curPlayer = pc;
         }

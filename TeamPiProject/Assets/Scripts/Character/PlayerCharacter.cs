@@ -146,7 +146,7 @@ public class PlayerCharacter : Character
 				KnightPassive(10);
 				break;
 			case 4:
-				//Wizard...인데 사용 안 하게 된 듯?
+				//Wizard: 사용 X
 				break;
 			case 5:
 				//Shaman

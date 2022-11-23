@@ -59,4 +59,5 @@ public class OptionUI : MonoBehaviour
             _resolutions[_resolutionNum].height,
             _screenMode);
     }
+    
 }

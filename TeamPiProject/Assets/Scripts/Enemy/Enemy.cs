@@ -24,6 +24,7 @@ public class Enemy : Character
     [SerializeField] private float _damageRange = 10f;
     [SerializeField] private int _distance = 1;
     [SerializeField] private int _moveCount = 1;
+    public int _MoveCount { get { return _moveCount; } }
     [SerializeField] private int _attackRange = 1;
     [SerializeField] private AttackType _attackType = AttackType.SINGLE;
 
