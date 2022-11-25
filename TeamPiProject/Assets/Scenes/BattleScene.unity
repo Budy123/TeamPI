@@ -258,7 +258,7 @@ GameObject:
   m_Component:
   - component: {fileID: 140365425}
   m_Layer: 0
-  m_Name: CAM===========
+  m_Name: Camera=================
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -794,7 +794,7 @@ GameObject:
   m_Component:
   - component: {fileID: 363713358}
   m_Layer: 0
-  m_Name: UI=============
+  m_Name: UI=====================
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3328,7 +3328,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 8fba97d8f11959840b99b68755c9e50a, type: 2}
-  - {fileID: 2100000, guid: e85d8e2c10350ac4ba5b1251188a0b37, type: 2}
+  - {fileID: 2100000, guid: 88346e942eec0a64d833302d0eb2360b, type: 2}
   - {fileID: 2100000, guid: 8fba97d8f11959840b99b68755c9e50a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
@@ -5367,7 +5367,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 42f52762086c345498b25a99998ad308, type: 2}
+  - {fileID: 2100000, guid: 96e2b0f5d304e8542b686fe3f406ac50, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6503,7 +6503,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1845267038}
   m_Layer: 0
-  m_Name: Object==========
+  m_Name: Object==================
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6673,7 +6673,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1914264969}
   m_Layer: 0
-  m_Name: Manager========
+  m_Name: Manager================
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

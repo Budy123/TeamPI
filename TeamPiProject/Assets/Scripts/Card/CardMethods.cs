@@ -13,6 +13,7 @@ public class CardMethods : MonoBehaviour
     // 모든 함수는 (order, List<int>)의 형태로 매개변수를 받아야 함.
     public void Test(int order, List<int> list) { } 
 
+    // 001
     public void HpChanged(int order, List<int> list)
     {
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
@@ -23,7 +24,18 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - hp changed");
     }
 
-    public void HpChangedHeal(int order)
+    // 002
+	public void TargetMove(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		pc.ExchangePosition(objs[order], !objs[order].CompareTag("Tile"));
+
+		Debug.Log("card methods - target move");
+	}
+
+	public void HpChangedHeal(int order)
     {
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
@@ -50,15 +62,7 @@ public class CardMethods : MonoBehaviour
         objs[order].GetComponent<Character>().KnockBack(pc.transform, 1);
     }
 
-    public void TargetMove(int order)
-    {
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-        pc.ExchangePosition(objs[order], !objs[order].CompareTag("Tile"));
-
-        Debug.Log("card methods - target move");
-    }
+    
 
     public void PickCard(int num)
     {

@@ -256,6 +256,7 @@ public class PathFinder : SingleTone<PathFinder>
         for (int i = 0; i < _tiles.Length; i++)
         {
             _tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+            //_tiles[i].ChangeSprite(_tile)
         }
     }
 
