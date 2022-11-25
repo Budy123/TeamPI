@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{77eb5f54-7bec-4852-9862-d25a6dc09bb1}">
+		<property name="assetPath">
+			<value>효과음/01기본UI/S01EF_01UI_07scroll.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.21697916666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2b2e4e0a-7f83-4e30-818a-0e594d9a4b95}</destination>
+		</relationship>
+	</object>
+</objects>
