@@ -1525,6 +1525,32 @@ MonoBehaviour:
   _cardDeck: []
   _jobCardFrameSprite: {fileID: 21300000, guid: e18267ec3cc111443a673389ee161306, type: 3}
   _equipmentCardFrameSprite: {fileID: 21300000, guid: a047e3cbe32b03c48a12cf3f957be665, type: 3}
+  _soundEvents:
+    _datas:
+    - _name: CardSelect
+      _soundEvent:
+        Guid:
+          Data1: -477288979
+          Data2: 1233124062
+          Data3: -657850719
+          Data4: -1843589842
+        Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardSelect"
+    - _name: CardUse
+      _soundEvent:
+        Guid:
+          Data1: 574007614
+          Data2: 1220077292
+          Data3: -1573512039
+          Data4: 17315845
+        Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardUse"
+    - _name: CardDraw
+      _soundEvent:
+        Guid:
+          Data1: 577325047
+          Data2: 1250809441
+          Data3: 2027751597
+          Data4: -1657888075
+        Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardDraw"
 --- !u!4 &534287241
 Transform:
   m_ObjectHideFlags: 0
