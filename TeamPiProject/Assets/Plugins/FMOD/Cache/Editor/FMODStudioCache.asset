@@ -1,5 +1,509 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8733762767782214898
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_03Boss(2)"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_03Boss(2)"
+  Guid:
+    Data1: 443178460
+    Data2: 1141438370
+    Data3: 1247492260
+    Data4: 1387356894
+  Banks:
+  - {fileID: 5610663283222298690}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 5677315911006882169}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 108000
+--- !u!114 &-8575412700784654896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/01\uB358\uC804\uC678/S02BS_01Main_02Story"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/01\uB358\uC804\uC678/S02BS_01Main_02Story"
+  Guid:
+    Data1: 502059216
+    Data2: 1085820227
+    Data3: 549369016
+    Data4: -632013518
+  Banks:
+  - {fileID: -3993751344654590156}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 4112713488830329522}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 89364
+--- !u!114 &-7686432071055052659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/02\uB358\uC804/S02BS_02Dungeon_02Rest"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/02\uB358\uC804/S02BS_02Dungeon_02Rest"
+  Guid:
+    Data1: -1806533746
+    Data2: 1156685521
+    Data3: -1907409252
+    Data4: 911855452
+  Banks:
+  - {fileID: 2309006919907545320}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 8161830728470289064}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 374117
+--- !u!114 &-7345453467102229736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Knight"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Knight"
+  Guid:
+    Data1: -1252004888
+    Data2: 1109260171
+    Data3: 896995717
+    Data4: -369551580
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3400
+--- !u!114 &-6920224832515127676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CharMove"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CharMove"
+  Guid:
+    Data1: 305316769
+    Data2: 1254055250
+    Data3: 2016829096
+    Data4: -1188044257
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 305
+--- !u!114 &-6063010909545914765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.strings.bank"
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638050372982838479
+  FileSizes:
+  - Name: Desktop
+    Value: 2206
+  Exists: 1
+--- !u!114 &-5269076001300443602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/10CharHit/S01EF_10CharHit_Archer"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/10CharHit/S01EF_10CharHit_Archer"
+  Guid:
+    Data1: 638110504
+    Data2: 1310606689
+    Data3: 655917971
+    Data4: 836548844
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 930
+--- !u!114 &-4689414664802617969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/02\uB358\uC804/S02BS_02Dungeon_03Event"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/02\uB358\uC804/S02BS_02Dungeon_03Event"
+  Guid:
+    Data1: -177545010
+    Data2: 1184078237
+    Data3: 2108842159
+    Data4: 711160391
+  Banks:
+  - {fileID: 2309006919907545320}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 2769580579204044642}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 114857
+--- !u!114 &-3993751344654590156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/BGM_01ETC.bank
+  m_EditorClassIdentifier: 
+  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/BGM_01ETC.bank"
+  Name: BGM_01ETC
+  StudioPath: bank:/BGM_01ETC
+  lastModified: 638050372983083069
+  FileSizes:
+  - Name: Desktop
+    Value: 2901600
+  Exists: 1
+--- !u!114 &-3950905420027766730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Shaman"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Shaman"
+  Guid:
+    Data1: -2074752300
+    Data2: 1216263034
+    Data3: -2124283754
+    Data4: -1443064346
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1185
+--- !u!114 &-3574646023480461004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/08CharAbi/S01EF_08CardAbi_Buff"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/08CharAbi/S01EF_08CardAbi_Buff"
+  Guid:
+    Data1: 1319138955
+    Data2: 1328685590
+    Data3: 1064172966
+    Data4: 1132718775
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2778
+--- !u!114 &-3380228005214003630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardDraw"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardDraw"
+  Guid:
+    Data1: 577325047
+    Data2: 1250809441
+    Data3: 2027751597
+    Data4: -1657888075
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 600
+--- !u!114 &-2949753613778318901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/10CharHit/S01EF_10CharHit_Shaman"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/10CharHit/S01EF_10CharHit_Shaman"
+  Guid:
+    Data1: -1892805268
+    Data2: 1204459890
+    Data3: 1077862291
+    Data4: -1756847088
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1584
+--- !u!114 &-2937884059847271270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardSelect"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardSelect"
+  Guid:
+    Data1: -477288979
+    Data2: 1233124062
+    Data3: -657850719
+    Data4: -1843589842
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 498
+--- !u!114 &-2669684508701976034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_01Main_01Title/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &-2570301790184886519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_02Elite"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_02Elite"
+  Guid:
+    Data1: 1793997069
+    Data2: 1328074651
+    Data3: -1761151076
+    Data4: 1289433074
+  Banks:
+  - {fileID: 5610663283222298690}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 3895513023078201191}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 129280
+--- !u!114 &-2457625283588141120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/02\uB358\uC804/S02BS_02Dungeon_01Map"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/02\uB358\uC804/S02BS_02Dungeon_01Map"
+  Guid:
+    Data1: 331776372
+    Data2: 1252274486
+    Data3: -19725683
+    Data4: -1389302888
+  Banks:
+  - {fileID: 2309006919907545320}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 4592656313945289109}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 144065
+--- !u!114 &-2163770278553960529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/08CharAbi/S01EF_08CardAbi_ApRecovery"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/08CharAbi/S01EF_08CardAbi_ApRecovery"
+  Guid:
+    Data1: 1295142682
+    Data2: 1126502061
+    Data3: -1996927572
+    Data4: -1656170597
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 139
+--- !u!114 &-759764201145598744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_01Nomal"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_01Nomal"
+  Guid:
+    Data1: 876070092
+    Data2: 1075747594
+    Data3: 1948861100
+    Data4: 1708345860
+  Banks:
+  - {fileID: 5610663283222298690}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 93126
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12,10 +516,502 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
   m_Name: FMODStudioCache
   m_EditorClassIdentifier: 
-  EditorBanks: []
-  EditorEvents: []
+  EditorBanks:
+  - {fileID: -6063010909545914765}
+  - {fileID: 4224693062456027461}
+  - {fileID: -3993751344654590156}
+  - {fileID: 2309006919907545320}
+  - {fileID: 5610663283222298690}
+  EditorEvents:
+  - {fileID: -8575412700784654896}
+  - {fileID: 1096389799407789866}
+  - {fileID: -2457625283588141120}
+  - {fileID: -7686432071055052659}
+  - {fileID: -4689414664802617969}
+  - {fileID: -2570301790184886519}
+  - {fileID: 2621328561678447546}
+  - {fileID: 6482613083589282175}
+  - {fileID: -759764201145598744}
+  - {fileID: -8733762767782214898}
+  - {fileID: 8768765133605207159}
+  - {fileID: -2163770278553960529}
+  - {fileID: -5269076001300443602}
+  - {fileID: 614503947029556909}
+  - {fileID: 5597353279689964515}
+  - {fileID: -2949753613778318901}
+  - {fileID: -3574646023480461004}
+  - {fileID: 524736397400039409}
+  - {fileID: -6920224832515127676}
+  - {fileID: 152802175525546349}
+  - {fileID: -3950905420027766730}
+  - {fileID: 8231839044167593899}
+  - {fileID: -7345453467102229736}
+  - {fileID: -2937884059847271270}
+  - {fileID: -3380228005214003630}
   EditorParameters: []
-  MasterBanks: []
-  StringsBanks: []
-  cacheTime: 0
+  MasterBanks:
+  - {fileID: 4224693062456027461}
+  StringsBanks:
+  - {fileID: -6063010909545914765}
+  cacheTime: 638050372984174301
   cacheVersion: 131593
+--- !u!114 &152802175525546349
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Archer"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Archer"
+  Guid:
+    Data1: 584439491
+    Data2: 1205309520
+    Data3: 475675302
+    Data4: -1478375825
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2050
+--- !u!114 &524736397400039409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Berserker"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Berserker"
+  Guid:
+    Data1: -1000993896
+    Data2: 1079948411
+    Data3: -865310032
+    Data4: 438242499
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2959
+--- !u!114 &614503947029556909
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardUse"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardUse"
+  Guid:
+    Data1: 574007614
+    Data2: 1220077292
+    Data3: -1573512039
+    Data4: 17315845
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 248
+--- !u!114 &1096389799407789866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/01\uB358\uC804\uC678/S02BS_01Main_01Title"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/01\uB358\uC804\uC678/S02BS_01Main_01Title"
+  Guid:
+    Data1: -1297798914
+    Data2: 1165340884
+    Data3: 1840907654
+    Data4: -1174214084
+  Banks:
+  - {fileID: -3993751344654590156}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -2669684508701976034}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 90000
+--- !u!114 &2309006919907545320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/BGM_02Dungeon.bank
+  m_EditorClassIdentifier: 
+  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/BGM_02Dungeon.bank"
+  Name: BGM_02Dungeon
+  StudioPath: bank:/BGM_02Dungeon
+  lastModified: 638050372983464258
+  FileSizes:
+  - Name: Desktop
+    Value: 6527456
+  Exists: 1
+--- !u!114 &2621328561678447546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_03Boss(1)"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_03Boss(1)"
+  Guid:
+    Data1: 637602996
+    Data2: 1294265429
+    Data3: -1498177643
+    Data4: 1504879352
+  Banks:
+  - {fileID: 5610663283222298690}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 123428
+--- !u!114 &2769580579204044642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_02Dungeon_03Event/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &3895513023078201191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_03Battle_02Elite/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &4112713488830329522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_01Main_02Story/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &4224693062456027461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.bank"
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638050372982818473
+  FileSizes:
+  - Name: Desktop
+    Value: 407328
+  Exists: 1
+--- !u!114 &4592656313945289109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_02Dungeon_01Map/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &5597353279689964515
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CharDie"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CharDie"
+  Guid:
+    Data1: -2128558261
+    Data2: 1096997919
+    Data3: 1246635961
+    Data4: 1754158473
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3350
+--- !u!114 &5610663283222298690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/BGM_03Battle.bank
+  m_EditorClassIdentifier: 
+  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/BGM_03Battle.bank"
+  Name: BGM_03Battle
+  StudioPath: bank:/BGM_03Battle
+  lastModified: 638050372984174301
+  FileSizes:
+  - Name: Desktop
+    Value: 10250784
+  Exists: 1
+--- !u!114 &5677315911006882169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_03Battle_03Boss(2)/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &6482613083589282175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_03Boss"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uBC30\uACBD\uC74C/03\uC804\uD22C/S02BS_03Battle_03Boss"
+  Guid:
+    Data1: 929175493
+    Data2: 1219729752
+    Data3: 686722204
+    Data4: -167165601
+  Banks:
+  - {fileID: 5610663283222298690}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 153234
+--- !u!114 &8161830728470289064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/S02BS_02Dungeon_02Rest/MusicState
+  m_EditorClassIdentifier: 
+  Name: MusicState
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1750580654
+    data2: 2988919941
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - start
+  - end
+  Exists: 1
+--- !u!114 &8231839044167593899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Wiseman"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/09CharAtk/S01EF_09CharAtk_Wiseman"
+  Guid:
+    Data1: -1722086170
+    Data2: 1153094367
+    Data3: 198800804
+    Data4: 313711469
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1014
+--- !u!114 &8768765133605207159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardCemetry"
+  m_EditorClassIdentifier: 
+  Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardCemetry"
+  Guid:
+    Data1: 1881060610
+    Data2: 1323520226
+    Data3: -635525221
+    Data4: 458022125
+  Banks:
+  - {fileID: 4224693062456027461}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1384

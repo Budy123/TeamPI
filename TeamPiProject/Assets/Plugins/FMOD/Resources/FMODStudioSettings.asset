@@ -582,8 +582,12 @@ MonoBehaviour:
   VirtualChannelSettings: []
   RealChannelSettings: []
   Plugins: []
-  MasterBanks: []
-  Banks: []
+  MasterBanks:
+  - Master
+  Banks:
+  - BGM_01ETC
+  - BGM_02Dungeon
+  - BGM_03Battle
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0
