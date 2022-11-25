@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 4375356}
   - component: {fileID: 4375355}
   - component: {fileID: 4375357}
+  - component: {fileID: 4375358}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -191,6 +192,42 @@ MonoBehaviour:
   _emblemRect: {fileID: 2063616725}
   _ilust: {fileID: 652499693}
   _ilustRect: {fileID: 652499692}
+--- !u!114 &4375358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4375354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2f85f2b2ef7250469c4c70f3c3f7e07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _speed: 1000
+  _minSpeedRatio: 0.9
+  _maxSpeedRatio: 5
+  _smIndic:
+    _voidSpaceOpacity: 0
+    _voidSpaceImage: {fileID: 0}
+    _ilustrationSize:
+      _width: 0
+      _height: 0
+      _posX: 0
+      _posY: 0
+    _emblemSize:
+      _width: 0
+      _height: 0
+      _posX: 0
+      _posY: 0
+    _ilustrationUI:
+      _uiSprite: {fileID: 0}
+    _emblemUI:
+      _uiSprite: {fileID: 0}
+    _lineUI:
+      _uiSprite: {fileID: 0}
+  _smUI: {fileID: 1234093630}
+  d: 0
 --- !u!1 &74377909
 GameObject:
   m_ObjectHideFlags: 0
@@ -4720,7 +4757,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1234093631
 RectTransform:
   m_ObjectHideFlags: 0
