@@ -5240,11 +5240,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _descPanel: {fileID: 0}
   _desc: {fileID: 0}
-  _uiOffset: {x: 350, y: 0, z: 0}
+  _uiOffset: {x: 5, y: 0, z: 0}
   _descText: "[1]\uC774 \uD544\uC0B4\uAE30\uB294 \uCD08\uAC15\uB825\uD569\uB2C8\uB2E4.
     \uD0B9\uC655\uC9F1 \uC384\uC11C \uB2E4 \uBFCC\uC229\uB2C8\uB2E4. \uBAAC\uC2A4\uD130\uB3C4
     \uBFCC\uC218\uACE0, \uC81C\uC6B0\uC2A4\uB3C4 \uBFCC\uC218\uACE0, \uC544\uBB34\uD2BC
     \uB2E4 \uBD80\uC248\uC2B5\uB2C8\uB2E4."
+  _effect: {fileID: 8670656055324547716}
   _casterID: 0
 --- !u!1 &4455789614674089739
 GameObject:

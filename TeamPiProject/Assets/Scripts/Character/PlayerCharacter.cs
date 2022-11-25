@@ -27,9 +27,11 @@ public class PlayerCharacter : Character
             [SerializeField] private float _posX;
             [SerializeField] private float _posY;
             private RectTransform _ui;
+            public RectTransform _uiRect { get { return _ui; } }
 
             public void SetUITransform(RectTransform rect) { _ui = rect; }
             public void SetUI() { _ui.sizeDelta = new Vector2(_width, _height); _ui.anchoredPosition = new Vector2(_posX, _posY); }
+			public void SetPos(Vector2 pos) { _posX = pos.x; _posY = pos.y; }
         }
 
         [Range(0, 1)] public float _voidSpaceOpacity;
