@@ -1,4 +1,4 @@
-Card_Code	Card_Name	Card_Image	타입1	Card_Text	Card_Cost	Card_Grade	Ability_Type1	Type1	Value1	Type2	Value2	Type3	Value3	order	Ability_Type2	Type1	Value1	Type2	Value2	Type3	Value3	order
+Card_Code	Card_Name	Card_Image	Card_Emblem	Card_Text	Card_Cost	Card_Grade	Ability_Type1	Type1	Value1	Type2	Value2	Type3	Value3	order	Ability_Type2	Type1	Value1	Type2	Value2	Type3	Value3	order
 JobCard_Archer_01	사격	06UI_01Card_01Jobcard_03Illustration_02Archer_01Shooting	06UI_01Card_03Emblem_02Archer_01Card	지정한 적에게 피해를 6 줍니다.	0	1	1	1	6	2	2			1								
 JobCard_Archer_02	신속	06UI_01Card_01Jobcard_03Illustration_02Archer_02Quickness	06UI_01Card_03Emblem_02Archer_01Card	최대 2칸을 이동합니다.	1	1	2	2	2					1								
 JobCard_Archer_03	조준사격	06UI_01Card_01Jobcard_03Illustration_02Archer_03AimShot	06UI_01Card_03Emblem_02Archer_01Card	지정한 적에게 피해를 20~30 줍니다.	2	2	19	1	20	2	4	1	30	1								
@@ -13,13 +13,13 @@ JobCard_Berserker_04	내장 분해	06UI_01Card_01Jobcard_03Illustration_01Berser
 JobCard_Berserker_05	폭혈	06UI_01Card_01Jobcard_03Illustration_01Berserker_05BloodExplosion	06UI_01Card_03Emblem_01Berserker_01Card	"체력을 30 잃고 , 주변 적들에게 피해를 30 줍니다."	1	2	21	1	30					1	7	7	-30					2
 JobCard_Berserker_06	뜯어먹기	06UI_01Card_01Jobcard_03Illustration_01Berserker_06Ripandeat	06UI_01Card_03Emblem_01Berserker_01Card	지정한 적에게 피해를 20 줍니다. 이 공격으로 적을 처치할 경우 체력을 10 회복합니다.	1	3	103	1	20	2	1	7	10	1								
 JobCard_Berserker_07	광폭화	06UI_01Card_01Jobcard_03Illustration_01Berserker_07DrunkOnBlood	06UI_01Card_03Emblem_01Berserker_01Card	AP 2 획득. 광전사의 체력이 50% 이하일 경우 추가적으로 덱에서 카드를 2장 뽑습니다.	0	3	104	8	2	6	2			1								
-JobCard_Knight_01	밀치기	06UI_01Card_01Jobcard_03Illustration_03Knight_01Push	06UI_01Card_03Emblem_03Knight_01Card	"지정한 적에게 피해를 7 주고, 1칸 넉백시킵니다."	0	1	1	1	7	2	1			1	14	2	1					1
-JobCard_Knight_02	방어태세	06UI_01Card_01Jobcard_03Illustration_03Knight_02Defensive	06UI_01Card_03Emblem_03Knight_01Card	"방어를 15 얻고, 덱에서 카드를 1장뽑습니다."	1	1	8	5	15					1	12	6	2					2
-JobCard_Knight_03	나이스 세이브!	06UI_01Card_01Jobcard_03Illustration_03Knight_03NiceSave	06UI_01Card_03Emblem_03Knight_01Card	지정한 아군과 위치를 교환합니다. 방어를 10 얻습니다.	1	2	10	2	2					1	8	5	10					2
-JobCard_Knight_04	수호	06UI_01Card_01Jobcard_03Illustration_03Knight_04Incentive	06UI_01Card_03Emblem_03Knight_01Card	지정한 아군에게 방어를 15 부여합니다.	1	2	9	5	15	2	2			1								
-JobCard_Knight_05	용기	06UI_01Card_01Jobcard_03Illustration_03Knight_05Courage	06UI_01Card_03Emblem_03Knight_01Card	주변에 존재하는 적 1마리당 방어를 10 얻습니다.	1	2	105	5	8	2	1			1								
-JobCard_Knight_06	뇌진탕 펀치	06UI_01Card_01Jobcard_03Illustration_03Knight_06ConcussionPunch	06UI_01Card_03Emblem_03Knight_01Card	"지정한 적에게 피해를 10 주고, 기절1 부여합니다."	1	3	1	1	10	2	1			1	3	3	4	4	1	2	1	1
-JobCard_Knight_07	위협의 함성	06UI_01Card_01Jobcard_03Illustration_03Knight_07BattleCry	06UI_01Card_03Emblem_03Knight_01Card	주변에 존재하는 적들에게 약화2를 부여합니다.	2	3	4	3	2	4	2	2	1	1								
+JobCard_Knight_01	밀치기	06UI_01Card_01Jobcard_03Illustration_03Knights_01Push	06UI_01Card_03Emblem_03Knight_01Card	"지정한 적에게 피해를 7 주고, 1칸 넉백시킵니다."	0	1	1	1	7	2	1			1	14	2	1					1
+JobCard_Knight_02	방어태세	06UI_01Card_01Jobcard_03Illustration_03Knights_02Defensive	06UI_01Card_03Emblem_03Knight_01Card	"방어를 15 얻고, 덱에서 카드를 1장뽑습니다."	1	1	8	5	15					1	12	6	2					2
+JobCard_Knight_03	나이스 세이브!	06UI_01Card_01Jobcard_03Illustration_03Knights_03NiceSave	06UI_01Card_03Emblem_03Knight_01Card	지정한 아군과 위치를 교환합니다. 방어를 10 얻습니다.	1	2	10	2	2					1	8	5	10					2
+JobCard_Knight_04	수호	06UI_01Card_01Jobcard_03Illustration_03Knights_04Incentive	06UI_01Card_03Emblem_03Knight_01Card	지정한 아군에게 방어를 15 부여합니다.	1	2	9	5	15	2	2			1								
+JobCard_Knight_05	용기	06UI_01Card_01Jobcard_03Illustration_03Knights_05Courage	06UI_01Card_03Emblem_03Knight_01Card	주변에 존재하는 적 1마리당 방어를 10 얻습니다.	1	2	105	5	8	2	1			1								
+JobCard_Knight_06	뇌진탕 펀치	06UI_01Card_01Jobcard_03Illustration_03Knights_06ConcussionPunch	06UI_01Card_03Emblem_03Knight_01Card	"지정한 적에게 피해를 10 주고, 기절1 부여합니다."	1	3	1	1	10	2	1			1	3	3	4	4	1	2	1	1
+JobCard_Knight_07	위협의 함성	06UI_01Card_01Jobcard_03Illustration_03Knights_07BattleCry	06UI_01Card_03Emblem_03Knight_01Card	주변에 존재하는 적들에게 약화2를 부여합니다.	2	3	4	3	2	4	2	2	1	1								
 JobCard_Shaman_01	영혼 착취	06UI_01Card_01Jobcard_03Illustration_05Shaman_01Exploitation	06UI_01Card_03Emblem_05Shaman_01Card	"지정한 대상에게 피해를 5 주고, 체력을 5 회복합니다."	0	1	1	1	5	2	2			1	7	7	5					2
 JobCard_Shaman_02	도굴	06UI_01Card_01Jobcard_03Illustration_05Shaman_02GraveRobbing	06UI_01Card_03Emblem_05Shaman_01Card	카드 더미에서 카드를 2장을 뽑습니다.	1	2	13	6	2					1								
 JobCard_Shaman_03	생명력부여	06UI_01Card_01Jobcard_03Illustration_05Shaman_03GiveLife	06UI_01Card_03Emblem_05Shaman_01Card	"체력을 10 잃고, 지정한 아군의 체력을 20회복합니다."	1	1	15	7	20	2	3			1	7	7	-10					2

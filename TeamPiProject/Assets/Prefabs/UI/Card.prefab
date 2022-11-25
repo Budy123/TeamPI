@@ -468,9 +468,12 @@ MonoBehaviour:
   _cardBackground: {fileID: 3149582464216176185}
   _characterImage: {fileID: 3033830424767475197}
   _emblemImage: {fileID: 7361099552473794310}
+  _cardFrame: {fileID: 3149582464216176185}
   _nameTMP: {fileID: 5534670327361432454}
   _descriptionTMP: {fileID: 8755163281786531851}
   _costTMP: {fileID: 2331806121713645778}
+  defaultColor: {r: 0.35686275, g: 0.30588236, b: 0.30588236, a: 1}
+  equipColor: {r: 0.9529412, g: 0.8392157, b: 0.8392157, a: 1}
   _cardItem:
     _methods:
     - _tag: 
@@ -482,6 +485,7 @@ MonoBehaviour:
     _description: 
     _sprite: {fileID: 0}
     _emblemSprite: {fileID: 0}
+    isEquip: 0
     _grade: 0
     _caster: 0
     _cost: 0

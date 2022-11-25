@@ -96,12 +96,18 @@ public class TextParser : MonoBehaviour
 
 			CardItem cardData = new CardItem();
 
-			// 캐스터 할당
+			// 캐스터 및 카드 종류할당
 			string[] cardCodes = row[CardCode].Split('_');
 			if (cardCodes[0] == "JobCard")
+			{
+				cardData.isEquip = false;
 				cardData._caster = _casterTable[cardCodes[1]];
+			}
 			else
+			{
+				cardData.isEquip = true;
 				cardData._caster = 0;
+			}
 
 			// 그외 데이터 할당
 			cardData._name = row[CardName];
@@ -112,6 +118,7 @@ public class TextParser : MonoBehaviour
 			cardData._grade = int.Parse(row[CardGrade]);
 			cardData._percentage = 1;
 			cardData._methods = new List<TagUEvent>();
+			
 
 			// 어빌리티 설정
 			for (int ac = 0; ac < AbilityCount; ac++)

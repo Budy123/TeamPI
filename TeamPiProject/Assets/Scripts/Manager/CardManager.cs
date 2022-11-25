@@ -22,6 +22,9 @@ public class CardManager : SingleTone<CardManager>
 
     [SerializeField] List<CardItem> _cardDeck; //µ¦
 
+    public Sprite _jobCardFrameSprite;
+    public Sprite _equipmentCardFrameSprite;
+
     CardInfo _selectCard;
 
     void Start()

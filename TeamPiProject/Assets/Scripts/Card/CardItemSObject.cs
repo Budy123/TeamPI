@@ -36,6 +36,8 @@ public class CardItem
     public Sprite _sprite; //이미지
     public Sprite _emblemSprite; //이미지
 
+    public bool isEquip;
+
     public int _grade;
     public int _caster; //시전 직업
     public int _cost; //ap비용

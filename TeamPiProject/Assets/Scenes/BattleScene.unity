@@ -1051,7 +1051,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   _cardDatas: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
-  _cardDataName: JobCardData
+  _cardDataName: CardData
 --- !u!4 &245105530
 Transform:
   m_ObjectHideFlags: 0
@@ -2036,6 +2036,8 @@ MonoBehaviour:
   _GenerateTransform: {fileID: 74377910}
   _myCardInHand: []
   _cardDeck: []
+  _jobCardFrameSprite: {fileID: 21300000, guid: e18267ec3cc111443a673389ee161306, type: 3}
+  _equipmentCardFrameSprite: {fileID: 21300000, guid: a047e3cbe32b03c48a12cf3f957be665, type: 3}
 --- !u!4 &534287241
 Transform:
   m_ObjectHideFlags: 0
@@ -4927,7 +4929,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &975792397
 RectTransform:
   m_ObjectHideFlags: 0

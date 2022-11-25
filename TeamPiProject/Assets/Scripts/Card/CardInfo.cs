@@ -5,15 +5,20 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 using DG.Tweening;
+using UnityEditor.ShaderGraph;
 
 public class CardInfo : MonoBehaviour
 {
     [SerializeField] Image _cardBackground; //카드 배경
     [SerializeField] Image _characterImage; //카트 기타 이미지
     [SerializeField] Image _emblemImage;
+    [SerializeField] Image _cardFrame;
     [SerializeField] Text _nameTMP; //이름
     [SerializeField] Text _descriptionTMP; //설명
     [SerializeField] Text _costTMP;
+
+    [SerializeField] Color defaultColor;
+    [SerializeField] Color equipColor;
 
     public Stack<TagUEvent> _methods; //기능 함수
 
@@ -48,7 +53,17 @@ public class CardInfo : MonoBehaviour
         _descriptionTMP.text = _cardItem._description;
         _methods = ListToStack(_cardItem._methods);
         _costTMP.text = _cardItem._cost.ToString();
-        _emblemImage.sprite = _cardItem._emblemSprite;
+        if (!cardItem.isEquip)
+        {
+            _descriptionTMP.color = defaultColor;
+			_emblemImage.sprite = _cardItem._emblemSprite;
+		}
+        else
+        {
+            _descriptionTMP.color = equipColor;
+        }
+        _emblemImage.gameObject.SetActive(!cardItem.isEquip);
+        _cardFrame.sprite = cardItem.isEquip ? CardManager._Instance._equipmentCardFrameSprite : CardManager._Instance._jobCardFrameSprite;
     }
 
 
