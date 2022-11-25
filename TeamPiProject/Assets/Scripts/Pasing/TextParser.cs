@@ -91,7 +91,7 @@ public class TextParser : MonoBehaviour
 
 		for (int i = 1; i < data.Length; i++)
 		{
-			string[] row = data[i].Split('\t');
+			string[] row = data[i].Replace("\"", "").Split('\t');
 			if (row[CardCode].Equals("")) break;
 
 			CardItem cardData = new CardItem();

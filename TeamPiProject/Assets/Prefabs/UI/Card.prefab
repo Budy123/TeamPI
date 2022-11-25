@@ -283,7 +283,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_Color: {r: 0.8862745, g: 0.92941177, b: 0.94509804, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -315,6 +315,7 @@ GameObject:
   - component: {fileID: 6276951210737333495}
   - component: {fileID: 5534670327361432453}
   - component: {fileID: 5534670327361432454}
+  - component: {fileID: 3205025367352504765}
   m_Layer: 3
   m_Name: Name
   m_TagString: Untagged
@@ -338,7 +339,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 27.5}
+  m_AnchoredPosition: {x: 4, y: 29}
   m_SizeDelta: {x: 130, y: 42}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5534670327361432453
@@ -362,7 +363,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.9529412, g: 0.9019608, b: 0.8509804, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -371,7 +372,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 5fdd8c8a757b64e49981ac3fc1d14df8, type: 3}
-    m_FontSize: 24
+    m_FontSize: 27
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 2
@@ -379,10 +380,25 @@ MonoBehaviour:
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: "\uC774\uB984"
+  m_Text: "\uAC00\uB974\uCE68\uC758 \uC190\uAE38"
+--- !u!114 &3205025367352504765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5534670327361432455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfabb0440166ab443bba8876756fdfa9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_EffectColor: {r: 0.16078432, g: 0.105882354, b: 0.105882354, a: 0.5}
+  m_EffectDistance: {x: 2.5, y: -1.5}
+  m_UseGraphicAlpha: 1
 --- !u!1 &8748973679936166369
 GameObject:
   m_ObjectHideFlags: 0
@@ -451,8 +467,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _cardBackground: {fileID: 3149582464216176185}
   _characterImage: {fileID: 3033830424767475197}
+  _emblemImage: {fileID: 7361099552473794310}
   _nameTMP: {fileID: 5534670327361432454}
   _descriptionTMP: {fileID: 8755163281786531851}
+  _costTMP: {fileID: 2331806121713645778}
   _cardItem:
     _methods:
     - _tag: 
@@ -577,7 +595,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 8, y: -55}
-  m_SizeDelta: {x: 180, y: 90}
+  m_SizeDelta: {x: 190, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8755163281786531850
 CanvasRenderer:
@@ -600,7 +618,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.35686275, g: 0.30588236, b: 0.30588236, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -608,17 +626,18 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: fc404b2740cbfbc488dffd335467c91d, type: 3}
-    m_FontSize: 14
+    m_Font: {fileID: 12800000, guid: 8c1d66aa3a681b947b15d0029b812e03, type: 3}
+    m_FontSize: 15
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 10
-    m_MaxSize: 66
-    m_Alignment: 0
+    m_MinSize: 0
+    m_MaxSize: 155
+    m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
-    m_LineSpacing: 1
-  m_Text: "\uC774 \uBCF4\uAE09\uD488\uC740 \uC601\uAD6D\uC73C\uB85C\uBD80\uD130 \uC2DC\uC791\uB418\uC5B4...\n\uC5B4\uCA4C\uAD6C
-    \uC800\uCA4C\uAD6C \n\uC784\uC2DC \uD14C\uC2A4\uD2B8\uC6A9 \uD14D\uC2A4\uD2B8"
+    m_LineSpacing: 0.8
+  m_Text: "\uC9C0\uC815\uD55C \uB300\uC0C1\uC5D0\uAC8C \uD53C\uD574 9.\n(\uB9CC\uC77C
+    \uBCF8\uC778 \uCCB4\uB824\uAE45 50%\n\uC774\uD558\uC77C \uACBD\uC6B0 \uCD94\uAC00
+    \uD53C\uD574 5\uBD80\uC5EC.)\n\uD638\uB85C\uB85C\uB85C\uB85C\uB85C"

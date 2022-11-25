@@ -184,7 +184,6 @@ MonoBehaviour:
   - {fileID: 694021746}
   - {fileID: 2143281303}
   - {fileID: 1391540818}
-  _startPos: []
   _curPlayer: {fileID: 0}
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
@@ -503,6 +502,7 @@ GameObject:
   m_Component:
   - component: {fileID: 245105530}
   - component: {fileID: 245105531}
+  - component: {fileID: 245105529}
   m_Layer: 0
   m_Name: Parser
   m_TagString: Untagged
@@ -528,218 +528,528 @@ MonoBehaviour:
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 2
     _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 3
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 4
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 5
     _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 6
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 7
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 8
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 9
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 10
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 11
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 12
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 13
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 14
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 15
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 16
     _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 17
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 18
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 19
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 20
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 21
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 22
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 101
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 102
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 103
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 104
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 105
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 106
-    _tag: Character
+    _tag: Enemy,Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 107
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 108
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - _actionNumber: 109
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
-        - {m_Target: {fileID: 245105531}, m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp, m_MethodName: Test, m_Mode: 0, m_Arguments: {m_ObjectArgument: {fileID: 0}, m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine, m_IntArgument: 0, m_FloatArgument: 0, m_StringArgument: , m_BoolArgument: 0}, m_CallState: 2}
-      m_CallsDirty: 1
+        - m_Target: {fileID: 245105531}
+          m_TargetAssemblyTypeName: CardMethods
+          m_MethodName: 
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   _cardDatas: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
   _cardDataName: JobCardData
 --- !u!4 &245105530

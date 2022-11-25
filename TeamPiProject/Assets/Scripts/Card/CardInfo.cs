@@ -10,8 +10,10 @@ public class CardInfo : MonoBehaviour
 {
     [SerializeField] Image _cardBackground; //카드 배경
     [SerializeField] Image _characterImage; //카트 기타 이미지
+    [SerializeField] Image _emblemImage;
     [SerializeField] Text _nameTMP; //이름
     [SerializeField] Text _descriptionTMP; //설명
+    [SerializeField] Text _costTMP;
 
     public Stack<TagUEvent> _methods; //기능 함수
 
@@ -45,6 +47,8 @@ public class CardInfo : MonoBehaviour
         _nameTMP.text = _cardItem._name;
         _descriptionTMP.text = _cardItem._description;
         _methods = ListToStack(_cardItem._methods);
+        _costTMP.text = _cardItem._cost.ToString();
+        _emblemImage.sprite = _cardItem._emblemSprite;
     }
 
 
