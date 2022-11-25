@@ -39,8 +39,12 @@ public class CardEvent : InteractEvent
 			case "Tile": // 타일 선택
 				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
 				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
-				PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-				PathFinder._Instance.DrawRange(nodes, Color.green, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+				if(param != null)
+				{
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, Color.green, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+				}
+				
 				pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}

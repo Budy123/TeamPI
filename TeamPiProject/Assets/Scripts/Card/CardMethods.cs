@@ -13,13 +13,13 @@ public class CardMethods : MonoBehaviour
     // 모든 함수는 (order, List<int>)의 형태로 매개변수를 받아야 함.
     public void Test(int order, List<int> list) { } 
 
-    public void HpChanged(int order)
+    public void HpChanged(int order, List<int> list)
     {
         List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
         int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         Character target = objs[order].GetComponent<Character>();
-        pc.AttackCharacter(target, pc._CurrentDamage);
+        pc.AttackCharacter(target, list[0]);
         Debug.Log("card methods - hp changed");
     }
 
