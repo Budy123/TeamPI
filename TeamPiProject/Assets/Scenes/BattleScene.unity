@@ -3200,7 +3200,7 @@ MonoBehaviour:
   _maxShield: 10
   _currentShield: 0
   _statusUI: {fileID: 2022640162}
-  _facecut: {fileID: 3248621393585116312, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+  _facecut: {fileID: 21300000, guid: 84005e8ccca1a2a4ea4f8729abcf9c23, type: 3}
   smIndicator:
     _voidSpaceOpacity: 0
     _voidSpaceImage: {fileID: 0}
