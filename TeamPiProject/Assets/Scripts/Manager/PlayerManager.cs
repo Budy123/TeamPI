@@ -7,8 +7,9 @@ public class PlayerManager : SingleTone<PlayerManager>
 {
     // Ä³¸¯ÅÍ
     [Header("Character")]
-    [SerializeField] private List<PlayerCharacter> _players;
+    [SerializeField] private List<PlayerCharacter> _players = new List<PlayerCharacter>();
     public List<PlayerCharacter> _PlayersList { get { return _players; } }
+    [SerializeField] private List<StatusUI> _statusUIList = new List<StatusUI>();
     [SerializeField] private List<Transform> _startPos;
     public PlayerCharacter _curPlayer;
 
@@ -24,12 +25,11 @@ public class PlayerManager : SingleTone<PlayerManager>
 	{
         for (int i = 0; i< DontDestroyData._Instance._ChosenCaster.Count; i++)
         {
-            PlayerCharacter character = Instantiate(DontDestroyData._Instance._ChosenCaster[i], _startPos[i].transform.position, Static.QI);
+            PlayerCharacter character = Instantiate(DontDestroyData._Instance._ChosenCaster[i], _startPos[i].transform.position, Static.QI, _startPos[i]);
+            character._statusUI = _statusUIList[i];
             _players.Add(character);
             AddPlayer(_players[i]);
         }
-
-        //for(int i = 0; i < _players.Count; i++) { AddPlayer(_players[i]); }
 
         _smPanel.gameObject.SetActive(false);
 

@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &6231655330196260370
+--- !u!1 &9082891771808588825
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,9 +8,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5210684804385034167}
-  - component: {fileID: 7880777405332261604}
-  - component: {fileID: 1065103333823049551}
+  - component: {fileID: 9038853528604182545}
+  - component: {fileID: 7847298217196195151}
+  - component: {fileID: 2606625615080354107}
   m_Layer: 0
   m_Name: SkeletonGraphic (03CharacterMotion_03Knight)
   m_TagString: Untagged
@@ -18,13 +18,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &5210684804385034167
+--- !u!224 &9038853528604182545
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6231655330196260370}
+  m_GameObject: {fileID: 9082891771808588825}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -36,22 +36,22 @@ RectTransform:
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 532.977, y: 552.72034}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &7880777405332261604
+  m_Pivot: {x: 0.37780502, y: 0.1306775}
+--- !u!222 &7847298217196195151
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6231655330196260370}
+  m_GameObject: {fileID: 9082891771808588825}
   m_CullTransparentMesh: 0
---- !u!114 &1065103333823049551
+--- !u!114 &2606625615080354107
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6231655330196260370}
+  m_GameObject: {fileID: 9082891771808588825}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d85b887af7e6c3f45a2e2d2920d641bc, type: 3}
@@ -65,14 +65,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  skeletonDataAsset: {fileID: 11400000, guid: 1b11dfc9d95ee3241bbd0c0c34cda724, type: 2}
+  skeletonDataAsset: {fileID: 11400000, guid: 6c82a50e582072949ab58cd9dfa5fbf6, type: 2}
   additiveMaterial: {fileID: 2100000, guid: 2e8245019faeb8c43b75f9ca3ac8ee34, type: 2}
   multiplyMaterial: {fileID: 2100000, guid: e74a1f8978a7da348a721508d0d58834, type: 2}
   screenMaterial: {fileID: 2100000, guid: bab24c479f34eec45be6ea8595891569, type: 2}
   initialSkinName: default
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: idle
+  startingAnimation: 
   startingLoop: 1
   timeScale: 1
   freeze: 0

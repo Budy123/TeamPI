@@ -51,8 +51,14 @@ public class CardManager : SingleTone<CardManager>
         for (int i = 0; i<_itemSObject.items.Count; i++)
         {
             CardItem cardItem = _itemSObject.items[i];
-            for (int j = 0; j < cardItem._percentage; j++)
-                _cardDeck.Add(cardItem);
+            for(int j = 0; j< DontDestroyData._Instance._ChosenCaster.Count; j++)
+            {
+                if(DontDestroyData._Instance._ChosenCaster[j]._casterID == cardItem._caster)
+                {
+                    for (int k = 0; k < cardItem._percentage; k++)
+                        _cardDeck.Add(cardItem);
+                }
+            }
         }
 
 

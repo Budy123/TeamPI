@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &6082134789839089619
+--- !u!1 &4887166901607113334
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,9 +8,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7005307356454206955}
-  - component: {fileID: 6860138055647293173}
-  - component: {fileID: 6006023165989276890}
+  - component: {fileID: 5604236863075909926}
+  - component: {fileID: 5939680922348925309}
+  - component: {fileID: 4828512900833720465}
   m_Layer: 0
   m_Name: SkeletonGraphic (03CharacterMotion_06Wiseman)
   m_TagString: Untagged
@@ -18,13 +18,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &7005307356454206955
+--- !u!224 &5604236863075909926
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6082134789839089619}
+  m_GameObject: {fileID: 4887166901607113334}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -36,22 +36,22 @@ RectTransform:
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 265.65207, y: 531.44434}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &6860138055647293173
+  m_Pivot: {x: 0.43045026, y: 0.059272405}
+--- !u!222 &5939680922348925309
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6082134789839089619}
+  m_GameObject: {fileID: 4887166901607113334}
   m_CullTransparentMesh: 0
---- !u!114 &6006023165989276890
+--- !u!114 &4828512900833720465
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6082134789839089619}
+  m_GameObject: {fileID: 4887166901607113334}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d85b887af7e6c3f45a2e2d2920d641bc, type: 3}
@@ -72,7 +72,7 @@ MonoBehaviour:
   initialSkinName: default
   initialFlipX: 0
   initialFlipY: 0
-  startingAnimation: idle
+  startingAnimation: 
   startingLoop: 1
   timeScale: 1
   freeze: 0
