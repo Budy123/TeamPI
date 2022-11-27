@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: 03CharacterMotion_01Berserker_SkeletonData
   m_EditorClassIdentifier: 
   atlasAssets:
-  - {fileID: 11400000, guid: 89751e9cd30d80b4e9b51755516df2cf, type: 2}
+  - {fileID: 11400000, guid: 4ff971bb1408fb541aef15e2573a3a60, type: 2}
   scale: 0.0075
   skeletonJSON: {fileID: 4900000, guid: e44cdb292360e19489b86cea513659ce, type: 3}
   isUpgradingBlendModeMaterials: 0
@@ -28,4 +28,4 @@ MonoBehaviour:
   toAnimation: []
   duration: []
   defaultMix: 0.2
-  controller: {fileID: 0}
+  controller: {fileID: 9100000, guid: 067fe875c1fbcf34b832f8a7c03a249e, type: 2}

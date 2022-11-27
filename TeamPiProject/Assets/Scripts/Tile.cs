@@ -21,6 +21,7 @@ public class Tile : MonoBehaviour
     public GameObject _ObjectOnTile { get => _objectOnTile; set => _objectOnTile = value; }
     [SerializeField] private GameObject _objectOnTile; // 타일 위 오브젝트
 
+
     public bool _tileIsActive;
     public Vector2 _size;
 

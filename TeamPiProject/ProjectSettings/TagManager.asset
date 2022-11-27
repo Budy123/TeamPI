@@ -9,6 +9,7 @@ TagManager:
   - Card
   - Enemy
   - Status
+  - Canvas
   layers:
   - Default
   - TransparentFX

@@ -146,7 +146,7 @@ public class PlayerCharacter : Character
 				KnightPassive(10);
 				break;
 			case 4:
-				//Wizard...인데 사용 안 하게 된 듯?
+				//Wizard: 사용 X
 				break;
 			case 5:
 				//Shaman
@@ -172,7 +172,7 @@ public class PlayerCharacter : Character
 		if (_CurrentHp < limit) //일정 이하 수치로 체력 내려갈 경우
 		{
 			//턴 시작시 카드 추가 수급 가능
-			if (TurnManager._Instance._state == Condition.PLAYER_TURN)
+			if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 			{
 				Debug.Log("Berserker Passive : 카드 추가 수급");
 				CardManager._Instance.CardToHand(1);
@@ -202,7 +202,7 @@ public class PlayerCharacter : Character
 	private void WisemanPassive()
 	{
 		//스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
-		if (TurnManager._Instance._state == Condition.PLAYER_TURN)
+		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 		{
 
 		}

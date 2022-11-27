@@ -25,20 +25,20 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHa
                 ProductionUI._Instance.ActiveFadeOut(CharacterPickUI._Instance._wizardExeption);
                 return;
             }
-            else if (DontDestroyData._Instance._chosenCaster.Count > 2)
+            else if (DontDestroyData._Instance._ChosenCaster.Count > 2)
             {
                 ProductionUI._Instance.ActiveFadeOut(CharacterPickUI._Instance._overReadyUI);
                 return;
             }
             _gradation.SetActive(false);
             _isPicked = true;
-            DontDestroyData._Instance._chosenCaster.Add(_casterID);
+            DontDestroyData._Instance._ChosenCaster.Add(CharacterPickUI._Instance._characterList[_casterID]);
         }
         else if (_isPicked)
         {
             _gradation.SetActive(true);
             _isPicked = false;
-            DontDestroyData._Instance._chosenCaster.Remove(_casterID);
+            DontDestroyData._Instance._ChosenCaster.Remove(CharacterPickUI._Instance._characterList[_casterID]);
         }
     }
 
