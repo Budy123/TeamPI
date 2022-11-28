@@ -218,7 +218,7 @@ MonoBehaviour:
   _maxShield: 10
   _currentShield: 0
   _statusUI: {fileID: 0}
-  _facecut: {fileID: 1773388787479698057, guid: 9873163dafbe7d94986f2c6cb74b1777, type: 3}
+  _facecut: {fileID: 21300000, guid: 87a53165ab3206d46ba47f8159c8b6da, type: 3}
   smIndicator:
     _voidSpaceOpacity: 0.5
     _voidSpaceImage: {fileID: 0}

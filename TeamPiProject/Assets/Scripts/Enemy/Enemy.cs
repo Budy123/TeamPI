@@ -33,11 +33,17 @@ public class Enemy : Character
         _currentState.BeginState(this);
 	}
 
-    protected override void Update()
+	protected override void Start()
+	{
+		base.Start();
+        _currentState = _readyState;
+	}
+
+	protected override void Update()
     {
         base.Update();
         _currentState.EnemyUpdate(this);
         _statusUI.UpdateEnemyUI(this);
-        _statusUI.transform.position = Camera.main.WorldToScreenPoint(transform.position + _uiPos);
+        _statusUI.transform.position = transform.position + _uiPos;
     }
 }

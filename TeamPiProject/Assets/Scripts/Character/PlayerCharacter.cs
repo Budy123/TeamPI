@@ -90,7 +90,7 @@ public class PlayerCharacter : Character
         base.Update();
     }
 
-    public override void HitCharacter(Character attacker, float damage)
+    public override float HitCharacter(Character attacker, float damage)
     {
         Debug.Log("공격 계산");
 
@@ -110,6 +110,8 @@ public class PlayerCharacter : Character
         _CurrentHp -= remainDamage; // 실제 체력 차감
 
         _statusUI.UpdateUI(this);
+
+		return finalDamage;
     }
 
     public void AddSheild(float shieldValue)
