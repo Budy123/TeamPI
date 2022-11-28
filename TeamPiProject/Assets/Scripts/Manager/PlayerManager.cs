@@ -39,7 +39,8 @@ public class PlayerManager : SingleTone<PlayerManager>
             AddPlayer(_players[i]);
         }
 
-        _smPanel.gameObject.SetActive(false);
+        _diedPlayerCount = 0;
+		_smPanel.gameObject.SetActive(false);
     }
 
     public void AddPlayer(PlayerCharacter pc)
