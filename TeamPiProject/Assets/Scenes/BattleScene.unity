@@ -185,6 +185,8 @@ MonoBehaviour:
   - {fileID: 694021746}
   - {fileID: 2143281303}
   - {fileID: 1391540818}
+  _statusUIList: []
+  _startPos: []
   _curPlayer: {fileID: 0}
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
@@ -1567,26 +1569,26 @@ MonoBehaviour:
     - _name: CardSelect
       _soundEvent:
         Guid:
-          Data1: -477288979
-          Data2: 1233124062
-          Data3: -657850719
-          Data4: -1843589842
+          Data1: 865558958
+          Data2: 1234193870
+          Data3: -821864034
+          Data4: -1253004597
         Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardSelect"
     - _name: CardUse
       _soundEvent:
         Guid:
-          Data1: 574007614
-          Data2: 1220077292
-          Data3: -1573512039
-          Data4: 17315845
+          Data1: 478826850
+          Data2: 1339894730
+          Data3: 979359419
+          Data4: 545025987
         Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardUse"
     - _name: CardDraw
       _soundEvent:
         Guid:
-          Data1: 577325047
-          Data2: 1250809441
-          Data3: 2027751597
-          Data4: -1657888075
+          Data1: 1623052641
+          Data2: 1091878080
+          Data3: -506288216
+          Data4: -2133598378
         Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardDraw"
 --- !u!4 &534287241
 Transform:
@@ -2413,6 +2415,7 @@ MonoBehaviour:
   _moveCount: 1
   _attackRange: 1
   _attackType: 0
+  _curTarget: {fileID: 0}
 --- !u!61 &543406050
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3207,7 +3210,7 @@ MonoBehaviour:
   LoadEvent: 1
   UnloadEvent: 0
   Banks:
-  - BGM_03Battle
+  - Normal+EliteBS
   CollisionTag: 
   PreloadSamples: 0
 --- !u!114 &657040771
