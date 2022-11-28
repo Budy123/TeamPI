@@ -197,6 +197,7 @@ MonoBehaviour:
   _curPlayer: {fileID: 0}
   _CharacterParent: {fileID: 1096817362}
   smMethods: {fileID: 1250147693}
+  _diedPlayerCount: 0
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
   _emblem: {fileID: 2063616726}
@@ -2421,6 +2422,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  isLive: 0
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
@@ -7326,7 +7328,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800130, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4132605168624800152, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800154, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: _statusUI
@@ -7379,6 +7385,10 @@ PrefabInstance:
     - target: {fileID: 4132605168624800157, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4132605168624800158, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}

@@ -75,6 +75,13 @@ public class PlayerCharacter : Character
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;
 
+
+	[Header("State Option")]
+	[SerializeField] Sprite _tombSprite;
+	[SerializeField] MeshRenderer _spineRenderer;
+	[SerializeField] SpriteRenderer _tombRenderer;
+
+	[Header("ETC")]
     public int _casterID;
 
     protected override void Start()
@@ -84,6 +91,11 @@ public class PlayerCharacter : Character
         _statusUI.SetFace(_facecut);
         _smData = _statusUI.gameObject.GetComponent<SpecialMoveData>();
         _smData._casterID = _casterID;
+		_tombRenderer = GetComponent<SpriteRenderer>();
+		if(_tombRenderer == null) gameObject.AddComponent<SpriteRenderer>();
+		_tombRenderer.enabled = false;
+		_tombRenderer.sprite = _tombSprite;
+		_spineRenderer.enabled = true;
     }
 
     protected override void Update() 
@@ -113,6 +125,8 @@ public class PlayerCharacter : Character
 
         _CurrentHp -= remainDamage; // 실제 체력 차감
 
+		if(_CurrentHp <= 0) DeathProc();
+
         _statusUI.UpdateUI(this);
 
 		return finalDamage;
@@ -123,6 +137,22 @@ public class PlayerCharacter : Character
         _CurrentShield += shieldValue;
         _statusUI.UpdateUI(this);
     }
+
+	public override void ReviveProc(int revivalHP, bool isFullHP = false)
+	{
+		base.ReviveProc(revivalHP, isFullHP);
+		_tombRenderer.enabled = false;
+		_spineRenderer.enabled = true;
+		PlayerManager._Instance._diedPlayerCount--;
+	}
+
+	public override void DeathProc()
+	{
+		base.DeathProc();
+		_tombRenderer.enabled = true;
+		_spineRenderer.enabled = false;
+		PlayerManager._Instance._diedPlayerCount++;
+	}
 
 	#region BuffSystem
 
