@@ -5,66 +5,31 @@ using UnityEngine.UI;
 
 public class BuffInfo : MonoBehaviour
 {
-    public Character _target;
-    public Image _icon;
-    public int _type;
+    [SerializeField] Image _icon;       //아이콘이미지
     public int _round;
-    public bool _isActive;
+    [SerializeField] Text _roundText;        //지속 라운드 text
+    [SerializeField] BuffItem _buffItem;
+    public int _type;
 
     private void Start()
     {
-        Func(_type);
-    }
-
-    private void Awake()
-    {
         _icon = GetComponent<Image>();
     }
-
     private void Update()
     {
-        if (TurnManager._Instance._Round == _round)
+        _roundText.GetComponent<NumberUI>().UpdateUI(_round);
+        if(_round > 0)
         {
-            UnExecute(_target);
+            if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
+                _round--;
         }
     }
 
-    public void Init(Character character, int type, int round)
+    public void MakeBuff(BuffItem buffItem, int round)
     {
-        _type = type;
+        _buffItem = buffItem;
+        _type = buffItem._type;
         _round = round;
-        _isActive = true;
-        _target = character;
-        Execute(character);
-    }
-
-    public void Execute(Character character)
-    {
-        character._buffList.Add(this);
-    }
-
-    public void UnExecute(Character character)
-    {
-        character._buffList.Remove(this);
-        Destroy(this);
-    }
-
-    public void Func(int type)
-    {
-        switch (type)
-        {
-            case 0:
-                break;
-            case 1:
-                break;
-            case 2:
-                break;
-            case 3:
-                break;
-            case 4:
-                break;
-            case 5:
-                break;
-        }
+        _icon.sprite = _buffItem._icon;
     }
 }

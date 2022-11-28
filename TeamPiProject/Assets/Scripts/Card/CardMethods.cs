@@ -244,51 +244,7 @@ public class CardMethods : MonoBehaviour
 
 	#region status ailment
 
-	public void Get_Stun(int round)
-    {
-        //기절
-        int curRound = TurnManager._Instance._Round;
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        Character target = objs[_playerOrder].GetComponent<Character>();
-        target.CreateBuff(target, 0, curRound + round, 2); //target, type, round, icon[]
-    }
 
-    public void Get_Leashed(int round)
-    {
-        //속박
-        int curRound = TurnManager._Instance._Round;
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        Character target = objs[_playerOrder].GetComponent<Character>();
-        target.CreateBuff(target, 0, curRound + round, 2);
-    }
-
-    public void Get_DmgBuff(int round)
-    {
-        //피해량 증가
-        int curRound = TurnManager._Instance._Round;
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        PlayerCharacter target = objs[_playerOrder].GetComponent<PlayerCharacter>();
-        target.GetDmgBuff(target, target._CurrentDamage);
-        target.CreateBuff(target, 0, curRound + round, 2);
-    }
-
-    public void Get_DmgWeaked(int order)
-    {
-        //피해량 감소
-        List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-        PlayerCharacter target = objs[order].GetComponent<PlayerCharacter>();
-        target.GetDmgBuff(target, -target._CurrentDamage);
-    }
-
-    public void Get_Weaked()
-    {
-        //받는 피해량 증가 (약점)
-    }
-
-    public void Get_Poisoned()
-    {
-        //독 (도트뎀)
-    }
 
     #endregion
 }
