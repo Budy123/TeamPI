@@ -216,8 +216,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2f85f2b2ef7250469c4c70f3c3f7e07, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 750
-  _minSpeedRatio: 1.3
+  _speed: 1000
+  _minSpeedRatio: 0.9
   _maxSpeedRatio: 5
   _smIndic:
     _voidSpaceOpacity: 0
