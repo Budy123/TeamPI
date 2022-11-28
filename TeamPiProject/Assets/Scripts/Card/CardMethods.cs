@@ -242,6 +242,26 @@ public class CardMethods : MonoBehaviour
 		Debug.Log("card methods - Brave");
 	}
 
+	// 108
+	public void FirstAid(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		Character target = objs[order].GetComponent<Character>();
+
+		int healValue = -list[0];
+
+		if (target._CurrentHp <= (target._MaxHp * 0.5f))
+		{
+			healValue = -list[2];
+		}
+
+		pc.AttackCharacter(target, healValue);
+
+		Debug.Log("card methods - First Aid");
+	}
+
 	#region status ailment
 
 

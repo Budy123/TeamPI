@@ -17,12 +17,23 @@ public class SpecialMoveData : MonoBehaviour
     private void Start()
     {
         SetPanel(false);
+        _effect.SetActive(false);
     }
 
-    public void SetPanel(bool isActive)
+	private void Update()
+	{
+		_effect.SetActive(DataController._Instance._CurrentSpecialPoint >= DataController._Instance._MaxSpecialPoint);
+	}
+
+	public void SetPanel(bool isActive)
     {
         _descPanel.SetActive(isActive);
         _desc.text = _descText;
         _descPanel.transform.position = transform.position + _uiOffset;
+    }
+
+    public void SetDesc(string desc)
+    {
+        _descText = desc;
     }
 }

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using UnityEngine.UIElements;
 
 public class PlayerInteraction : SingleTone<PlayerInteraction>
 {
@@ -89,6 +90,12 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 OnHoverExit(); // 호버링 해제
             }
         }
+
+        // 즉발형의 경우 추가 입력 없이 작동되도록 처리
+        if(_currentStack != null && _currentStack.Count > 0 && _currentStack.Peek()._tag == "")
+        {
+			InvokeStack(ref _currentStack, "");
+		}
     }
     #endregion
 
@@ -111,7 +118,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         bool isExist = false;
 
         // 범위 내에 존재하는지 검사
-        if (_curCardData._cardItem._methods[0]._tag != "") // 즉발형인 경우는 제외
+        if (_currentStack.Peek()._tag != "") // 즉발형인 경우는 제외
         {
             PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
@@ -234,7 +241,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         InteractEvent iEvent = _currentEvent;
         bool isConsume = true;
 
-        if (curEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
+        if (curEvent._tag == hitTag || curEvent._tag == "") // 이벤트가 발동해야 할 타이밍이라면
         {
 			isConsume = DataController._Instance.CheckComsumeAP(iEvent.GetAPCost(this));
             if (isConsume) // ap 검사
@@ -354,7 +361,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     {
         if (_curSelectedCharacter != null)
         {
-            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
+            //_curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
             _curSelectedCharacter = null;
         }
 
@@ -381,7 +388,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.green, moveCount, true);
+            PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true);
             _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
             _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }
@@ -465,20 +472,28 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         _currentEvent = FindEventByTag(_hoverObj.tag);
         if (_currentEvent == null) // 해당 태그가 존재하지 않는다면
             _currentEvent = FindEventByTag("Normal"); // 기본(Normal) 태그를 찾아옴
-        _currentEvent.Initialize(this);
 
-        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
-        // 캐스터가 0인 경우 GetPlayer에서 얻어지지 않으므로 해당 경우를 포함
-        if (_curCaster == 0 || pc != null) // 캐스터가 존재하는 경우
+        if (_currentEvent.GetStartCondition(this))
         {
-            if (_curCaster != 0) // 캐스터가 있지만 현재 캐스터가 0인 경우
-            {
-                _curSelectedCharacter = pc;
-                PlayerManager._Instance.SetPlayer(pc);
-            }
+			_currentEvent.Initialize(this);
 
-            _currentEvent.PreEvent(this);
-            _currentStack = _currentEvent.GetEventStack(this);
+			PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
+			// 캐스터가 0인 경우 GetPlayer에서 얻어지지 않으므로 해당 경우를 포함
+			if (_curCaster == 0 || pc != null) // 캐스터가 존재하는 경우
+			{
+				if (_curCaster != 0) // 캐스터가 있지만 현재 캐스터가 0인 경우
+				{
+					_curSelectedCharacter = pc;
+					PlayerManager._Instance.SetPlayer(pc);
+				}
+
+				_currentEvent.PreEvent(this);
+				_currentStack = _currentEvent.GetEventStack(this);
+			}
+		}
+        else
+        {
+            _currentEvent.FailEvent(this);
         }
     }
 	#endregion

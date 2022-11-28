@@ -18,11 +18,12 @@ public class SpecialMoveEvent : InteractEvent
 		GameManager._Instance.specialMoveUI.UpdateUI();
 
 		// ÄÆ¾À ¿¬Ãâ
-		PlayerManager._Instance._curPlayer.smIndicator.SetUI();
+		PlayerManager._Instance._curPlayer._smIndicator.SetUI();
 	}
 	public override void FailEvent(PlayerInteraction interactor)
 	{
 		interactor.ResetInteraction();
+		Debug.Log("Special Point is low");
 	}
 	public override void PreEvent(PlayerInteraction interactor)
 	{
@@ -38,5 +39,10 @@ public class SpecialMoveEvent : InteractEvent
 		PlayerCharacter pc = PlayerManager._Instance._curPlayer;
 		Stack<TagUEvent> stack = pc._statusUI.GetComponent<SpecialMoveData>()._methods;
 		return new Stack<TagUEvent>(stack);
+	}
+
+	public override bool GetStartCondition(PlayerInteraction interactor)
+	{
+		return DataController._Instance._CurrentSpecialPoint >= DataController._Instance._MaxSpecialPoint;
 	}
 }

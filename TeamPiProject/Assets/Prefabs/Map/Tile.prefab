@@ -97,7 +97,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _defaultColor: {r: 0.17254902, g: 0.17254902, b: 0.17254902, a: 0.6666667}
-  _defaultSprite: {fileID: 21300000, guid: 7cbc35c241111614c960ae4318377b51, type: 3}
+  _defaultSprite: {fileID: 21300000, guid: 9a34a5d1c97fa55478bdf7655b3f9c2f, type: 3}
   _objectOnTile: {fileID: 0}
   _tileIsActive: 0
   _size: {x: 1.38, y: 1.08}

@@ -19,16 +19,16 @@ public class SpecialMoveDirecting : MonoBehaviour
 	private void Start()
 	{
 		_isInvoke = false;
-		d = false;
+		testTrigger = false;
 		StartCoroutine(SMCoroutine());
 	}
-	public bool d = false;
+	public bool testTrigger = false;
 	private void Update()
 	{
-		if(d)
+		if(testTrigger)
 		{
-			_smIndic = PlayerManager._Instance.GetPlayer(1).smIndicator;
-			d = false;
+			_smIndic = PlayerManager._Instance.GetPlayer(1)._smIndicator;
+			testTrigger = false;
 			InvokeDirecting();
 		}
 	}

@@ -31,23 +31,28 @@ public class Tile : MonoBehaviour
     private SpriteRenderer _rend;
     private BoxCollider2D _coll;
 
-    //***************Member****************//
-    private void Start()
+	//***************Member****************//
+	private void Awake()
+	{
+		_objectOnTile = null;
+		_defaultSprite = DataController._Instance._defaultTile;
+	}
+
+	private void Start()
     {
         _rend = GetComponent<SpriteRenderer>();
         _coll = GetComponent<BoxCollider2D>();
-        ChangeColor(_defaultColor);
+        //ChangeColor(_defaultColor);
         ChangeSprite(_defaultSprite);
-        _rend.size = _size;
-        _objectOnTile = null;
         _tileIsActive = (_rend.sprite != null);
-    }
+		_rend.size = _size;
+	}
 
-    public void ChangeColor(Color color)
+    /*public void ChangeColor(Color color)
     {
         _rend.color = color;
         _currentColor = color;
-    }
+    }*/
 
     public void ChangeSprite(Sprite sprite)
     {

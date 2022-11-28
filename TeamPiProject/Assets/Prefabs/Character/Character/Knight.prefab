@@ -202,25 +202,27 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 0}
   _facecut: {fileID: 21300000, guid: 014bcc05ccb55bd4eab4f1421d682e96, type: 3}
-  smIndicator:
-    _voidSpaceOpacity: 0.5
+  _smIndicator:
+    _voidSpaceOpacity: 0
     _voidSpaceImage: {fileID: 0}
     _ilustrationSize:
-      _width: 1365
-      _height: 2048
-      _posX: -80
-      _posY: -100
+      _width: 0
+      _height: 0
+      _posX: 0
+      _posY: 0
     _emblemSize:
-      _width: 335
-      _height: 335
-      _posX: -820
-      _posY: 175
+      _width: 0
+      _height: 0
+      _posX: 0
+      _posY: 0
     _ilustrationUI:
-      _uiSprite: {fileID: 21300000, guid: 0bd6045a1417818419ae7b2c2a4676ec, type: 3}
+      _uiSprite: {fileID: 0}
     _emblemUI:
-      _uiSprite: {fileID: 21300000, guid: be634d5fb8031bb47880e50d6e37c440, type: 3}
+      _uiSprite: {fileID: 0}
     _lineUI:
-      _uiSprite: {fileID: 21300000, guid: 91c01c1533b829b49844bad93b390114, type: 3}
+      _uiSprite: {fileID: 0}
+  _smDescText: "\uBAA8\uB4E0 \uC544\uAD70\uC5D0\uAC8C \uD53C\uD574\uBA74\uC5ED 1
+    \uBD80\uC5EC\uD569\uB2C8\uB2E4. "
   _canShamanSave: 1
   _casterID: 3
 --- !u!114 &9118276739351610430

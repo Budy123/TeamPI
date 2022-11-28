@@ -25,6 +25,7 @@ public class CardEvent : InteractEvent
 	{
 		interactor.CardRearrangement(); // 카드 재정렬
 		interactor.ResetInteraction();
+		Debug.Log("AP is low");
 	}
 
 	public override void PreEvent(PlayerInteraction interactor)
@@ -42,10 +43,10 @@ public class CardEvent : InteractEvent
 				if(param != null)
 				{
 					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-					PathFinder._Instance.DrawRange(nodes, Color.green, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
 				}
 				
-				pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}
 
@@ -62,5 +63,10 @@ public class CardEvent : InteractEvent
 	public override Stack<TagUEvent> GetEventStack(PlayerInteraction interactor)
 	{
 		return new Stack<TagUEvent>(interactor._curCardData._methods);
+	}
+
+	public override bool GetStartCondition(PlayerInteraction interactor)
+	{
+		return DataController._Instance._CurrentAP >= GetAPCost(interactor);
 	}
 }

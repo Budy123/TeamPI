@@ -21,6 +21,16 @@ public class TagUEvent
     {
         _methods.Invoke();
     }
+
+	//리스트 스택 변환
+	public static Stack<TagUEvent> ListToStack(List<TagUEvent> list)
+	{
+		Stack<TagUEvent> stack = new Stack<TagUEvent>();
+
+		for (int i = 0; i < list.Count; i++)
+			stack.Push(list[i]);
+		return stack;
+	}
 }
 
 [System.Serializable]
