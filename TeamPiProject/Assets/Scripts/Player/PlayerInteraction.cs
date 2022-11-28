@@ -111,7 +111,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         bool isExist = false;
 
         // 범위 내에 존재하는지 검사
-        if (_curCardData._cardItem._methods[0]._tag != "") // 즉발형인 경우는 제외
+        if (_currentStack.Peek()._tag != "") // 즉발형인 경우는 제외
         {
             PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCardData._cardItem._caster);
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
@@ -234,7 +234,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         InteractEvent iEvent = _currentEvent;
         bool isConsume = true;
 
-        if (curEvent._tag == hitTag) // 이벤트가 발동해야 할 타이밍이라면
+        if (curEvent._tag == hitTag || curEvent._tag == "") // 이벤트가 발동해야 할 타이밍이라면
         {
 			isConsume = DataController._Instance.CheckComsumeAP(iEvent.GetAPCost(this));
             if (isConsume) // ap 검사

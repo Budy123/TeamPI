@@ -13,6 +13,7 @@ public class PlayerManager : SingleTone<PlayerManager>
     [SerializeField] private List<Tile> _startPos;
     public PlayerCharacter _curPlayer;
     public Transform _CharacterParent;
+    public SpecialMoveMethods smMethods;
 
 	[Header("UI")]
 	public Image _smPanel;
@@ -30,25 +31,26 @@ public class PlayerManager : SingleTone<PlayerManager>
             PlayerCharacter character = Instantiate(DontDestroyData._Instance._ChosenCaster[i], _startPos[i].transform.position, Static.QI, _CharacterParent);
             character.SetTile(_startPos[i]); 
             character._statusUI = _statusUIList[i];
-            _players.Add(character);
+            SpecialMoveData smd = _statusUIList[i].gameObject.GetComponent<SpecialMoveData>();
+			smd.SetDesc(character._smDescText);
+            smd._methods = TagUEvent.ListToStack(smMethods.GetMethod(character._casterID)._methods);
+			_players.Add(character);
             AddPlayer(_players[i]);
         }
 
         _smPanel.gameObject.SetActive(false);
-
-        
     }
 
     public void AddPlayer(PlayerCharacter pc)
     {
-        pc.smIndicator._voidSpaceImage = _smPanel;
-        pc.smIndicator._emblemSize.SetUITransform(_emblemRect);
-        pc.smIndicator._emblemUI.SetImage(_emblem);
-        pc.smIndicator._ilustrationSize.SetUITransform(_ilustRect);
-        pc.smIndicator._ilustrationUI.SetImage(_ilust);
-        pc.smIndicator._lineUI.SetImage(_line);
+        pc._smIndicator._voidSpaceImage = _smPanel;
+        pc._smIndicator._emblemSize.SetUITransform(_emblemRect);
+        pc._smIndicator._emblemUI.SetImage(_emblem);
+        pc._smIndicator._ilustrationSize.SetUITransform(_ilustRect);
+        pc._smIndicator._ilustrationUI.SetImage(_ilust);
+        pc._smIndicator._lineUI.SetImage(_line);
 
-        pc.smIndicator.SetUI();
+        pc._smIndicator.SetUI();
     }
 
 

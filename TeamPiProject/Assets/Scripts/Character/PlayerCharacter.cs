@@ -69,7 +69,8 @@ public class PlayerCharacter : Character
     public StatusUI _statusUI;
     private SpecialMoveData _smData;
     [SerializeField] private Sprite _facecut;
-    public SpecialMoveIndicator smIndicator;
+    public SpecialMoveIndicator _smIndicator;
+	public string _smDescText;
 
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;

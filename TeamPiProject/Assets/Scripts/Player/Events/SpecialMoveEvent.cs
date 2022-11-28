@@ -18,7 +18,7 @@ public class SpecialMoveEvent : InteractEvent
 		GameManager._Instance.specialMoveUI.UpdateUI();
 
 		// ÄÆ¾À ¿¬Ãâ
-		PlayerManager._Instance._curPlayer.smIndicator.SetUI();
+		PlayerManager._Instance._curPlayer._smIndicator.SetUI();
 	}
 	public override void FailEvent(PlayerInteraction interactor)
 	{

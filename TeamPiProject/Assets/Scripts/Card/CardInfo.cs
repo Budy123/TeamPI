@@ -53,7 +53,7 @@ public class CardInfo : MonoBehaviour
         _characterImage.sprite = _cardItem._sprite;
         _nameTMP.text = _cardItem._name;
         _descriptionTMP.text = _cardItem._description;
-        _methods = ListToStack(_cardItem._methods);
+        _methods = TagUEvent.ListToStack(_cardItem._methods);
         _costTMP.text = _cardItem._cost.ToString();
         if (!cardItem.isEquip)
         {
@@ -77,16 +77,6 @@ public class CardInfo : MonoBehaviour
 		Image coll = gameObject.GetComponent<Image>();
         coll.raycastTarget = true;
 	}
-
-    //리스트 스택 변환
-    public Stack<TagUEvent> ListToStack(List<TagUEvent> list)
-    {
-        Stack<TagUEvent> stack = new Stack<TagUEvent>();
-
-        for (int i = 0; i < list.Count; i++)
-            stack.Push(list[i]);
-        return stack;
-    }
 
     //카드 동작 부드러운 움직임을 위함
     public void MoveTransform(PosRotSc prs, bool useDotween, float dotweenTime = 0)

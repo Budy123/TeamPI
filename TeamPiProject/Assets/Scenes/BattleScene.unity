@@ -195,6 +195,7 @@ MonoBehaviour:
   - {fileID: 2075625647}
   _curPlayer: {fileID: 0}
   _CharacterParent: {fileID: 1096817362}
+  smMethods: {fileID: 1250147693}
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
   _emblem: {fileID: 2063616726}
@@ -236,7 +237,7 @@ MonoBehaviour:
     _lineUI:
       _uiSprite: {fileID: 0}
   _smUI: {fileID: 0}
-  d: 0
+  testTrigger: 0
 --- !u!1 &74377909
 GameObject:
   m_ObjectHideFlags: 0
@@ -4610,6 +4611,10 @@ PrefabInstance:
       propertyPath: _apUI
       value: 
       objectReference: {fileID: 1593514494}
+    - target: {fileID: 6915886854968378578, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _maxSpecialPoint
+      value: 15
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
 --- !u!1 &1096817361
@@ -4894,6 +4899,85 @@ MonoBehaviour:
   _smGauge:
     _gaugeImage: {fileID: 1473897887}
     _gaugeText: {fileID: 0}
+--- !u!1 &1250147690 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3286521996168388224, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+  m_PrefabInstance: {fileID: 1093478305}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1250147693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250147690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60358ee86484111499825674d816825a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _methods:
+  - _casterId: 1
+    _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1250147693}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: ArrowRain
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+  - _casterId: 2
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1250147693}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: ArrowRain
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+  - _casterId: 3
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+  - _casterId: 4
+    _methods: []
+  - _casterId: 5
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+  - _casterId: 6
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
 --- !u!114 &1258726172 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 854425216262575480, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -7310,18 +7394,6 @@ PrefabInstance:
       propertyPath: _uiOffset.x
       value: 5
       objectReference: {fileID: 0}
-    - target: {fileID: 1056877338, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
-      propertyPath: _desc
-      value: 
-      objectReference: {fileID: 430445311}
-    - target: {fileID: 1056877338, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
-      propertyPath: _descPanel
-      value: 
-      objectReference: {fileID: 820907882}
-    - target: {fileID: 1056877338, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
-      propertyPath: _uiOffset.x
-      value: 5
-      objectReference: {fileID: 0}
     - target: {fileID: 665635260794620133, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: -20
@@ -7329,6 +7401,18 @@ PrefabInstance:
     - target: {fileID: 665635260794620133, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 255
+      objectReference: {fileID: 0}
+    - target: {fileID: 991784104737288088, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _desc
+      value: 
+      objectReference: {fileID: 430445311}
+    - target: {fileID: 991784104737288088, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _descPanel
+      value: 
+      objectReference: {fileID: 820907882}
+    - target: {fileID: 991784104737288088, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _uiOffset.y
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 5502196110471841317, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_Name
@@ -7421,6 +7505,30 @@ PrefabInstance:
     - target: {fileID: 6460658529291696160, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702053528928452865, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _desc
+      value: 
+      objectReference: {fileID: 430445311}
+    - target: {fileID: 7702053528928452865, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _descPanel
+      value: 
+      objectReference: {fileID: 820907882}
+    - target: {fileID: 7702053528928452865, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _uiOffset.y
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702053530065478498, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _desc
+      value: 
+      objectReference: {fileID: 430445311}
+    - target: {fileID: 7702053530065478498, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _descPanel
+      value: 
+      objectReference: {fileID: 820907882}
+    - target: {fileID: 7702053530065478498, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
+      propertyPath: _uiOffset.y
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 7934349948861367327, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
       propertyPath: m_AnchoredPosition.x
