@@ -205,7 +205,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CardEF.bank"
   Name: CardEF
   StudioPath: bank:/EF/CardEF
+<<<<<<< HEAD
   lastModified: 638052681147052145
+=======
+  lastModified: 638052639278169594
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 102496
@@ -281,7 +285,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ShamanEF+BS+Dub.bank"
   Name: ShamanEF+BS+Dub
   StudioPath: bank:/Character/ShamanEF+BS+Dub
+<<<<<<< HEAD
   lastModified: 638052681148341591
+=======
+  lastModified: 638052639277444510
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 493024
@@ -354,7 +362,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ZeusEF.bank"
   Name: ZeusEF
   StudioPath: bank:/Monster/ZeusEF
+<<<<<<< HEAD
   lastModified: 638052681148461620
+=======
+  lastModified: 638052639283178726
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 1002432
@@ -723,7 +735,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/UltOtherEF.bank"
   Name: UltOtherEF
   StudioPath: bank:/EF/UltOtherEF
+<<<<<<< HEAD
   lastModified: 638052681148361602
+=======
+  lastModified: 638052639280698835
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 56032
@@ -851,7 +867,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/KnightEF+BS+Dub.bank"
   Name: KnightEF+BS+Dub
   StudioPath: bank:/Character/KnightEF+BS+Dub
+<<<<<<< HEAD
   lastModified: 638052681147566535
+=======
+  lastModified: 638052639277147038
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 478240
@@ -899,7 +919,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Boss+EndingBS.bank"
   Name: Boss+EndingBS
   StudioPath: bank:/Monster/Boss+EndingBS
+<<<<<<< HEAD
   lastModified: 638052681147042142
+=======
+  lastModified: 638052639281252904
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 9273280
@@ -1000,7 +1024,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CharUltBS.bank"
   Name: CharUltBS
   StudioPath: bank:/BS/CharUltBS
+<<<<<<< HEAD
   lastModified: 638052681147137608
+=======
+  lastModified: 638052639275392592
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 1116480
@@ -1020,7 +1048,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.strings.bank"
   Name: Master.strings
   StudioPath: bank:/Master.strings
+<<<<<<< HEAD
   lastModified: 638052681147936449
+=======
+  lastModified: 638052639274518163
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 9818
@@ -1094,7 +1126,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/RestAS.bank"
   Name: RestAS
   StudioPath: bank:/AS/RestAS
+<<<<<<< HEAD
   lastModified: 638052681148291585
+=======
+  lastModified: 638052639275162541
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 1776352
@@ -1141,7 +1177,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapEF.bank"
   Name: MapEF
   StudioPath: bank:/EF/MapEF
+<<<<<<< HEAD
   lastModified: 638052681147916437
+=======
+  lastModified: 638052639279423097
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 44096
@@ -1323,7 +1363,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyGoatDub.bank"
   Name: EnemyGoatDub
   StudioPath: bank:/Monster/EnemyGoatDub
+<<<<<<< HEAD
   lastModified: 638052681147520425
+=======
+  lastModified: 638052639282557934
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 49440
@@ -1451,7 +1495,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/PlayBeforeEF.bank"
   Name: PlayBeforeEF
   StudioPath: bank:/EF/PlayBeforeEF
+<<<<<<< HEAD
   lastModified: 638052681148181562
+=======
+  lastModified: 638052639279740623
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 167488
@@ -1688,7 +1736,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/RestEF.bank"
   Name: RestEF
   StudioPath: bank:/EF/RestEF
+<<<<<<< HEAD
   lastModified: 638052681148301591
+=======
+  lastModified: 638052639280058841
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 118496
@@ -2008,7 +2060,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MainBS.bank"
   Name: MainBS
   StudioPath: bank:/BS/MainBS
+<<<<<<< HEAD
   lastModified: 638052681147697247
+=======
+  lastModified: 638052639275984666
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 2443520
@@ -2190,7 +2246,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyFlyDub.bank"
   Name: EnemyFlyDub
   StudioPath: bank:/Monster/EnemyFlyDub
+<<<<<<< HEAD
   lastModified: 638052681147504980
+=======
+  lastModified: 638052639281934099
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 38208
@@ -2838,7 +2898,11 @@ MonoBehaviour:
   - {fileID: 4224693062456027461}
   StringsBanks:
   - {fileID: -6063010909545914765}
+<<<<<<< HEAD
   cacheTime: 638052681148461620
+=======
+  cacheTime: 638052639283504654
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   cacheVersion: 131593
 --- !u!114 &16599228356699053
 MonoBehaviour:
@@ -3044,7 +3108,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/WisemanEF+BS+Dub.bank"
   Name: WisemanEF+BS+Dub
   StudioPath: bank:/Character/WisemanEF+BS+Dub
+<<<<<<< HEAD
   lastModified: 638052681148401612
+=======
+  lastModified: 638052639277858853
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 624000
@@ -3118,7 +3186,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EndingEF.bank"
   Name: EndingEF
   StudioPath: bank:/EF/EndingEF
+<<<<<<< HEAD
   lastModified: 638052681147468962
+=======
+  lastModified: 638052639278808943
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 345056
@@ -3192,7 +3264,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/UIEF.bank"
   Name: UIEF
   StudioPath: bank:/EF/UIEF
+<<<<<<< HEAD
   lastModified: 638052681148351598
+=======
+  lastModified: 638052639280378959
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 74848
@@ -3511,7 +3587,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/NarrationDub.bank"
   Name: NarrationDub
   StudioPath: bank:/Narration/NarrationDub
+<<<<<<< HEAD
   lastModified: 638052681147996475
+=======
+  lastModified: 638052639283504654
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 1109216
@@ -3747,7 +3827,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Normal+EliteBS.bank"
   Name: Normal+EliteBS
   StudioPath: bank:/BS/Normal+EliteBS
+<<<<<<< HEAD
   lastModified: 638052681148161551
+=======
+  lastModified: 638052639276209753
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 2834592
@@ -3820,7 +3904,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyRandomDub.bank"
   Name: EnemyRandomDub
   StudioPath: bank:/Monster/EnemyRandomDub
+<<<<<<< HEAD
   lastModified: 638052681147530721
+=======
+  lastModified: 638052639282863241
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 43136
@@ -3840,7 +3928,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyGhostDub.bank"
   Name: EnemyGhostDub
   StudioPath: bank:/Monster/EnemyGhostDub
+<<<<<<< HEAD
   lastModified: 638052681147510120
+=======
+  lastModified: 638052639282248445
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 54336
@@ -4048,7 +4140,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/DungeonBS.bank"
   Name: DungeonBS
   StudioPath: bank:/BS/DungeonBS
+<<<<<<< HEAD
   lastModified: 638052681147433111
+=======
+  lastModified: 638052639275758485
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 5155360
@@ -4203,7 +4299,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.bank"
   Name: Master
   StudioPath: bank:/Master
+<<<<<<< HEAD
   lastModified: 638052681147926439
+=======
+  lastModified: 638052639274488153
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 1036
@@ -4250,7 +4350,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CharOtherEF.bank"
   Name: CharOtherEF
   StudioPath: bank:/EF/CharOtherEF
+<<<<<<< HEAD
   lastModified: 638052681147062155
+=======
+  lastModified: 638052639278487715
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 45312
@@ -4297,7 +4401,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ArcherEF+BS+Dub.bank"
   Name: ArcherEF+BS+Dub
   StudioPath: bank:/Character/ArcherEF+BS+Dub
+<<<<<<< HEAD
   lastModified: 638052681146496713
+=======
+  lastModified: 638052639276533535
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 534912
@@ -4480,7 +4588,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/BerserkerEF+BS+Dub.bank"
   Name: BerserkerEF+BS+Dub
   StudioPath: bank:/Character/BerserkerEF+BS+Dub
+<<<<<<< HEAD
   lastModified: 638052681146546729
+=======
+  lastModified: 638052639276848465
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 795168
@@ -4852,7 +4964,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EventEF.bank"
   Name: EventEF
   StudioPath: bank:/EF/EventEF
+<<<<<<< HEAD
   lastModified: 638052681147535849
+=======
+  lastModified: 638052639279123140
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 42816
@@ -4926,7 +5042,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyBasicEF.bank"
   Name: EnemyBasicEF
   StudioPath: bank:/Monster/EnemyBasicEF
+<<<<<<< HEAD
   lastModified: 638052681147494679
+=======
+  lastModified: 638052639281618313
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 403552
@@ -5055,7 +5175,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapAS.bank"
   Name: MapAS
   StudioPath: bank:/AS/MapAS
+<<<<<<< HEAD
   lastModified: 638052681147906436
+=======
+  lastModified: 638052639274958405
+>>>>>>> parent of 015dd5fd (Revert "Merge branch 'SpecialMove' into Develop")
   FileSizes:
   - Name: Desktop
     Value: 4049376

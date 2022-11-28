@@ -26,11 +26,12 @@ public class TextParser : MonoBehaviour
 	private void Start()
 	{
 		// 캐스터 테이블 할당
-		_casterTable.Add("Archer", 1);
-		_casterTable.Add("Berserker", 2);
+		_casterTable.Add("Berserker", 1);
+		_casterTable.Add("Archer", 2);
 		_casterTable.Add("Knight", 3);
-		_casterTable.Add("Shaman", 4);
-		_casterTable.Add("WiseMan", 5);
+		_casterTable.Add("Wizard", 4);
+		_casterTable.Add("Shaman", 5);
+		_casterTable.Add("WiseMan", 6);
 
 		_cardDatas.items.Clear();
 		ParseCardData(_cardDataName);

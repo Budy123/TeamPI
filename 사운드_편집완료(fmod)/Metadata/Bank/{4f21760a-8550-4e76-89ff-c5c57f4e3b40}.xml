@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Bank" id="{4f21760a-8550-4e76-89ff-c5c57f4e3b40}">
+		<property name="name">
+			<value>ArcherEF+BS+Dub</value>
+		</property>
+		<relationship name="folder">
+			<destination>{75d129ab-ff45-4d12-8173-b0666372b93c}</destination>
+		</relationship>
+	</object>
+</objects>

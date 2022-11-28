@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{a3bbe1c1-672f-44e6-81fd-345464b381e0}">
+		<property name="assetPath">
+			<value>Narration_Scene#1_2.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>12.173061224489796</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2b2e4e0a-7f83-4e30-818a-0e594d9a4b95}</destination>
+		</relationship>
+	</object>
+</objects>

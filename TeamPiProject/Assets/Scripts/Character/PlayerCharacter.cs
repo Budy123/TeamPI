@@ -27,9 +27,11 @@ public class PlayerCharacter : Character
             [SerializeField] private float _posX;
             [SerializeField] private float _posY;
             private RectTransform _ui;
+            public RectTransform _uiRect { get { return _ui; } }
 
             public void SetUITransform(RectTransform rect) { _ui = rect; }
             public void SetUI() { _ui.sizeDelta = new Vector2(_width, _height); _ui.anchoredPosition = new Vector2(_posX, _posY); }
+			public void SetPos(Vector2 pos) { _posX = pos.x; _posY = pos.y; }
         }
 
         [Range(0, 1)] public float _voidSpaceOpacity;
@@ -88,7 +90,7 @@ public class PlayerCharacter : Character
         base.Update();
     }
 
-    public override void HitCharacter(Character attacker, float damage)
+    public override float HitCharacter(Character attacker, float damage)
     {
         Debug.Log("공격 계산");
 
@@ -108,6 +110,8 @@ public class PlayerCharacter : Character
         _CurrentHp -= remainDamage; // 실제 체력 차감
 
         _statusUI.UpdateUI(this);
+
+		return finalDamage;
     }
 
     public void AddSheild(float shieldValue)

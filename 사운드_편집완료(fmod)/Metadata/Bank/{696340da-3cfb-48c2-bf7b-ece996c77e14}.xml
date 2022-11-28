@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Bank" id="{696340da-3cfb-48c2-bf7b-ece996c77e14}">
+		<property name="name">
+			<value>BerserkerEF+BS+Dub</value>
+		</property>
+		<relationship name="folder">
+			<destination>{75d129ab-ff45-4d12-8173-b0666372b93c}</destination>
+		</relationship>
+	</object>
+</objects>
