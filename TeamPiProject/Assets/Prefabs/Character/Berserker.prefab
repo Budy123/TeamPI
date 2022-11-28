@@ -219,4 +219,4 @@ MonoBehaviour:
     _lineUI:
       _uiSprite: {fileID: 0}
   _canShamanSave: 1
-  _casterID: 2
+  _casterID: 1

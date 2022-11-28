@@ -228,4 +228,10 @@ public class Character : MonoBehaviour
         obj.GetComponent<BuffInfo>().Init(character, type, round);
         obj.GetComponent<UnityEngine.UI.Image>().sprite = BuffPanel._Instance._buffIcons[icon];
     }
+
+    public void SetTile(Tile tile)
+    {
+        _curTile = tile;
+        tile._ObjectOnTile = gameObject;
+    }
 }

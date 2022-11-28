@@ -10,8 +10,9 @@ public class PlayerManager : SingleTone<PlayerManager>
     [SerializeField] private List<PlayerCharacter> _players = new List<PlayerCharacter>();
     public List<PlayerCharacter> _PlayersList { get { return _players; } }
     [SerializeField] private List<StatusUI> _statusUIList = new List<StatusUI>();
-    [SerializeField] private List<Transform> _startPos;
+    [SerializeField] private List<Tile> _startPos;
     public PlayerCharacter _curPlayer;
+    public Transform _CharacterParent;
 
 	[Header("UI")]
 	public Image _smPanel;
@@ -23,9 +24,11 @@ public class PlayerManager : SingleTone<PlayerManager>
 
 	private void Start()
 	{
+        _players.Clear();
         for (int i = 0; i< DontDestroyData._Instance._ChosenCaster.Count; i++)
         {
-            PlayerCharacter character = Instantiate(DontDestroyData._Instance._ChosenCaster[i], _startPos[i].transform.position, Static.QI, _startPos[i]);
+            PlayerCharacter character = Instantiate(DontDestroyData._Instance._ChosenCaster[i], _startPos[i].transform.position, Static.QI, _CharacterParent);
+            character.SetTile(_startPos[i]); 
             character._statusUI = _statusUIList[i];
             _players.Add(character);
             AddPlayer(_players[i]);
@@ -51,11 +54,11 @@ public class PlayerManager : SingleTone<PlayerManager>
 
     public PlayerCharacter GetPlayer(int casterID)
     {
-        for(int i = 0; i < DontDestroyData._Instance._ChosenCaster.Count; i++)
+        for(int i = 0; i < _players.Count; i++)
         {
-            if(DontDestroyData._Instance._ChosenCaster[i]._casterID == casterID)
+            if (_players[i]._casterID == casterID)
             {
-                return DontDestroyData._Instance._ChosenCaster[i];
+                return _players[i];
             }
         }
 
@@ -65,7 +68,7 @@ public class PlayerManager : SingleTone<PlayerManager>
 
     public void SetPlayer(PlayerCharacter pc)
     {
-        if (DontDestroyData._Instance._ChosenCaster.Contains(pc))
+        if (_players.Contains(pc))
         {
             _curPlayer = pc;
         }

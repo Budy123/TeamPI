@@ -185,7 +185,16 @@ MonoBehaviour:
   - {fileID: 694021746}
   - {fileID: 2143281303}
   - {fileID: 1391540818}
+  _statusUIList:
+  - {fileID: 2022640162}
+  - {fileID: 305287457}
+  - {fileID: 5502196109162951692}
+  _startPos:
+  - {fileID: 1156678741}
+  - {fileID: 958656240}
+  - {fileID: 2075625647}
   _curPlayer: {fileID: 0}
+  _CharacterParent: {fileID: 1096817362}
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
   _emblem: {fileID: 2063616726}
@@ -204,9 +213,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2f85f2b2ef7250469c4c70f3c3f7e07, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 1000
-  _minSpeedRatio: 0.9
-  _maxSpeedRatio: 5
+  _speed: 0
+  _minSpeedRatio: 0
+  _maxSpeedRatio: 0
   _smIndic:
     _voidSpaceOpacity: 0
     _voidSpaceImage: {fileID: 0}
@@ -226,7 +235,7 @@ MonoBehaviour:
       _uiSprite: {fileID: 0}
     _lineUI:
       _uiSprite: {fileID: 0}
-  _smUI: {fileID: 1234093630}
+  _smUI: {fileID: 0}
   d: 0
 --- !u!1 &74377909
 GameObject:
@@ -1567,26 +1576,26 @@ MonoBehaviour:
     - _name: CardSelect
       _soundEvent:
         Guid:
-          Data1: -477288979
-          Data2: 1233124062
-          Data3: -657850719
-          Data4: -1843589842
+          Data1: 865558958
+          Data2: 1234193870
+          Data3: -821864034
+          Data4: -1253004597
         Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardSelect"
     - _name: CardUse
       _soundEvent:
         Guid:
-          Data1: 574007614
-          Data2: 1220077292
-          Data3: -1573512039
-          Data4: 17315845
+          Data1: 478826850
+          Data2: 1339894730
+          Data3: 979359419
+          Data4: 545025987
         Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardUse"
     - _name: CardDraw
       _soundEvent:
         Guid:
-          Data1: 577325047
-          Data2: 1250809441
-          Data3: 2027751597
-          Data4: -1657888075
+          Data1: 1623052641
+          Data2: 1091878080
+          Data3: -506288216
+          Data4: -2133598378
         Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardDraw"
 --- !u!4 &534287241
 Transform:
@@ -2413,6 +2422,7 @@ MonoBehaviour:
   _moveCount: 1
   _attackRange: 1
   _attackType: 0
+  _curTarget: {fileID: 0}
 --- !u!61 &543406050
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3207,7 +3217,7 @@ MonoBehaviour:
   LoadEvent: 1
   UnloadEvent: 0
   Banks:
-  - BGM_03Battle
+  - Normal+EliteBS
   CollisionTag: 
   PreloadSamples: 0
 --- !u!114 &657040771
@@ -7211,6 +7221,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shaman_originalNoMulti
       objectReference: {fileID: 0}
+    - target: {fileID: 4132605168624800130, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800154, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: _statusUI
       value: 
@@ -7456,6 +7470,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Archer_NoMulti
       objectReference: {fileID: 0}
+    - target: {fileID: 8002592578034670506, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8002592578034670507, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
       propertyPath: m_RootOrder
       value: 4
@@ -7524,6 +7542,10 @@ PrefabInstance:
     - target: {fileID: 9118276739351610422, guid: c291146cf003bf74e910b735f2f92444, type: 3}
       propertyPath: m_Name
       value: Knight_NoMulti
+      objectReference: {fileID: 0}
+    - target: {fileID: 9118276739351610422, guid: c291146cf003bf74e910b735f2f92444, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9118276739351610423, guid: c291146cf003bf74e910b735f2f92444, type: 3}
       propertyPath: m_RootOrder

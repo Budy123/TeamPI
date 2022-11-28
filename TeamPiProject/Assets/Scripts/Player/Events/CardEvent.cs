@@ -42,10 +42,10 @@ public class CardEvent : InteractEvent
 				if(param != null)
 				{
 					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-					PathFinder._Instance.DrawRange(nodes, Color.green, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
 				}
 				
-				pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}
 

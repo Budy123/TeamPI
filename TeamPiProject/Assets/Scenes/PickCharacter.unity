@@ -2362,11 +2362,11 @@ MonoBehaviour:
   - {fileID: 508447013}
   _characterList:
   - {fileID: 0}
-  - {fileID: 9121146583811254970, guid: 912b7041f3381964a970633b6ecb9ec1, type: 3}
   - {fileID: 7362032292755172916, guid: 8dedf3df80b966443b3b673695a2e58f, type: 3}
-  - {fileID: 1267555134745356885, guid: c19e533413714af46a16e8dab1a0baa0, type: 3}
+  - {fileID: 8002592578034670504, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
+  - {fileID: 9118276739351610420, guid: c291146cf003bf74e910b735f2f92444, type: 3}
   - {fileID: 0}
-  - {fileID: 3305674680734760703, guid: e0860a9884fd1ee4ea58ce3c20d3ff26, type: 3}
+  - {fileID: 4132605168624800154, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
   - {fileID: 3118170920614343325, guid: 1e4a3332541c4e54485e34189dc706d4, type: 3}
   _unReadyUI: {fileID: 1148808066}
   _overReadyUI: {fileID: 1493623284}
@@ -3118,7 +3118,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa32e95877a93e8439c2b4b74e5fcea4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _casterID: 2
+  _casterID: 1
   _isPicked: 0
   _gradation: {fileID: 1755242068}
   _description: {fileID: 684822971}
@@ -4838,7 +4838,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa32e95877a93e8439c2b4b74e5fcea4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _casterID: 1
+  _casterID: 2
   _isPicked: 0
   _gradation: {fileID: 281176169}
   _description: {fileID: 1215195500}

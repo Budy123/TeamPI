@@ -221,7 +221,7 @@ MonoBehaviour:
     _lineUI:
       _uiSprite: {fileID: 21300000, guid: 690f48122f903064b83af4f57d1f878a, type: 3}
   _canShamanSave: 1
-  _casterID: 1
+  _casterID: 2
 --- !u!114 &8002592578034670498
 MonoBehaviour:
   m_ObjectHideFlags: 0

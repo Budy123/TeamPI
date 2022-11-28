@@ -354,7 +354,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     {
         if (_curSelectedCharacter != null)
         {
-            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
+            //_curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = false;
             _curSelectedCharacter = null;
         }
 
@@ -381,7 +381,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, Color.green, moveCount, true);
+            PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true);
             _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
             _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }
