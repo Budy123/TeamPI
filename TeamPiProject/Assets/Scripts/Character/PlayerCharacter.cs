@@ -74,6 +74,11 @@ public class PlayerCharacter : Character
 
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;
+	
+	[Header("State Option")]
+	[SerializeField] Sprite _tombSprite;
+	[SerializeField] MeshRenderer _spineRenderer;
+	[SerializeField] SpriteRenderer _tombRenderer;
 
     public int _casterID;
 
@@ -124,7 +129,21 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
     }
 
+	public override void ReviveProc(int revivalHP, bool isFullHP = false)
+	{
+		base.ReviveProc(revivalHP, isFullHP);
+		_tombRenderer.enabled = false;
+		_spineRenderer.enabled = true;
+		PlayerManager._Instance._diedPlayerCount--;
+	}
 
+	public override void DeathProc()
+	{
+		base.DeathProc();
+		_tombRenderer.enabled = true;
+		_spineRenderer.enabled = false;
+		PlayerManager._Instance._diedPlayerCount++;
+	}
 
 	#region BuffSystem
 
