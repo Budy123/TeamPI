@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 3118170920614343325}
   m_Layer: 3
   m_Name: Wiseman
-  m_TagString: Character
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -188,7 +188,11 @@ MonoBehaviour:
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
-  _buffList: []
+  _getBuffList: []
+  _isGetWeakness: 0
+  _isGetStunned: 0
+  _isGetImmortality: 0
+  _isGetInvincibility: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
@@ -199,7 +203,7 @@ MonoBehaviour:
   _currentShield: 0
   _statusUI: {fileID: 0}
   _facecut: {fileID: 21300000, guid: f7220ad4730588a4a8cb4d9ffe53c5d9, type: 3}
-  smIndicator:
+  _smIndicator:
     _voidSpaceOpacity: 0
     _voidSpaceImage: {fileID: 0}
     _ilustrationSize:
@@ -218,5 +222,6 @@ MonoBehaviour:
       _uiSprite: {fileID: 0}
     _lineUI:
       _uiSprite: {fileID: 0}
+  _smDescText: 
   _canShamanSave: 1
   _casterID: 6

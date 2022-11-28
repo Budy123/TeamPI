@@ -133,6 +133,41 @@ public class PathFinder : SingleTone<PathFinder>
         return null;
     }
 
+    public Enemy EnemyInDistance(Vector3 origin, int tileCount)
+    {
+        int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
+        int yCount = tileCount; // // 최대 y타일 수는 yCount * 2 + 1
+        int topLeftX = yCount - xCount; // 범위 내 타일 중, 가장 윗 줄의 가장 왼쪽 타일
+
+        origin += _mapPos; // 맵의 위치에 따른 보정
+
+        int length = yCount * 2 + 1;
+        Node[,] nodes = new Node[length, length];
+
+        for (int y = yCount; y >= -yCount; y--)
+        {
+            int usingY = (y >= 0) ? y : -y;
+            int initX = usingY - tileCount + topLeftX; // x 시작 값 지정용
+            for (int x = initX; x <= -initX; x += 2)
+            {
+                Collider2D[] objs = Physics2D.OverlapCircleAll(new Vector2(origin.x + x, origin.y + y), 0.05f, _tileLayer); // 해당 위치 타일 검사
+                for (int objIndex = 0; objIndex < objs.Length; objIndex++)
+                {
+                    if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
+                    {
+                        Tile tile = objs[objIndex].gameObject.GetComponent<Tile>();
+                        if (tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Character"))
+                        {
+                            PlayerCharacter obj = tile._ObjectOnTile.GetComponent<PlayerCharacter>();
+                            return obj;
+                        }
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
     // 경로 계산
     public void CalculatePath(Node[,] nodes, Pos origin, Pos target, int range)
     {

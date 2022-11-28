@@ -136,6 +136,7 @@ GameObject:
   - component: {fileID: 4375357}
   - component: {fileID: 4375358}
   - component: {fileID: 4375359}
+  - component: {fileID: 4375360}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -253,6 +254,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _itemSObject: {fileID: 11400000, guid: 69bbe0510e5bb244d8a1e68403c95631, type: 2}
   _buffPrefab: {fileID: 2625947519656957696, guid: e1a6e91c1d43fc644a05757426473a83, type: 3}
+--- !u!114 &4375360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4375354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 917dafed3b73f4744a51623e8c764d23, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _curTurn: 0
+  _round: 0
 --- !u!1 &74377909
 GameObject:
   m_ObjectHideFlags: 0
@@ -3045,7 +3060,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 646400839}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4375360}
+        m_TargetAssemblyTypeName: TurnManager, Assembly-CSharp
+        m_MethodName: SetEnemyTurn
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &646400839
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7326,7 +7353,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800130, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800154, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: _statusUI
@@ -7599,7 +7626,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8002592578034670506, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8002592578034670507, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
       propertyPath: m_RootOrder
@@ -7672,7 +7699,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9118276739351610422, guid: c291146cf003bf74e910b735f2f92444, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9118276739351610423, guid: c291146cf003bf74e910b735f2f92444, type: 3}
       propertyPath: m_RootOrder

@@ -124,6 +124,8 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
     }
 
+
+
 	#region BuffSystem
 
 	public void GetDmgBuff(Character target, float damage)
@@ -142,12 +144,12 @@ public class PlayerCharacter : Character
 			case 0:
 				break;
 			case 1:
-				//Archer
-				ArcherPassive();
+				//Berserker
+				BerserkerPassive();
 				break;
 			case 2:
-				//Berserker
-				BerserkerPassive(30);
+				//Archer
+				ArcherPassive();
 				break;
 			case 3:
 				//Knight
@@ -170,15 +172,20 @@ public class PlayerCharacter : Character
 		}
 	}
 
-	private void ArcherPassive()
-	{
-		//전투 시작할 때 적 랜덤 1인에게 타겟팅이 되고, 그 적에겐 추가 대미지가 붙는다.
-	}
 
-	private void BerserkerPassive(float limit)
+	private void BerserkerPassive()
 	{
-		if (_CurrentHp < limit) //일정 이하 수치로 체력 내려갈 경우
+		if (_CurrentHp < _MaxHp * 0.5) //일정 이하 수치로 체력 내려갈 경우
 		{
+			//턴 시작시 카드 추가 수급 가능
+			if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
+			{
+				Debug.Log("Berserker Passive : 카드 추가 수급");
+				CardManager._Instance.CardToHand(1);
+			}
+		}
+		if(_CurrentHp < _MaxHp * 0.25)
+        {
 			//턴 시작시 카드 추가 수급 가능
 			if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 			{
@@ -188,10 +195,23 @@ public class PlayerCharacter : Character
 		}
 	}
 
+	private void ArcherPassive()
+	{
+		//플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
+
+		Enemy obj = null;
+		obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
+		BuffManager._Instance.ActiveBuff(0, 1, obj);
+	}
+
 	private void KnightPassive(float value)
 	{
 		//게임 시작시 자신에게 쉴드 부여
-		this.AddSheild(value);
+		if(TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
+        {
+			_currentShield = 0;
+			this.AddSheild(value);
+		}
 	}
 
 	private void ShamanPassive()
@@ -212,7 +232,10 @@ public class PlayerCharacter : Character
 		//스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
 		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 		{
-
+			PlayerCharacter obj = null;
+			obj = PathFinder._Instance.WhichInDistance(this.transform.position, 1);
+			obj.DamagedCharacter(-8);
+			this.DamagedCharacter(-8);
 		}
 	}
 

@@ -9,7 +9,7 @@ public class EnemyReadyState : EnemyState
 	public override void BeginState(Enemy _enemy)
 	{
 		_enemy._curTarget = null;
-		
+
 	}
 
 	public override void EndState(Enemy _enemy)

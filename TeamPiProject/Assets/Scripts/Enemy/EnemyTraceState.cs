@@ -39,7 +39,7 @@ public class EnemyTraceState : EnemyState
 
     public PlayerCharacter FindShortestC(Enemy _enemy)
     {
-        List<GameObject> foundObjects = new List<GameObject>(GameObject.FindGameObjectsWithTag("Character"));
+        List<GameObject> foundObjects = new List<GameObject>(GameObject.FindGameObjectsWithTag("Player"));
         List<PlayerCharacter> foundChar = new List<PlayerCharacter>();
         PlayerCharacter character;
         float shortDis;
