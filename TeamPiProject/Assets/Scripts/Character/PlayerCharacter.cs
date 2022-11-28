@@ -199,9 +199,8 @@ public class PlayerCharacter : Character
 	{
 		//플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
 
-		Enemy obj = null;
-		obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
-		BuffManager._Instance.ActiveBuff(0, 1, obj);
+/*		Enemy obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
+		BuffManager._Instance.ActiveBuff(0, 1, obj);*/
 	}
 
 	private void KnightPassive(float value)
