@@ -142,7 +142,7 @@ public class PlayerCharacter : Character
 		base.ReviveProc(revivalHP, isFullHP);
 		_tombRenderer.enabled = false;
 		_spineRenderer.enabled = true;
-		PlayerManager._Instance._diedPlayerCount--;
+		PlayerManager._Instance._DiedPlayerCount--;
 	}
 
 	public override void DeathProc()
@@ -150,7 +150,7 @@ public class PlayerCharacter : Character
 		base.DeathProc();
 		_tombRenderer.enabled = true;
 		_spineRenderer.enabled = false;
-		PlayerManager._Instance._diedPlayerCount++;
+		PlayerManager._Instance._DiedPlayerCount++;
 	}
 
 	#region BuffSystem
