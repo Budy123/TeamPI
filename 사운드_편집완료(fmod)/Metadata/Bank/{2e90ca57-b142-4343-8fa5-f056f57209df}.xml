@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Bank" id="{2e90ca57-b142-4343-8fa5-f056f57209df}">
+		<property name="name">
+			<value>WisemanEF+BS+Dub</value>
+		</property>
+		<relationship name="folder">
+			<destination>{75d129ab-ff45-4d12-8173-b0666372b93c}</destination>
+		</relationship>
+	</object>
+</objects>

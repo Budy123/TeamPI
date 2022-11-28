@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Bank" id="{5e3dcf61-c38a-42c0-aabb-6956554c2a20}">
+		<property name="name">
+			<value>EnemyRandomDub</value>
+		</property>
+		<relationship name="folder">
+			<destination>{614e7dd7-efd0-4aec-8d6c-af0a9a4e6865}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{680d279a-001a-4f2a-a7b2-82c6ee124822}">
+		<property name="assetPath">
+			<value>Character_Archer_SpecialMove2.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>2.3248979591836734</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2b2e4e0a-7f83-4e30-818a-0e594d9a4b95}</destination>
+		</relationship>
+	</object>
+</objects>

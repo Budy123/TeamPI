@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EventFolder" id="{4f8baecd-6272-48b7-9846-215c401eebde}">
+		<property name="name">
+			<value>효과음</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c2982372-b856-4d05-a9d9-377a0741221f}</destination>
+		</relationship>
+	</object>
+</objects>
