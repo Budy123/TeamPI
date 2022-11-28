@@ -7,39 +7,6 @@ using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 
-/*[SerializeField]
-public abstract class Condition
-{
-    public enum ConditionType
-    {
-        Attack, Defense, PreTurn
-    }
-
-    public int _round = 1;
-    public ConditionType _type;
-    public abstract void ProcCondition();
-}
-
-public class TurnCondition : Condition
-{
-    TurnCondition() { _type = ConditionType.PreTurn; }
-
-    public override void ProcCondition()
-    {
-        throw new NotImplementedException();
-    }
-}
-
-public class BattleCondition : Condition
-{
-    public float _buffValue = 0f;
-
-    BattleCondition() { _type = ConditionType.Attack; }
-    public override void ProcCondition()
-    {
-        throw new NotImplementedException();
-    }
-}*/
 
 [RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
@@ -59,10 +26,19 @@ public class Character : MonoBehaviour
     [SerializeField] private float _maxDamage = 100f;
 
     public float _CurrentDamage { get { return _currentDamage; } set { _currentDamage = Mathf.Clamp(value, 0, _maxDamage); } }
+    public float _OriginDamage { get { return _originDamage; } }
+
     //[SerializeField] public List<Condition> _conditions;
 
     [Header("Condition option")]
-    public List<BuffInfo> _buffList = new List<BuffInfo>();
+    public List<BuffInfo> _getBuffList = new List<BuffInfo>();
+    public bool _isGetWeakness = false; //약점
+    //public bool _isGetWeak = false;     //약화
+    public bool _isGetStunned = false;  //기절
+    //public bool _isGetStronger = false; //강화
+    public bool _isGetImmortality = false; //불사
+    public bool _isGetInvincibility = false; //무적
+    //public bool _isGetDefense = false; //방어
 
     // 이동 관련
     [Header("Moving option")]
@@ -114,11 +90,11 @@ public class Character : MonoBehaviour
             //RegistTargetForMoving(testTarget);
             testTrigger = false;
         }
-    }
 
-    private void Awake()
-    {
-        
+        BuffManager._Instance.DeActiveBuff(this);
+        if (_isGetImmortality)
+            if(_currentHp <= 1)
+                _currentHp = 1;
     }
 
     public void RegistTargetForMoving(Tile target)
@@ -128,11 +104,16 @@ public class Character : MonoBehaviour
             _curTile._ObjectOnTile = null;
         }
 
-        //_targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
-        _target = target.gameObject;
-        target._ObjectOnTile = gameObject;
-        _curTile = target;
-        _isMoving = true;
+        if (_isGetStunned) //기절 검사
+            return;
+        else
+        {
+            //_targetPos = (Vector2)target.transform.position + (Vector2.up * _yCorrectionValue);
+            _target = target.gameObject;
+            target._ObjectOnTile = gameObject;
+            _curTile = target;
+            _isMoving = true;
+        }
     }
 
     public void ExchangePosition(GameObject target, bool targetIsCharacter)
@@ -171,7 +152,7 @@ public class Character : MonoBehaviour
 
         float finalDamage = damage;
 
-		// 피격 데미지 처리(피격 데미지 감소 등)
+		
 		DamagedCharacter(finalDamage);
 
         return finalDamage;
@@ -179,7 +160,10 @@ public class Character : MonoBehaviour
 
     public virtual float AttackCharacter(Character defenser, float damage)
     {
-        // 공격 데미지 처리(데미지 뻥튀기 버프 등)
+        if(_isGetWeakness)
+            damage += damage / 2;
+        if (_isGetInvincibility)
+            damage = 0;
 
         return defenser.HitCharacter(this, damage);
     }
@@ -219,14 +203,6 @@ public class Character : MonoBehaviour
         {
             RegistTargetForMoving(tile);
         }
-    }
-
-    public void CreateBuff(Character character, int type, int round, int icon)
-    {
-        GameObject obj = Instantiate(BuffPanel._Instance._buffPrefab, BuffPanel._Instance._buffPanel.position, Static.QI, transform);
-        obj.GetComponent<RectTransform>().anchoredPosition = BuffPanel._Instance._buffPanel.anchoredPosition;
-        obj.GetComponent<BuffInfo>().Init(character, type, round);
-        obj.GetComponent<UnityEngine.UI.Image>().sprite = BuffPanel._Instance._buffIcons[icon];
     }
 
     public void SetTile(Tile tile)
