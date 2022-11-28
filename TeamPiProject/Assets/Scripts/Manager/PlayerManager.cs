@@ -14,6 +14,7 @@ public class PlayerManager : SingleTone<PlayerManager>
     public PlayerCharacter _curPlayer;
     public Transform _CharacterParent;
     public SpecialMoveMethods smMethods;
+    public int _diedPlayerCount;
 
 	[Header("UI")]
 	public Image _smPanel;
