@@ -303,8 +303,6 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 if(_curCardData == null)
                 {
                     CardInfo info = _hoverObj.GetComponent<CardInfo>();
-                    info._emitter.EventReference = CardManager._Instance._soundEvents.GetSoundEventData("CardSelect")._soundEvent;
-                    info._emitter.Play();
                     CardManager._Instance.GetCardEnlarge(info);
                 }
                 /*else if(_curCardData.gameObject == _hoverObj)

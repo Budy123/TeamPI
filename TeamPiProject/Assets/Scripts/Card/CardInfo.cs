@@ -17,10 +17,8 @@ public class CardInfo : MonoBehaviour
     [SerializeField] Text _descriptionTMP; //설명
     [SerializeField] Text _costTMP;
 
-    [SerializeField] Color _defaultColor;
-    [SerializeField] Color _equipColor;
-
-    public FMODUnity.StudioEventEmitter _emitter;
+    [SerializeField] Color defaultColor;
+    [SerializeField] Color equipColor;
 
     public Stack<TagUEvent> _methods; //기능 함수
 
@@ -57,26 +55,17 @@ public class CardInfo : MonoBehaviour
         _costTMP.text = _cardItem._cost.ToString();
         if (!cardItem.isEquip)
         {
-            _descriptionTMP.color = _defaultColor;
+            _descriptionTMP.color = defaultColor;
 			_emblemImage.sprite = _cardItem._emblemSprite;
 		}
         else
         {
-            _descriptionTMP.color = _equipColor;
+            _descriptionTMP.color = equipColor;
         }
         _emblemImage.gameObject.SetActive(!cardItem.isEquip);
         _cardFrame.sprite = cardItem.isEquip ? CardManager._Instance._equipmentCardFrameSprite : CardManager._Instance._jobCardFrameSprite;
-
-        Image coll = gameObject.GetComponent<Image>();
-		coll.raycastTarget = false;
-        Invoke("SetCollider", 0.25f);
     }
 
-    public void SetCollider()
-    {
-		Image coll = gameObject.GetComponent<Image>();
-        coll.raycastTarget = true;
-	}
 
     //리스트 스택 변환
     public Stack<TagUEvent> ListToStack(List<TagUEvent> list)

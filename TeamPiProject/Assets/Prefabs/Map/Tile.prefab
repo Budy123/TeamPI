@@ -73,8 +73,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 7cbc35c241111614c960ae4318377b51, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 21300000, guid: 9a34a5d1c97fa55478bdf7655b3f9c2f, type: 3}
+  m_Color: {r: 0.17254902, g: 0.17163582, b: 0.17163582, a: 0.6627451}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 1
@@ -118,7 +118,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.9, y: 3.65}
+    oldSize: {x: 5, y: 4}
     newSize: {x: 1.38, y: 1.08}
     adaptiveTilingThreshold: 0.5
     drawMode: 1

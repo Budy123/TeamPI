@@ -3,7 +3,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Runtime.InteropServices.WindowsRuntime;
-using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 using UnityEngine;
 
@@ -150,44 +149,27 @@ public class Character : MonoBehaviour
             
         if (targetIsCharacter)
         {
-            // 타일 교체
-            Character t = target.GetComponent<Character>();
-            Tile curTile = _curTile;
-            _curTile = t._curTile;
-            t._curTile = curTile;
-
-            // 타겟 위치 교체
             target.transform.position = pos;
-
-            // 타일 위의 오브젝트 교체
-            _curTile._ObjectOnTile = gameObject;
-            t._curTile._ObjectOnTile = target;
         }
     }
 
-    public virtual float HitCharacter(Character attacker, float damage)
+    public virtual void HitCharacter(Character attacker, float damage)
     {
         Debug.Log("공격 계산");
 
         float finalDamage = damage;
 
-		// 피격 데미지 처리(피격 데미지 감소 등)
-		DamagedCharacter(finalDamage);
+        // 피격 데미지 처리(피격 데미지 감소 등)
 
-        return finalDamage;
+        _currentHp -= finalDamage;
     }
 
-    public virtual float AttackCharacter(Character defenser, float damage)
+    public virtual void AttackCharacter(Character defenser, float damage)
     {
         // 공격 데미지 처리(데미지 뻥튀기 버프 등)
 
-        return defenser.HitCharacter(this, damage);
+        defenser.HitCharacter(this, damage);
     }
-
-    public virtual void DamagedCharacter(float damage)
-    {
-		_currentHp -= damage;
-	}
 
     // 본 메소드는 attacker가 한 칸 범위에 있을 때를 상정하고 제작함
     public void KnockBack(Transform attacker, int count)

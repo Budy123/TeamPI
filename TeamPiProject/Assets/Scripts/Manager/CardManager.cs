@@ -25,8 +25,6 @@ public class CardManager : SingleTone<CardManager>
     public Sprite _jobCardFrameSprite;
     public Sprite _equipmentCardFrameSprite;
 
-    public SoundManager.SoundEventDatas _soundEvents;  
-
     CardInfo _selectCard;
 
     void Start()
