@@ -3115,6 +3115,7 @@ MonoBehaviour:
   _isPicked: 0
   _gradation: {fileID: 1755242068}
   _description: {fileID: 684822971}
+  _isActive: 1
 --- !u!65 &508447014
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4835,6 +4836,7 @@ MonoBehaviour:
   _isPicked: 0
   _gradation: {fileID: 281176169}
   _description: {fileID: 1215195500}
+  _isActive: 0
 --- !u!65 &823210172
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8261,6 +8263,7 @@ MonoBehaviour:
   _isPicked: 0
   _gradation: {fileID: 392218760}
   _description: {fileID: 1274214157}
+  _isActive: 0
 --- !u!65 &1301860413
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9166,6 +9169,7 @@ MonoBehaviour:
   _isPicked: 0
   _gradation: {fileID: 1746474121}
   _description: {fileID: 1433973697}
+  _isActive: 0
 --- !u!65 &1410700231
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10352,6 +10356,7 @@ MonoBehaviour:
   _isPicked: 0
   _gradation: {fileID: 655061970}
   _description: {fileID: 422808439}
+  _isActive: 0
 --- !u!65 &1594723402
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10882,6 +10887,7 @@ MonoBehaviour:
   _isPicked: 0
   _gradation: {fileID: 1898803903}
   _description: {fileID: 635034794}
+  _isActive: 0
 --- !u!65 &1665601911
 BoxCollider:
   m_ObjectHideFlags: 0

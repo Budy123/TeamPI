@@ -14,6 +14,7 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHa
 
     [SerializeField] private GameObject _gradation = null;
     [SerializeField] private GameObject _description = null;
+    [SerializeField] private bool _isActive = false;
 
 
     private void Select()
@@ -44,10 +45,15 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHa
 
     private void MouseOn()
     {
-        _description.SetActive(true);
-        CharacterPickUI._Instance._descriptions.Add(this);
-        CharacterPickUI._Instance._descriptions[0]._description.SetActive(false);
-        CharacterPickUI._Instance._descriptions.RemoveAt(0);
+        if (!_isActive)
+        {
+            _description.SetActive(true);
+            CharacterPickUI._Instance._descriptions.Add(this);
+            CharacterPickUI._Instance._descriptions[0]._description.SetActive(false);
+            CharacterPickUI._Instance._descriptions[0]._isActive = false;
+            CharacterPickUI._Instance._descriptions.RemoveAt(0);
+            _isActive = true;
+        }
     }
 
     private void MouseExit()
@@ -55,6 +61,7 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHa
         if (CharacterPickUI._Instance._descriptions.Count > 1)
         {
             CharacterPickUI._Instance._descriptions[0]._description.SetActive(false);
+            CharacterPickUI._Instance._descriptions[0]._isActive = false;
             CharacterPickUI._Instance._descriptions.RemoveAt(0);
         }
     }
