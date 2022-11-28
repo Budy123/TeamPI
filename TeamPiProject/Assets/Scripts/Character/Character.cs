@@ -11,7 +11,6 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
 {
-
     [Header("HP option")]
 
     [SerializeField] private float _maxHp = 70f;
@@ -19,6 +18,7 @@ public class Character : MonoBehaviour
 
     [SerializeField] private float _currentHp = 70f;
     public float _CurrentHp { get { return _currentHp; } set { _currentHp = Mathf.Clamp(value, 0, _maxHp); } }
+    public bool isLive; // 생존 여부
 
     [Header("Damage option")]
     [SerializeField] private float _currentDamage = 20f;
@@ -204,6 +204,23 @@ public class Character : MonoBehaviour
             RegistTargetForMoving(tile);
         }
     }
+
+    public virtual void DeathProc()
+    {
+        isLive = false;
+        gameObject.SetActive(false);
+    }
+
+    public virtual void ReviveProc(int revivalHP, bool isFullHP = false)
+    {
+		isLive = true;
+		gameObject.SetActive(true);
+
+        if (isFullHP)
+            _currentHp = _maxHp;
+        else
+            _currentHp = revivalHP;
+	}
 
     public void SetTile(Tile tile)
     {

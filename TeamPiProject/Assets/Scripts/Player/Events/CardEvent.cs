@@ -67,6 +67,9 @@ public class CardEvent : InteractEvent
 
 	public override bool GetStartCondition(PlayerInteraction interactor)
 	{
-		return DataController._Instance._CurrentAP >= GetAPCost(interactor);
+		PlayerCharacter pc = PlayerManager._Instance._curPlayer;
+
+		// 기절 상태가 아니거나, AP가 충분하다면
+		return !pc._isGetStunned && DataController._Instance._CurrentAP >= GetAPCost(interactor);
 	}
 }
