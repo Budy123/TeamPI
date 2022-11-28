@@ -11,6 +11,7 @@ public class StatusUI : MonoBehaviour
     [SerializeField] private GaugeUI _hpGauge;
     [SerializeField] private Text _shieldGaugeText;
     [SerializeField] private Text _buffRound; //상태이상 
+    public List<Transform> _buffPosList = new List<Transform>();
 
     public void SetFace(Sprite faceSprite)
     {

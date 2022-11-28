@@ -25,6 +25,7 @@ public class DungeonUI : MonoBehaviour
     [SerializeField] private GameObject _RecoveryUI = null;
     [SerializeField] private List<Transform> _RecoveryPos = new List<Transform>();
     [SerializeField] private List<SkeletonGraphic> _skeletonGraphics = new List<SkeletonGraphic>();
+    [SerializeField] private List<SkeletonGraphic> _activeSkeleton = new List<SkeletonGraphic>();
     private List<SkeletonGraphic> _graphicsForActive = new List<SkeletonGraphic>();
 
     //shop
@@ -45,7 +46,7 @@ public class DungeonUI : MonoBehaviour
         if (DontDestroyData._Instance._CurStage == 0)
         {
             Invoke("SetMark", 1.5f);
-            Invoke("NextScene", 4f);
+            //Invoke("NextScene", 4f);
         }
 
     }
@@ -212,6 +213,7 @@ public class DungeonUI : MonoBehaviour
     {
         _RecoveryUI.SetActive(true);
         ShowCharactersRecover(true);
+        HP(20);
     }
 
     public void RecoveryOff()
@@ -222,17 +224,22 @@ public class DungeonUI : MonoBehaviour
 
     private void ShowCharactersRecover(bool active)
     {
-        for (int i = 0; i < DontDestroyData._Instance._ChosenCaster.Count; i++)
+        if(active)
         {
-
-            int caster = DontDestroyData._Instance._ChosenCaster[i]._casterID;
-            Instantiate(_skeletonGraphics[caster], _RecoveryPos[i].transform.position, Static.QI, GameObject.FindGameObjectWithTag("Canvas").transform);
-            //                _graphicsForActive.Add(obj);
-            /*            else if (!active)
-                        {
-                            Destroy(_graphicsForActive[i]);
-                            _graphicsForActive.Remove(_graphicsForActive[i]);
-                        }*/
+            for (int i = 0; i < DontDestroyData._Instance._ChosenCaster.Count; i++)
+            {
+                int caster = DontDestroyData._Instance._ChosenCaster[i]._casterID;
+                SkeletonGraphic graphics = Instantiate(_skeletonGraphics[caster], _RecoveryPos[i].transform.position, Static.QI, _RecoveryPos[i]);
+                _activeSkeleton.Add(graphics);
+            }
+        }
+        else if (!active)
+        {
+            for(int i = 0; i<_activeSkeleton.Count; i++)
+            {
+                SkeletonGraphic graphics = _activeSkeleton[i];
+                _activeSkeleton.RemoveAt(0);
+            }
         }
     }
 

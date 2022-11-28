@@ -205,7 +205,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CardEF.bank"
   Name: CardEF
   StudioPath: bank:/EF/CardEF
-  lastModified: 638052639278169594
+  lastModified: 638052676904434727
   FileSizes:
   - Name: Desktop
     Value: 102496
@@ -281,7 +281,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ShamanEF+BS+Dub.bank"
   Name: ShamanEF+BS+Dub
   StudioPath: bank:/Character/ShamanEF+BS+Dub
-  lastModified: 638052639277444510
+  lastModified: 638052676906365587
   FileSizes:
   - Name: Desktop
     Value: 493024
@@ -354,7 +354,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ZeusEF.bank"
   Name: ZeusEF
   StudioPath: bank:/Monster/ZeusEF
-  lastModified: 638052639283178726
+  lastModified: 638052676906525156
   FileSizes:
   - Name: Desktop
     Value: 1002432
@@ -723,7 +723,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/UltOtherEF.bank"
   Name: UltOtherEF
   StudioPath: bank:/EF/UltOtherEF
-  lastModified: 638052639280698835
+  lastModified: 638052676906385530
   FileSizes:
   - Name: Desktop
     Value: 56032
@@ -851,7 +851,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/KnightEF+BS+Dub.bank"
   Name: KnightEF+BS+Dub
   StudioPath: bank:/Character/KnightEF+BS+Dub
-  lastModified: 638052639277147038
+  lastModified: 638052676905253416
   FileSizes:
   - Name: Desktop
     Value: 478240
@@ -899,7 +899,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Boss+EndingBS.bank"
   Name: Boss+EndingBS
   StudioPath: bank:/Monster/Boss+EndingBS
-  lastModified: 638052639281252904
+  lastModified: 638052676904414778
   FileSizes:
   - Name: Desktop
     Value: 9273280
@@ -1000,7 +1000,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CharUltBS.bank"
   Name: CharUltBS
   StudioPath: bank:/BS/CharUltBS
-  lastModified: 638052639275392592
+  lastModified: 638052676904649930
   FileSizes:
   - Name: Desktop
     Value: 1116480
@@ -1020,7 +1020,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.strings.bank"
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 638052639274518163
+  lastModified: 638052676905754579
   FileSizes:
   - Name: Desktop
     Value: 9818
@@ -1094,7 +1094,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/RestAS.bank"
   Name: RestAS
   StudioPath: bank:/AS/RestAS
-  lastModified: 638052639275162541
+  lastModified: 638052676906285798
   FileSizes:
   - Name: Desktop
     Value: 1776352
@@ -1141,10 +1141,10 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapEF.bank"
   Name: MapEF
   StudioPath: bank:/EF/MapEF
-  lastModified: 638052639279423097
+  lastModified: 638052676905744604
   FileSizes:
   - Name: Desktop
-    Value: 44096
+    Value: 3168
   Exists: 1
 --- !u!114 &-4768141332114762450
 MonoBehaviour:
@@ -1323,7 +1323,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyGoatDub.bank"
   Name: EnemyGoatDub
   StudioPath: bank:/Monster/EnemyGoatDub
-  lastModified: 638052639282557934
+  lastModified: 638052676905193576
   FileSizes:
   - Name: Desktop
     Value: 49440
@@ -1451,7 +1451,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/PlayBeforeEF.bank"
   Name: PlayBeforeEF
   StudioPath: bank:/EF/PlayBeforeEF
-  lastModified: 638052639279740623
+  lastModified: 638052676906146184
   FileSizes:
   - Name: Desktop
     Value: 167488
@@ -1688,7 +1688,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/RestEF.bank"
   Name: RestEF
   StudioPath: bank:/EF/RestEF
-  lastModified: 638052639280058841
+  lastModified: 638052676906305751
   FileSizes:
   - Name: Desktop
     Value: 118496
@@ -2008,7 +2008,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MainBS.bank"
   Name: MainBS
   StudioPath: bank:/BS/MainBS
-  lastModified: 638052639275984666
+  lastModified: 638052676905432941
   FileSizes:
   - Name: Desktop
     Value: 2443520
@@ -2190,38 +2190,11 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyFlyDub.bank"
   Name: EnemyFlyDub
   StudioPath: bank:/Monster/EnemyFlyDub
-  lastModified: 638052639281934099
+  lastModified: 638052676905173630
   FileSizes:
   - Name: Desktop
     Value: 38208
   Exists: 1
---- !u!114 &-937001754597611760
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: "event:/\uD6A8\uACFC\uC74C/02PlayBefore/S01EF_02PlayBefore_BattleGo"
-  m_EditorClassIdentifier: 
-  Path: "event:/\uD6A8\uACFC\uC74C/02PlayBefore/S01EF_02PlayBefore_BattleGo"
-  Guid:
-    Data1: -1833543034
-    Data2: 1317106241
-    Data3: -445530691
-    Data4: 1921725854
-  Banks:
-  - {fileID: -4930282970122234673}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 530
 --- !u!114 &-792705617317030243
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2768,8 +2741,6 @@ MonoBehaviour:
   - {fileID: 303055403157132569}
   - {fileID: -2249702261405672538}
   - {fileID: 5283419473607616425}
-  - {fileID: 5365291167569635595}
-  - {fileID: -937001754597611760}
   - {fileID: -5270115871730617217}
   - {fileID: -4007732371688285470}
   - {fileID: -2406802535344745362}
@@ -2838,7 +2809,7 @@ MonoBehaviour:
   - {fileID: 4224693062456027461}
   StringsBanks:
   - {fileID: -6063010909545914765}
-  cacheTime: 638052639283504654
+  cacheTime: 638052676906525156
   cacheVersion: 131593
 --- !u!114 &16599228356699053
 MonoBehaviour:
@@ -3044,7 +3015,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/WisemanEF+BS+Dub.bank"
   Name: WisemanEF+BS+Dub
   StudioPath: bank:/Character/WisemanEF+BS+Dub
-  lastModified: 638052639277858853
+  lastModified: 638052676906445375
   FileSizes:
   - Name: Desktop
     Value: 624000
@@ -3118,7 +3089,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EndingEF.bank"
   Name: EndingEF
   StudioPath: bank:/EF/EndingEF
-  lastModified: 638052639278808943
+  lastModified: 638052676905123758
   FileSizes:
   - Name: Desktop
     Value: 345056
@@ -3192,7 +3163,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/UIEF.bank"
   Name: UIEF
   StudioPath: bank:/EF/UIEF
-  lastModified: 638052639280378959
+  lastModified: 638052676906375560
   FileSizes:
   - Name: Desktop
     Value: 74848
@@ -3511,7 +3482,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/NarrationDub.bank"
   Name: NarrationDub
   StudioPath: bank:/Narration/NarrationDub
-  lastModified: 638052639283504654
+  lastModified: 638052676905856784
   FileSizes:
   - Name: Desktop
     Value: 1109216
@@ -3747,7 +3718,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Normal+EliteBS.bank"
   Name: Normal+EliteBS
   StudioPath: bank:/BS/Normal+EliteBS
-  lastModified: 638052639276209753
+  lastModified: 638052676906106279
   FileSizes:
   - Name: Desktop
     Value: 2834592
@@ -3820,7 +3791,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyRandomDub.bank"
   Name: EnemyRandomDub
   StudioPath: bank:/Monster/EnemyRandomDub
-  lastModified: 638052639282863241
+  lastModified: 638052676905203548
   FileSizes:
   - Name: Desktop
     Value: 43136
@@ -3840,7 +3811,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyGhostDub.bank"
   Name: EnemyGhostDub
   StudioPath: bank:/Monster/EnemyGhostDub
-  lastModified: 638052639282248445
+  lastModified: 638052676905183605
   FileSizes:
   - Name: Desktop
     Value: 54336
@@ -4048,7 +4019,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/DungeonBS.bank"
   Name: DungeonBS
   StudioPath: bank:/BS/DungeonBS
-  lastModified: 638052639275758485
+  lastModified: 638052676905083871
   FileSizes:
   - Name: Desktop
     Value: 5155360
@@ -4203,7 +4174,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.bank"
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 638052639274488153
+  lastModified: 638052676905744604
   FileSizes:
   - Name: Desktop
     Value: 1036
@@ -4250,7 +4221,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CharOtherEF.bank"
   Name: CharOtherEF
   StudioPath: bank:/EF/CharOtherEF
-  lastModified: 638052639278487715
+  lastModified: 638052676904444702
   FileSizes:
   - Name: Desktop
     Value: 45312
@@ -4297,7 +4268,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ArcherEF+BS+Dub.bank"
   Name: ArcherEF+BS+Dub
   StudioPath: bank:/Character/ArcherEF+BS+Dub
-  lastModified: 638052639276533535
+  lastModified: 638052676903686319
   FileSizes:
   - Name: Desktop
     Value: 534912
@@ -4480,7 +4451,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/BerserkerEF+BS+Dub.bank"
   Name: BerserkerEF+BS+Dub
   StudioPath: bank:/Character/BerserkerEF+BS+Dub
-  lastModified: 638052639276848465
+  lastModified: 638052676903741093
   FileSizes:
   - Name: Desktop
     Value: 795168
@@ -4540,33 +4511,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 129280
---- !u!114 &5365291167569635595
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: "event:/\uD6A8\uACFC\uC74C/02PlayBefore/S01EF_02PlayBefore_RestGo"
-  m_EditorClassIdentifier: 
-  Path: "event:/\uD6A8\uACFC\uC74C/02PlayBefore/S01EF_02PlayBefore_RestGo"
-  Guid:
-    Data1: -1473311610
-    Data2: 1127878643
-    Data3: -532197466
-    Data4: -2009592409
-  Banks:
-  - {fileID: -4930282970122234673}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 1892
 --- !u!114 &5380524809836010567
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4852,7 +4796,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EventEF.bank"
   Name: EventEF
   StudioPath: bank:/EF/EventEF
-  lastModified: 638052639279123140
+  lastModified: 638052676905213523
   FileSizes:
   - Name: Desktop
     Value: 42816
@@ -4926,7 +4870,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyBasicEF.bank"
   Name: EnemyBasicEF
   StudioPath: bank:/Monster/EnemyBasicEF
-  lastModified: 638052639281618313
+  lastModified: 638052676905163661
   FileSizes:
   - Name: Desktop
     Value: 403552
@@ -5055,7 +4999,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapAS.bank"
   Name: MapAS
   StudioPath: bank:/AS/MapAS
-  lastModified: 638052639274958405
+  lastModified: 638052676905734631
   FileSizes:
   - Name: Desktop
     Value: 4049376

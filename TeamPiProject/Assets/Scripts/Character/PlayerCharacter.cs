@@ -88,7 +88,10 @@ public class PlayerCharacter : Character
     protected override void Update() 
     {
         base.Update();
-    }
+		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
+			ActivePassive(_casterID);
+
+	}
 
     public override float HitCharacter(Character attacker, float damage)
     {
