@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 4375355}
   - component: {fileID: 4375357}
   - component: {fileID: 4375358}
+  - component: {fileID: 4375359}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -238,6 +239,20 @@ MonoBehaviour:
       _uiSprite: {fileID: 0}
   _smUI: {fileID: 0}
   testTrigger: 0
+--- !u!114 &4375359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4375354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc8ae8b35d572a74b9cc9fc7012320fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _itemSObject: {fileID: 11400000, guid: 69bbe0510e5bb244d8a1e68403c95631, type: 2}
+  _buffPrefab: {fileID: 2625947519656957696, guid: e1a6e91c1d43fc644a05757426473a83, type: 3}
 --- !u!1 &74377909
 GameObject:
   m_ObjectHideFlags: 0
@@ -2409,7 +2424,11 @@ MonoBehaviour:
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
-  _buffList: []
+  _getBuffList: []
+  _isGetWeakness: 0
+  _isGetStunned: 0
+  _isGetImmortality: 0
+  _isGetInvincibility: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
