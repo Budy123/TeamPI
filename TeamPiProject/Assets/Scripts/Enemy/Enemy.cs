@@ -37,8 +37,9 @@ public class Enemy : Character
         _currentState.BeginState(this);
 	}
 
-    private void Start()
+    protected override void Start()
     {
+        base.Start();
         _currentState = _readyState;
         _currentState.BeginState(this);
     }

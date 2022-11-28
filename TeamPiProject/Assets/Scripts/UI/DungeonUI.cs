@@ -46,7 +46,7 @@ public class DungeonUI : MonoBehaviour
         if (DontDestroyData._Instance._CurStage == 0)
         {
             Invoke("SetMark", 1.5f);
-            //Invoke("NextScene", 4f);
+            Invoke("NextScene", 4f);
         }
 
     }
