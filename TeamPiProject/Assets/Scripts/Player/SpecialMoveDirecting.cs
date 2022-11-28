@@ -13,28 +13,29 @@ public class SpecialMoveDirecting : MonoBehaviour
 	public GameObject _smUI;
 
 	private float _screenWidth;
-	private bool _isInvoke = false;
+	public bool _isInvoke = false;
 	private WaitForEndOfFrame _waitForEndOfFrame;
 
 	private void Start()
 	{
 		_isInvoke = false;
-		testTrigger = false;
+		//testTrigger = false;
 		StartCoroutine(SMCoroutine());
 	}
-	public bool testTrigger = false;
+	/*public bool testTrigger = false;
 	private void Update()
 	{
 		if(testTrigger)
 		{
-			_smIndic = PlayerManager._Instance.GetPlayer(1)._smIndicator;
 			testTrigger = false;
 			InvokeDirecting();
 		}
-	}
+	}*/
 
-	public void InvokeDirecting()
+	public void InvokeDirecting(int casterID)
 	{
+
+		_smIndic = PlayerManager._Instance.GetPlayer(casterID)._smIndicator;
 		_isInvoke = true;
 		_screenWidth= Screen.width;
 		_smIndic._ilustrationSize.SetPos(new Vector2(-0.5f * _screenWidth, _smIndic._ilustrationSize._uiRect.anchoredPosition.y));

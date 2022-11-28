@@ -216,9 +216,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b2f85f2b2ef7250469c4c70f3c3f7e07, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 0
-  _minSpeedRatio: 0
-  _maxSpeedRatio: 0
+  _speed: 10
+  _minSpeedRatio: 1
+  _maxSpeedRatio: 5
   _smIndic:
     _voidSpaceOpacity: 0
     _voidSpaceImage: {fileID: 0}
@@ -238,8 +238,8 @@ MonoBehaviour:
       _uiSprite: {fileID: 0}
     _lineUI:
       _uiSprite: {fileID: 0}
-  _smUI: {fileID: 0}
-  testTrigger: 0
+  _smUI: {fileID: 1234093630}
+  _isInvoke: 0
 --- !u!114 &4375359
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2422,7 +2422,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
-  isLive: 0
+  _isLive: 0
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
@@ -2435,8 +2435,8 @@ MonoBehaviour:
   _distanceForEndMove: 0
   _moveSpeed: 10
   _name: 
-  testTrigger: 0
-  testTarget: {fileID: 0}
+  _testTrigger: 0
+  _testTarget: {fileID: 0}
   _statusUI: {fileID: 619157660}
   _uiPos: {x: 0, y: 1, z: 0}
   _damageRange: 10
@@ -3810,6 +3810,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _eventTag: Status
+  _direction: {fileID: 4375358}
 --- !u!114 &783831693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4945,6 +4946,23 @@ MonoBehaviour:
       _methods:
         m_PersistentCalls:
           m_Calls:
+          - m_Target: {fileID: 4375358}
+            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
+            m_MethodName: InvokeDirecting
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 1
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
           - m_Target: {fileID: 1250147693}
             m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
             m_MethodName: ArrowRain
@@ -4960,7 +4978,24 @@ MonoBehaviour:
   - _casterId: 2
     _methods:
     - _tag: 
-      _order: 0
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 4375358}
+            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
+            m_MethodName: InvokeDirecting
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 2
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+    - _tag: 
+      _order: 2
       _methods:
         m_PersistentCalls:
           m_Calls:

@@ -252,17 +252,25 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                     return false;
                 }
 
-                curEvent.InvokeMethods(); // 이벤트 실행
-                stack.Pop();
-
-                if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+                if (iEvent.GetPopCondition(this))
                 {
-                    isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
-                    if (!isConsume) Debug.LogWarning("AP가 존재한다 했으나, 소비되지 않음");
-                    _currentEvent = null;
-                    iEvent.SuccessEvent(this);
+					curEvent.InvokeMethods(); // 이벤트 실행
+					stack.Pop();
+
+					if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+					{
+						isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
+						if (!isConsume) Debug.LogWarning("AP가 존재한다 했으나, 소비되지 않음");
+						_currentEvent = null;
+						iEvent.SuccessEvent(this);
+					}
+					return true;
+				}
+                else
+                {
+                    iEvent.PopFailedEvent(this);
+                    return false;
                 }
-                return true;
             }
 		}
 

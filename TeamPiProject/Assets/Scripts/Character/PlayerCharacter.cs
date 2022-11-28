@@ -91,7 +91,6 @@ public class PlayerCharacter : Character
         _statusUI.SetFace(_facecut);
         _smData = _statusUI.gameObject.GetComponent<SpecialMoveData>();
         _smData._casterID = _casterID;
-		_tombRenderer = GetComponent<SpriteRenderer>();
 		if(_tombRenderer == null) gameObject.AddComponent<SpriteRenderer>();
 		_tombRenderer.enabled = false;
 		_tombRenderer.sprite = _tombSprite;
