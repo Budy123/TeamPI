@@ -251,12 +251,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: PickCard
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -268,12 +268,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
           m_MethodName: 
-          m_Mode: 0
+          m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -404,12 +404,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: HpChangedInRange
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -421,12 +421,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: AddAP
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -438,12 +438,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: Brandish
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -455,12 +455,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: TearEnemy
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -472,12 +472,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: GnawEnemy
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -489,12 +489,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: Violentization
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -506,12 +506,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: Brave
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -557,12 +557,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: FirstAid
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 

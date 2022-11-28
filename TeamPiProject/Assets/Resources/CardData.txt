@@ -21,7 +21,7 @@ JobCard_Knight_05	용기	06UI_01Card_01Jobcard_03Illustration_03Knights_05Courag
 JobCard_Knight_06	뇌진탕 펀치	06UI_01Card_01Jobcard_03Illustration_03Knights_06ConcussionPunch	06UI_01Card_03Emblem_03Knight_01Card	"지정한 적에게 피해를 10 주고, 기절1 부여합니다."	1	3	1	1	10	2	1			1	3	3	4	4	1	2	1	1
 JobCard_Knight_07	위협의 함성	06UI_01Card_01Jobcard_03Illustration_03Knights_07BattleCry	06UI_01Card_03Emblem_03Knight_01Card	주변에 존재하는 적들에게 약화2를 부여합니다.	2	3	4	3	2	4	2	2	1	1								
 JobCard_Shaman_01	영혼 착취	06UI_01Card_01Jobcard_03Illustration_05Shaman_01Exploitation	06UI_01Card_03Emblem_05Shaman_01Card	"지정한 대상에게 피해를 5 주고, 체력을 5 회복합니다."	0	1	1	1	5	2	2			1	7	7	5					2
-JobCard_Shaman_02	도굴	06UI_01Card_01Jobcard_03Illustration_05Shaman_02GraveRobbing	06UI_01Card_03Emblem_05Shaman_01Card	카드 더미에서 카드를 2장을 뽑습니다.	1	2	13	6	2					1								
+JobCard_Shaman_02	도굴	06UI_01Card_01Jobcard_03Illustration_05Shaman_02GraveRobbing	06UI_01Card_03Emblem_05Shaman_01Card	"덱에서 카드2장을 뽑고 , 체력을 10 회복합니다."	1	2	12	6	2					1	7	7	10					1
 JobCard_Shaman_03	생명력부여	06UI_01Card_01Jobcard_03Illustration_05Shaman_03GiveLife	06UI_01Card_03Emblem_05Shaman_01Card	"체력을 10 잃고, 지정한 아군의 체력을 20회복합니다."	1	1	15	7	20	2	3			1	7	7	-10					2
 JobCard_Shaman_04	저주	06UI_01Card_01Jobcard_03Illustration_05Shaman_04Curse	06UI_01Card_03Emblem_05Shaman_01Card	"지정한 적군에게 약화1 ,약점1 부여합니다."	1	2	3	3	2	4	1	2	2	1	3	3	1	4	1	2	2	1
 JobCard_Shaman_05	생명 분배	06UI_01Card_01Jobcard_03Illustration_05Shaman_05Distribution	06UI_01Card_03Emblem_05Shaman_01Card	"지정한 대상이 아군일 경우 체력을 10 회복시키고, 적일 경우 피해를 10 줍니다."	1	2	106	1	10	7	10	2	2	1								
