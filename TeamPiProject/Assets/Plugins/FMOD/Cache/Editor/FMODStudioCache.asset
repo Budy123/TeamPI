@@ -1141,7 +1141,7 @@ MonoBehaviour:
   Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapEF.bank"
   Name: MapEF
   StudioPath: bank:/EF/MapEF
-  lastModified: 638052676905744604
+  lastModified: 638052962573524189
   FileSizes:
   - Name: Desktop
     Value: 3168
@@ -2809,7 +2809,7 @@ MonoBehaviour:
   - {fileID: 4224693062456027461}
   StringsBanks:
   - {fileID: -6063010909545914765}
-  cacheTime: 638052676906525156
+  cacheTime: 0
   cacheVersion: 131593
 --- !u!114 &16599228356699053
 MonoBehaviour:
