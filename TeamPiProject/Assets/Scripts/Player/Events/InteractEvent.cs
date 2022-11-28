@@ -11,4 +11,5 @@ public abstract class InteractEvent : MonoBehaviour
 	public abstract void FailEvent(PlayerInteraction interactor); // 실패(이벤트 실행 도중 중단) 시에 실행되는 이벤트
 	public abstract Stack<TagUEvent> GetEventStack(PlayerInteraction interactor); // 이벤트 스택을 반환
 	public abstract int GetAPCost(PlayerInteraction interactor); // 소모되는 APCost를 반환
+	public abstract bool GetStartCondition(PlayerInteraction interactor); // 시작 조건을 정의하고, 그 조건에 부합하는지를 반환
 }

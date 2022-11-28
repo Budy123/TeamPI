@@ -25,6 +25,7 @@ public class CardEvent : InteractEvent
 	{
 		interactor.CardRearrangement(); // 카드 재정렬
 		interactor.ResetInteraction();
+		Debug.Log("AP is low");
 	}
 
 	public override void PreEvent(PlayerInteraction interactor)
@@ -62,5 +63,10 @@ public class CardEvent : InteractEvent
 	public override Stack<TagUEvent> GetEventStack(PlayerInteraction interactor)
 	{
 		return new Stack<TagUEvent>(interactor._curCardData._methods);
+	}
+
+	public override bool GetStartCondition(PlayerInteraction interactor)
+	{
+		return DataController._Instance._CurrentAP >= GetAPCost(interactor);
 	}
 }

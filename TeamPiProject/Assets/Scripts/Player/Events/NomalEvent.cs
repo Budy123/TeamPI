@@ -26,4 +26,9 @@ public class NomalEvent : InteractEvent
 	{
 		return null;
 	}
+
+	public override bool GetStartCondition(PlayerInteraction interactor)
+	{
+		throw new System.NotImplementedException();
+	}
 }
