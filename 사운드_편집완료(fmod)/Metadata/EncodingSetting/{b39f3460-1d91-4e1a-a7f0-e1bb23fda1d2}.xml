@@ -5,10 +5,7 @@
 			<value>3</value>
 		</property>
 		<property name="quality">
-			<value>49</value>
-		</property>
-		<property name="sampleRate">
-			<value>41000</value>
+			<value>37</value>
 		</property>
 		<relationship name="platform">
 			<destination>{7ba01037-d1a7-4284-bc82-cd8e32738873}</destination>

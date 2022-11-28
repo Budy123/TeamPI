@@ -31,6 +31,10 @@
 		<relationship name="timeline">
 			<destination>{4ad5cdda-e435-45c3-aa0a-03e79d23a5fc}</destination>
 		</relationship>
+		<relationship name="banks">
+			<destination>{da0d6d0f-f5c7-4ab4-a452-33cdcd271d82}</destination>
+			<destination>{f43699dc-3146-4749-9f2b-2422fb9b01f6}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixer" id="{c397b699-185d-4577-ae91-d12e2c44b6c7}">
 		<relationship name="masterBus">

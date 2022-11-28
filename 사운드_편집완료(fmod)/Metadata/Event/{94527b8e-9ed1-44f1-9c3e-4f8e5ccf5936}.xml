@@ -34,7 +34,7 @@
 			<destination>{9e956ef6-9147-4513-b62d-725e55ed073f}</destination>
 		</relationship>
 		<relationship name="banks">
-			<destination>{16d74968-4560-4c4a-87e1-e9ba2c8e9297}</destination>
+			<destination>{a2bdf6bd-8be1-427e-b061-062737cc5407}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{ec381bcf-9996-4f74-97d0-ca96dbfa54cf}">
