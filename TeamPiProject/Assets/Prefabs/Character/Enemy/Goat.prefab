@@ -15,9 +15,9 @@ GameObject:
   - component: {fileID: 1073379042890948127}
   - component: {fileID: 845427798604666245}
   - component: {fileID: 2780660964908022593}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Goat
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -194,11 +194,14 @@ MonoBehaviour:
   _isGetStunned: 0
   _isGetImmortality: 0
   _isGetInvincibility: 0
+  _isHitted: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _isMoving: 0
   _curTile: {fileID: 0}
   _name: 
+  _animator: {fileID: 0}
   _testTrigger: 0
   _testTarget: {fileID: 0}
   _statusUI: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}

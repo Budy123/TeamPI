@@ -19,6 +19,7 @@ public class DungeonUI : MonoBehaviour
     //events
     [SerializeField] private List<GameObject> _eventList = new List<GameObject>();
     [SerializeField] private Text _getItemText = null;
+    [SerializeField] private GameObject _eventChoicUI = null;
 
     //recovery
     [SerializeField] private GameObject _OptionUI = null;
@@ -45,6 +46,15 @@ public class DungeonUI : MonoBehaviour
         Set_CardList();
         if (DontDestroyData._Instance._CurStage == 0)
         {
+            Invoke("SetMark", 1f);
+            Invoke("NextScene", 3f);
+            DontDestroyData._Instance._CurStage++;
+        }
+        else if (DontDestroyData._Instance._CurStage == 1)
+        {
+            int rand = Random.Range(0, 4);
+            _eventList[rand].SetActive(true);
+            _eventChoicUI.SetActive(true);
             Invoke("SetMark", 1f);
             Invoke("NextScene", 3f);
         }
@@ -96,9 +106,6 @@ public class DungeonUI : MonoBehaviour
         {
             _eventList[i].SetActive(false);
         }
-        DontDestroyData._Instance._CurStage++;
-
-        Invoke("SetMark", 2f);
     }
 
     public void OpenChest(int percentage)
@@ -257,6 +264,7 @@ public class DungeonUI : MonoBehaviour
     public void ShopOff()
     {
         _ShopUI.SetActive(false);
+        DontDestroyData._Instance._CurStage++;
     }
 
 
