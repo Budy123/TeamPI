@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using UnityEngine.PlayerLoop;
+using DG.Tweening;
+using FMOD.Studio;
 
 public class StoryUI : MonoBehaviour
 {
@@ -10,20 +13,23 @@ public class StoryUI : MonoBehaviour
     private string _writerText = "";
     [SerializeField]private List<GameObject> _illust = new List<GameObject>();
     [SerializeField] private GameObject _Story = null;
+    [SerializeField] private SoundManager.SoundEventDatas _data;
+    [SerializeField] private SoundManager.SoundEventEmitter _emitter;
+    private int _counter = 0;
 
 
     void Start()
     {
-        StartCoroutine(Chat());
-    }
+		StartCoroutine(Chat());
+	}
 
 
     IEnumerator Chat()
     {
         //1
         ChangeIllust(0);
-        yield return StartCoroutine(PlayerChat("태초에 제우스와 신들이 세상을 창조했다."));
-        yield return StartCoroutine(PlayerChat("그들의 손에서 태어난 생명은 빠짐없이 모두 신의 사랑을 받으며 자랐기에\n금빛 지구는 긴 세기 동안 아름다운 생을 꽃피워왔다."));
+		yield return StartCoroutine(PlayerChat("태초에 제우스와 신들이 세상을 창조했다."));
+		yield return StartCoroutine(PlayerChat("그들의 손에서 태어난 생명은 빠짐없이 모두 신의 사랑을 받으며 자랐기에\n금빛 지구는 긴 세기 동안 아름다운 생을 꽃피워왔다."));
         ChangeIllust(1);
         yield return StartCoroutine(PlayerChat("단 한 가지 생물만을 제외하고."));
         yield return StartCoroutine(PlayerChat("인간 Human. 신에게 사랑받지 못한 유일한 생명체."));
@@ -84,6 +90,19 @@ public class StoryUI : MonoBehaviour
         int a = 0;
         _writerText = "";
 
+		/*_emitter._emitter.EventReference = _data.GetSoundEventData((++_counter).ToString())._soundEvent;
+		_emitter._emitter.Play();
+        _emitter._emitter.*/
+		FMODUnity.StudioEventEmitter e = null;
+		if (_data._datas.Count > _counter)
+        {
+            e = gameObject.AddComponent<FMODUnity.StudioEventEmitter>();
+			e.EventReference = _data.GetSoundEventData((++_counter).ToString())._soundEvent;
+			e.Play();
+			e.DOPlay();
+		}
+        
+
         for (a = 0; a < text.Length; a++)
         {
             _writerText += text[a];
@@ -95,6 +114,8 @@ public class StoryUI : MonoBehaviour
         {
             if (Input.GetKeyDown(KeyCode.Return))
             {
+                if(e != null && e.IsPlaying())
+                    e.Stop();
                 break;
             }
             yield return null;
@@ -107,7 +128,7 @@ public class StoryUI : MonoBehaviour
             _illust[order - 1].SetActive(false);
 
         _illust[order].SetActive(true);
-    }
+	}
 
     public void NextScene(string nextScene)
     {
@@ -116,4 +137,10 @@ public class StoryUI : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene(nextScene);
     }
+
+    public void dd()
+    {
+
+		_emitter.Play(_data.GetSoundEventData((++_counter).ToString()));
+	}
 }

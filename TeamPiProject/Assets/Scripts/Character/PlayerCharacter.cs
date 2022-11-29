@@ -75,7 +75,13 @@ public class PlayerCharacter : Character
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;
 
-    public int _casterID;
+	[Header("State Option")]
+	[SerializeField] Sprite _tombSprite;
+	[SerializeField] MeshRenderer _spineRenderer;
+	[SerializeField] SpriteRenderer _tombRenderer;
+
+	[Header("ETC")]
+	public int _casterID;
 
     protected override void Start()
     {
@@ -83,8 +89,11 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
         _statusUI.SetFace(_facecut);
         _smData = _statusUI.gameObject.GetComponent<SpecialMoveData>();
-        _smData._casterID = _casterID;
-    }
+        _smData._casterID = _casterID; 
+		_tombRenderer.enabled = false;
+		_tombRenderer.sprite = _tombSprite;
+		_spineRenderer.enabled = true;
+	}
 
     protected override void Update() 
     {
@@ -117,8 +126,8 @@ public class PlayerCharacter : Character
         }
 
         _CurrentHp -= remainDamage; // 실제 체력 차감
-
-        _statusUI.UpdateUI(this);
+		if (_CurrentHp <= 0) DeathProc();
+		_statusUI.UpdateUI(this);
 
 		return finalDamage;
     }
@@ -129,11 +138,29 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
     }
 
-/*	public override float AttackCharacter(Character defenser, float damage)
+	public override void ReviveProc(int revivalHP, bool isFullHP = false)
 	{
-		_animator.SetTrigger("Attack");
-		return AttackCharacter(defenser, damage);
-	}*/
+		base.ReviveProc(revivalHP, isFullHP);
+		_tombRenderer.enabled = false;
+		_spineRenderer.enabled = true;
+		PlayerManager._Instance._DiedPlayerCount--;
+		gameObject.SetActive(true);
+	}
+
+	public override void DeathProc()
+	{
+		base.DeathProc();
+		_tombRenderer.enabled = true;
+		_spineRenderer.enabled = false;
+		PlayerManager._Instance._DiedPlayerCount++;
+		gameObject.SetActive(true);
+		_isLive = false;
+	}
+	/*	public override float AttackCharacter(Character defenser, float damage)
+		{
+			_animator.SetTrigger("Attack");
+			return AttackCharacter(defenser, damage);
+		}*/
 
 
 

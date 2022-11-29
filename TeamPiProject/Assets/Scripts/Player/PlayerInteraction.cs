@@ -421,7 +421,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
             PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true, null);
             _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
-            _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+            //_curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }
 
         if(_selectedTargets.Count == 2) // µ¸ ≈∏∞Ÿ¿Ã µ—¿œ ∂ß∏∏

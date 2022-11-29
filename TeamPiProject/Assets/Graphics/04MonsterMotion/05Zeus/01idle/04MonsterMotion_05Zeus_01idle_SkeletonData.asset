@@ -28,4 +28,8 @@ MonoBehaviour:
   toAnimation: []
   duration: []
   defaultMix: 0.2
+<<<<<<< HEAD
   controller: {fileID: 9100000, guid: 592c2e18719114c4c8549787bad6b2cd, type: 2}
+=======
+  controller: {fileID: 9100000, guid: 2828cd9f93ce41b4ea8df5f50bf7c370, type: 2}
+>>>>>>> Develop
