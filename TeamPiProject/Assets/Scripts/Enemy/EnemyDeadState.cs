@@ -6,13 +6,13 @@ public class EnemyDeadState : EnemyState
 {
 	public override void BeginState(Enemy _enemy)
 	{
-
+		EnemyManager._Instance.EnemyDead(_enemy);
 
 	}
 
 	public override void EndState(Enemy _enemy)
 	{
-		EnemyManager._Instance.EnemyDead(_enemy);
+		
 	}
 
 	public override void EnemyUpdate(Enemy _enemy)
