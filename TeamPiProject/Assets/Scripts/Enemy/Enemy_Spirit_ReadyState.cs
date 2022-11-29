@@ -18,19 +18,15 @@ public class Enemy_Spirit_ReadyState : EnemyState
 	{
 		if (TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
 		{
-			for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
-			{
+			bool _isTarget = _enemy._isTargetInDistance();
 
-				bool _isTarget = EnemyManager._Instance._curEnemyList[i]._isTargetInDistance();
+			if (_enemy._CurrentHp <= 0)
+				_enemy.ChangeState(new EnemyDeadState(), _enemy);
 
-				if (EnemyManager._Instance._curEnemyList[i]._CurrentHp <= 0)
-					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyDeadState(), EnemyManager._Instance._curEnemyList[i]);
-
-				else if (_isTarget)
-					EnemyManager._Instance._curEnemyList[i].ChangeState(new Enemy_Spirit_AttackState(), EnemyManager._Instance._curEnemyList[i]);
-				else if (!_isTarget)
-					EnemyManager._Instance._curEnemyList[i].ChangeState(new Enemy_Spirit_TraceState(), EnemyManager._Instance._curEnemyList[i]);
-			}
+			else if (_isTarget)
+				_enemy.ChangeState(_enemy._attackState, _enemy);
+			else if (!_isTarget)
+				_enemy.ChangeState(_enemy._traceState, _enemy);
 
 		}
 	}

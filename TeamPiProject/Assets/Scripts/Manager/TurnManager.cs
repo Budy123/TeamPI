@@ -24,11 +24,13 @@ public class TurnManager : SingleTone<TurnManager>
     public void SetPlayerTurn()
     {
         _curTurn = Condition.PLAYER_TURN;
+        DataController._Instance.SetAP(DataController._Instance._MaxAP);
     }
 
     public void SetEnemyTurn()
     {
         _curTurn = Condition.ENEMY_TURN;
-        ++_round;
+		PathFinder._Instance.ClearFixedNodes();
+		++_round;
     }
 }

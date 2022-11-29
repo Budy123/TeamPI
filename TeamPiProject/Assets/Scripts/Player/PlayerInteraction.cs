@@ -36,6 +36,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private Stack<TagUEvent> _currentStack;
     public int _curCaster;
     public bool _isTileSelect;
+    public bool _eventIsTrigger;
 
     // юс╫ц
     public void OnClickReset()

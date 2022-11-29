@@ -331,8 +331,8 @@ public class PathFinder : SingleTone<PathFinder>
     {
         for (int i = 0; i < _tiles.Length; i++)
         {
-            //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
-            /*bool isNotExist = true;
+            /*//_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+            bool isNotExist = true;
             for(int fi = 0; fi < _fixedNodes.Count; fi++)
             {
 				if (_fixedNodes[fi]._tile == _tiles[i])
@@ -365,7 +365,7 @@ public class PathFinder : SingleTone<PathFinder>
             {
 				//activeNodes[i]._tile.ChangeColor(drawColor);
 				activeNodes[i]._tile.ChangeSprite(drawSprite);
-                if (fixNodes)
+				if (fixNodes)
                 {
                     activeNodes[i]._tile._DefaultSprite = drawSprite;
 					_fixedNodes.Add(activeNodes[i]);
@@ -405,7 +405,7 @@ public class PathFinder : SingleTone<PathFinder>
         {
             _fixedNodes[i]._tile._DefaultSprite = DataController._Instance._defaultTile;
         }
-        _fixedNodes.Clear();;
+        _fixedNodes.Clear();
 		DrawTileDeafult();
 	}
 

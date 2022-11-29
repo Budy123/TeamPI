@@ -7,12 +7,13 @@ public class EnemyAttackState : EnemyState
 	public override void BeginState(Enemy _enemy)
 	{
 		EnemyAttack(_enemy);
-		_enemy.ChangeState(new EnemyReadyState(), _enemy);
-		TurnManager._Instance.SetPlayerTurn();
+		_enemy.ChangeState(_enemy._readyState, _enemy);
+		EnemyManager._Instance.RegistEndedTurn();
 	}
 
 	public override void EndState(Enemy _enemy)
 	{
+		((EnemyTraceState)_enemy._traceState).VisualizeAttackRange(_enemy);
 	}
 
 	public override void EnemyUpdate(Enemy _enemy)

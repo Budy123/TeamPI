@@ -11,10 +11,10 @@ public class Enemy : Character
     [SerializeField] public Vector3 _uiPos;
 
     // state
-    private EnemyAttackState _attackState = new EnemyAttackState();
-    private EnemyReadyState _readyState = new EnemyReadyState();
-    private EnemyTraceState _traceState = new EnemyTraceState();
-    private EnemyState _currentState = null;
+    public EnemyState _attackState = new EnemyAttackState();
+	public EnemyState _readyState = new EnemyReadyState();
+	public EnemyState _traceState = new EnemyTraceState();
+	protected EnemyState _currentState = null;
 
     // Status
     enum AttackType { SINGLE, RANGE };
@@ -43,11 +43,11 @@ public class Enemy : Character
     protected override void Start()
     {
         base.Start();
-        this.RegistTargetForMoving(_CurTile);
+        _CurTile._ObjectOnTile = gameObject;
 
         _currentState = _readyState;
-        if (_isMelee)
-            _traceState.VisualizeAttackRange();
+        //if (_isMelee)
+        ((EnemyTraceState)_traceState).VisualizeAttackRange(this);
     }
 
     protected override void Update()
@@ -60,10 +60,10 @@ public class Enemy : Character
     }
 
 
-    public bool _isTargetInDistance()
+    public bool _isTargetInDistance(int value = 0) // value는 보정치
     {
         PlayerCharacter obj = null;
-        obj = PathFinder._Instance.WhichInDistance(this.transform.position, _distance);
+        obj = PathFinder._Instance.WhichInDistance(this.transform.position, _distance + value);
         _curTarget = obj;
 
         if (obj!=null)

@@ -36,12 +36,12 @@ public class Tile : MonoBehaviour
 	{
 		_objectOnTile = null;
 		_defaultSprite = DataController._Instance._defaultTile;
+		_rend = GetComponent<SpriteRenderer>();
+		_coll = GetComponent<BoxCollider2D>();
 	}
 
 	private void Start()
     {
-        _rend = GetComponent<SpriteRenderer>();
-        _coll = GetComponent<BoxCollider2D>();
         //ChangeColor(_defaultColor);
         ChangeSprite(_defaultSprite);
         _tileIsActive = (_rend.sprite != null);

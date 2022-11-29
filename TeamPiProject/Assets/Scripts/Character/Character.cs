@@ -47,7 +47,7 @@ public class Character : MonoBehaviour
     [Tooltip("캐릭터가 목표와 얼마만큼 가까워졌을 때 이동을 멈출지 결정합니다"), SerializeField]
     private float _distanceForEndMove;
     [SerializeField] private float _moveSpeed = 10f;
-    private bool _isMoving;
+    [SerializeField] public bool _isMoving;
     private GameObject _target;
     [SerializeField]private Tile _curTile;
     public Tile _CurTile { get { return _curTile; } set { _curTile = value; } }
@@ -60,9 +60,13 @@ public class Character : MonoBehaviour
     public bool _testTrigger;
     public GameObject _testTarget;
 
-    protected virtual void Start()
+	private void Awake()
+	{
+		_isMoving = false;
+	}
+
+	protected virtual void Start()
     {
-        _isMoving = false;
         _testTrigger = false;
         _isLive = true;
         //_currentHp = _maxHp;

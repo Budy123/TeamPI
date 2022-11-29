@@ -6,6 +6,17 @@ public class EnemyManager : SingleTone<EnemyManager>
 {
     public List<Enemy> _curEnemyList = new List<Enemy>();
 
+    private int _turnEndEnemies = 0;
+
+    public void RegistEndedTurn()
+    {
+        _turnEndEnemies++;
+        if(_turnEndEnemies >= _curEnemyList.Count)
+        {
+            _turnEndEnemies = 0;
+			TurnManager._Instance.SetPlayerTurn();
+		}
+	}
 
     public void EnemyDead(Enemy curEnemy)
     {

@@ -20,20 +20,15 @@ public class EnemyReadyState : EnemyState
 	{
 		if (TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
 		{
-			for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
-            {
-				
-				bool _isTarget = EnemyManager._Instance._curEnemyList[i]._isTargetInDistance();
+			bool _isTarget = _enemy._isTargetInDistance();
 
-				if (EnemyManager._Instance._curEnemyList[i]._CurrentHp <= 0)
-					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyDeadState(), EnemyManager._Instance._curEnemyList[i]);
+			if (_enemy._CurrentHp <= 0)
+				_enemy.ChangeState(new EnemyDeadState(), _enemy);
 
-				else if (_isTarget)
-					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyAttackState(), EnemyManager._Instance._curEnemyList[i]);
-				else if (!_isTarget)
-					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyTraceState(), EnemyManager._Instance._curEnemyList[i]);
-			}
-
+			else if (_isTarget)
+				_enemy.ChangeState(_enemy._attackState, _enemy);
+			else if (!_isTarget)
+				_enemy.ChangeState(_enemy._traceState, _enemy);
 		}
 	}
 }
