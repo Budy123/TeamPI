@@ -358,7 +358,8 @@ public class PathFinder : SingleTone<PathFinder>
     public void ClearFixedNodes()
     {
         _fixedNodes.Clear();
-    }
+		DrawTileDeafult();
+	}
 
     private void Update()
     {
