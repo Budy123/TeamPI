@@ -584,7 +584,35 @@ MonoBehaviour:
   Plugins: []
   MasterBanks:
   - Master
-  Banks: []
+  Banks:
+  - ArcherEF+BS+Dub
+  - BerserkerEF+BS+Dub
+  - Boss+EndingBS
+  - CardEF
+  - CharOtherEF
+  - CharUltBS
+  - DungeonBS
+  - EndingEF
+  - EnemyBasicEF
+  - EnemyFlyDub
+  - EnemyGhostDub
+  - EnemyGoatDub
+  - EnemyRandomDub
+  - EventEF
+  - KnightEF+BS+Dub
+  - MainBS
+  - MapAS
+  - MapEF
+  - NarrationDub
+  - Normal+EliteBS
+  - PlayBeforeEF
+  - RestAS
+  - RestEF
+  - ShamanEF+BS+Dub
+  - UIEF
+  - UltOtherEF
+  - WisemanEF+BS+Dub
+  - ZeusEF
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0
