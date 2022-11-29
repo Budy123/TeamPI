@@ -4006,6 +4006,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1845267038}
     m_Modifications:
+    - target: {fileID: 63515426886484972, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
+      propertyPath: _objectOnTile
+      value: 
+      objectReference: {fileID: 543406047}
     - target: {fileID: 8344511802275823876, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
       propertyPath: m_RootOrder
       value: 0
@@ -4091,7 +4095,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 297.18, y: 0}
+  m_AnchoredPosition: {x: 290.8, y: -93.6}
   m_SizeDelta: {x: 300, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &820907884
@@ -5716,7 +5720,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1431405605
 RectTransform:
   m_ObjectHideFlags: 0
