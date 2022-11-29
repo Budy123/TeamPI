@@ -79,7 +79,7 @@ public class Enemy_Spirit_TraceState : EnemyState
             if(EnemyManager._Instance._curEnemyList[i]._isTargetInDistance())
             {
                 PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(EnemyManager._Instance._curEnemyList[i]._curTarget.transform.position, PathFinder._Instance._maxRoadLenght);
-                PathFinder._Instance.DrawRange(nodes, EnemyManager._Instance._curEnemyList[i]._rangeSprite, EnemyManager._Instance._curEnemyList[i]._AttackRange, true, _string, true);
+                PathFinder._Instance.DrawRange(nodes, DataController._Instance._enemyRangeTile, EnemyManager._Instance._curEnemyList[i]._AttackRange, true, _string, true);
             }
         }
 

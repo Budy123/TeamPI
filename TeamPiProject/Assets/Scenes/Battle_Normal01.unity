@@ -287,6 +287,8 @@ MonoBehaviour:
   - {fileID: 881990384}
   - {fileID: 903963516}
   - {fileID: 665952432}
+  - {fileID: 3647943304458986481}
+  - {fileID: 2004214466}
 --- !u!1 &74377909
 GameObject:
   m_ObjectHideFlags: 0
@@ -2741,7 +2743,6 @@ MonoBehaviour:
   _testTarget: {fileID: 0}
   _statusUI: {fileID: 619157660}
   _uiPos: {x: 0, y: 1, z: 0}
-  _rangeSprite: {fileID: 0}
   _damageRange: 10
   _distance: 1
   _moveCount: 1
@@ -5393,8 +5394,8 @@ Transform:
   - {fileID: 694021745}
   - {fileID: 1391540817}
   - {fileID: 543406048}
-  - {fileID: 2004214465}
   - {fileID: 3647943304458986480}
+  - {fileID: 2004214465}
   - {fileID: 1802609122}
   - {fileID: 881990383}
   - {fileID: 903963515}
@@ -7645,8 +7646,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 1096817362}
     m_Modifications:
     - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+      propertyPath: _curTile
+      value: 
+      objectReference: {fileID: 2075214086}
+    - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: _uiPos.y
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: _statusUI
@@ -7662,7 +7667,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_RootOrder
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7715,6 +7720,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
   m_PrefabInstance: {fileID: 2004214464}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2004214466 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+  m_PrefabInstance: {fileID: 2004214464}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 702b598d3bb14a64a891e38a2c244e3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!114 &2017093921 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 117123483116044584, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -8437,8 +8453,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 1096817362}
     m_Modifications:
     - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+      propertyPath: _curTile
+      value: 
+      objectReference: {fileID: 1263584198}
+    - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: _uiPos.y
-      value: 1
+      value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: _statusUI
@@ -8454,7 +8474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_RootOrder
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8507,6 +8527,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
   m_PrefabInstance: {fileID: 3647943304458986479}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3647943304458986481 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+  m_PrefabInstance: {fileID: 3647943304458986479}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 702b598d3bb14a64a891e38a2c244e3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &4132605167527588109
 PrefabInstance:
   m_ObjectHideFlags: 0

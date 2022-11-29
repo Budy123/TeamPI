@@ -77,7 +77,7 @@ public class EnemyTraceState : EnemyState
         for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(EnemyManager._Instance._curEnemyList[i]._CurTile.transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, EnemyManager._Instance._curEnemyList[i]._rangeSprite, EnemyManager._Instance._curEnemyList[i]._Distance, true, _string, true);
+            PathFinder._Instance.DrawRange(nodes, DataController._Instance._enemyRangeTile, EnemyManager._Instance._curEnemyList[i]._Distance, true, _string, true);
         }
 
         Debug.Log("VisualizeAttackRange");
