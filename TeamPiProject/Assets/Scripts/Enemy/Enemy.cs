@@ -43,6 +43,7 @@ public class Enemy : Character
     {
         base.Start();
         _currentState = _readyState;
+        _currentState.BeginState(this);
     }
 
     protected override void Update()

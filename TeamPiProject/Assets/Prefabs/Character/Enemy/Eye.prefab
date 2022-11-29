@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4970790112890027557}
   - component: {fileID: 2470828413947219289}
   - component: {fileID: 6953365099688177355}
-  - component: {fileID: 5409021543753995921}
+  - component: {fileID: 1889187989646615225}
   m_Layer: 0
   m_Name: Eye
   m_TagString: Enemy
@@ -171,7 +171,7 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 0.96374977, y: 0.8424342}
   m_EdgeRadius: 0
---- !u!114 &5409021543753995921
+--- !u!114 &1889187989646615225
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -180,12 +180,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 2400736390680018769}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e7046b0802b17fa4fb1fd8200035b078, type: 3}
+  m_Script: {fileID: 11500000, guid: 702b598d3bb14a64a891e38a2c244e3a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
-  isLive: 0
+  _isLive: 0
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
@@ -198,11 +198,11 @@ MonoBehaviour:
   _distanceForEndMove: 0
   _moveSpeed: 10
   _name: 
-  testTrigger: 0
-  testTarget: {fileID: 0}
+  _testTrigger: 0
+  _testTarget: {fileID: 0}
   _statusUI: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
   _uiPos: {x: 0, y: 0, z: 0}
-  _rangeSprite: {fileID: 21300000, guid: fc94212fb6d087e4dbe5e577ee28c1a8, type: 3}
+  _rangeSprite: {fileID: 0}
   _damageRange: 10
   _distance: 1
   _moveCount: 1
