@@ -2749,6 +2749,7 @@ MonoBehaviour:
   _attackRange: 1
   _attackType: 0
   _curTarget: {fileID: 0}
+  _isMelee: 0
 --- !u!61 &543406050
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3581,6 +3582,10 @@ PrefabInstance:
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 2132267544}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _isMelee
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: _uiPos.y
       value: 1
@@ -4788,6 +4793,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1789303026}
     - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _isMelee
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: _uiPos.y
       value: 1
       objectReference: {fileID: 0}
@@ -4914,6 +4923,10 @@ PrefabInstance:
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 2058457152}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _isMelee
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: _uiPos.y
       value: 1
@@ -8784,6 +8797,10 @@ PrefabInstance:
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 1693068267}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _isMelee
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: _uiPos.y
       value: 1

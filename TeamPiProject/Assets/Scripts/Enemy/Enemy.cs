@@ -31,6 +31,7 @@ public class Enemy : Character
     [SerializeField] private AttackType _attackType = AttackType.SINGLE;
 
     public PlayerCharacter _curTarget = null;
+    public bool _isMelee = false;
 
     public void ChangeState(EnemyState nextState, Enemy enemy)
 	{
@@ -45,7 +46,8 @@ public class Enemy : Character
         this.RegistTargetForMoving(_CurTile);
 
         _currentState = _readyState;
-        _traceState.VisualizeAttackRange();
+        if (_isMelee)
+            _traceState.VisualizeAttackRange();
     }
 
     protected override void Update()
