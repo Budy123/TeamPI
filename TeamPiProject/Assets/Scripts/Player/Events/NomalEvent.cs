@@ -41,4 +41,8 @@ public class NomalEvent : InteractEvent
 	{
 
 	}
+
+	public override void PopSuccessEvnet(PlayerInteraction interactor)
+	{
+	}
 }

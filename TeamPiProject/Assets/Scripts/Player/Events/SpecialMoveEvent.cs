@@ -56,4 +56,8 @@ public class SpecialMoveEvent : InteractEvent
 	{
 		Debug.Log("Proc Directing...");
 	}
+
+	public override void PopSuccessEvnet(PlayerInteraction interactor)
+	{
+	}
 }
