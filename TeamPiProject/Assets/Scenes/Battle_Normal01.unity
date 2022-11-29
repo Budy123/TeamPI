@@ -6946,7 +6946,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2400736390680018769, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_RootOrder
@@ -7730,7 +7730,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2400736390680018769, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5190493046917001597, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_RootOrder

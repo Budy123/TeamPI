@@ -8,7 +8,7 @@ public class Enemy : Character
 
     [Header("UI Option")]
     [SerializeField] public StatusUI _statusUI;
-    [SerializeField] private Vector3 _uiPos;
+    [SerializeField] public Vector3 _uiPos;
     public Sprite _rangeSprite;
 
     // state
@@ -24,10 +24,11 @@ public class Enemy : Character
     [Tooltip("Original Damage를 기준으로 +- 몇만큼 범위로 삼을지 결정하는 변수")]
     [SerializeField] private float _damageRange = 10f;
     [SerializeField] private int _distance = 1;
-    public int _Distance {  get { return _distance; } }
+    public int _Distance {  get { return _distance; } set { _distance = value; } }
     [SerializeField] private int _moveCount = 1;
     public int _MoveCount { get { return _moveCount; } }
     [SerializeField] private int _attackRange = 1;
+    public int _AttackRange { get { return _attackRange; } }
     [SerializeField] private AttackType _attackType = AttackType.SINGLE;
 
     public PlayerCharacter _curTarget = null;
