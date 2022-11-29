@@ -37,6 +37,71 @@ public class CardMethods : MonoBehaviour
 		Debug.Log("card methods - target move");
 	}
 
+	// 003
+	public void BuffTargetToEnemy(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		Character target = objs[order].GetComponent<Character>();
+		BuffManager._Instance.ActiveBuff(list[0], list[1], target);
+
+		Debug.Log("card methods - Buff Target To Enemy");
+	}
+
+	// 004
+	public void BuffAreaToPlayer(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		Character target = objs[order].GetComponent<Character>();
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		
+
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character c = nodesInRange[i]._tile._ObjectOnTile.GetComponent<PlayerCharacter>();
+				if (c != null)
+				{
+					BuffManager._Instance.ActiveBuff(list[0], list[1], c);
+				}
+			}
+		}
+
+		Debug.Log("card methods - Buff Target To Player");
+	}
+
+	// 005
+	public void DamageForRange(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character target = nodesInRange[i]._tile._ObjectOnTile.GetComponent<Character>();
+				if (target != null)
+				{
+					pc.AttackCharacter(target, list[0]);
+				}
+			}
+		}
+
+		Debug.Log("card methods - Damage For Range");
+	}
+
+	// 006
+	
+
 	// 007
 	public void InstantHpChange(int order, List<int> list)
 	{
@@ -69,6 +134,33 @@ public class CardMethods : MonoBehaviour
 		pc.AddSheild(list[0]);
 
 		Debug.Log("card methods - Give shield");
+	}
+
+	// 011
+	public void BuffAreaToEnemy(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		Character target = objs[order].GetComponent<Character>();
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+
+
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character c = nodesInRange[i]._tile._ObjectOnTile.GetComponent<Enemy>();
+				if (c != null)
+				{
+					BuffManager._Instance.ActiveBuff(list[0], list[1], c);
+				}
+			}
+		}
+
+		Debug.Log("card methods - Buff Area To Enemy");
 	}
 
 	// 012
@@ -114,6 +206,52 @@ public class CardMethods : MonoBehaviour
         Debug.Log("card methods - Hp Changed Heal");
     }
 
+	// 016
+	public void HealAreaToPlayer(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+
+
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character c = nodesInRange[i]._tile._ObjectOnTile.GetComponent<PlayerCharacter>();
+				if (c != null)
+				{
+					c.DamagedCharacter(-list[0]);
+				}
+			}
+		}
+
+		Debug.Log("card methods - Heal Area To Player");
+	}
+
+	// 017
+	public void DeactiveBuffTargetToPlayer(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		Character target = objs[order].GetComponent<PlayerCharacter>();
+		BuffManager._Instance.DeActiveBuff(target);
+
+		Debug.Log("card methods - Deactive Buff Target To Player");
+	}
+
+	// 018
+	public void BuffTargetToPlayer(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		Character target = objs[order].GetComponent<PlayerCharacter>();
+		BuffManager._Instance.ActiveBuff(list[0], list[1], target);
+
+		Debug.Log("card methods - Buff Target To Player");
+	}
+
 	// 019
 	public void HpRandomChanged(int order, List<int> list)
 	{
@@ -128,6 +266,16 @@ public class CardMethods : MonoBehaviour
 		Debug.Log("card methods - hp random changed");
 	}
 
+	// 020
+	public void AddBuff(int order, List<int> list)
+	{
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		BuffManager._Instance.ActiveBuff(list[0], list[1], pc);
+
+		Debug.Log("card methods - Add Buff");
+	}
+
 	// 021
 	public void HpChangedInRange(int order, List<int> list)
 	{
@@ -135,18 +283,16 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
 
-        for(int y = 0; y < nodes.GetLength(0); y++)
-        {
-            for(int x = 0; x < nodes.GetLength(1); x++)
-            {
-                if(nodes[y, x]._tile._ObjectOnTile != null)
-                {
-					Character target = nodes[y, x]._tile._ObjectOnTile.GetComponent<Character>();
-                    if (target != null)
-                    {
-                        pc.AttackCharacter(target, list[0]);
-                    }
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character target = nodesInRange[i]._tile._ObjectOnTile.GetComponent<Character>();
+				if (target != null)
+				{
+					pc.AttackCharacter(target, list[0]);
 				}
 			}
 		}
@@ -230,18 +376,16 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
 
 		int enemyCount = 0;
-		for (int y = 0; y < nodes.GetLength(0); y++)
+		for (int i = 0; i < nodesInRange.Count; i++)
 		{
-			for (int x = 0; x < nodes.GetLength(1); x++)
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
 			{
-				if (nodes[y, x]._tile._ObjectOnTile != null)
+				if (nodesInRange[i]._tile._ObjectOnTile.tag == "Enemy")
 				{
-					if (nodes[y, x]._tile._ObjectOnTile.tag == "Enemy")
-					{
-						enemyCount++;
-					}
+					enemyCount++;
 				}
 			}
 		}
@@ -270,10 +414,4 @@ public class CardMethods : MonoBehaviour
 
 		Debug.Log("card methods - First Aid");
 	}
-
-	#region status ailment
-
-
-
-    #endregion
 }

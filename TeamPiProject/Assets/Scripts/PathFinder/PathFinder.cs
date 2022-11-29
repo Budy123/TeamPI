@@ -23,7 +23,7 @@ public class PathFinder : SingleTone<PathFinder>
     [SerializeField] private List<Node> _finalList;
     private Node[,] _mapNodes;
     public readonly int _maxRoadLenght = 8; // 최대 이동 가능 거리
-    private List<Node> _fixedNodes;
+    private List<Node> _fixedNodes = new List<Node>();
 
     // 디버그
     [SerializeField] private GameObject _start;
