@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6915886854968378578}
   - component: {fileID: 1969780209}
   - component: {fileID: 1250147693}
+  - component: {fileID: 2244439148283827206}
   m_Layer: 0
   m_Name: DataController
   m_TagString: Untagged
@@ -96,9 +97,9 @@ MonoBehaviour:
       _methods:
         m_PersistentCalls:
           m_Calls:
-          - m_Target: {fileID: 0}
-            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
-            m_MethodName: InvokeDirecting
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
             m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -127,6 +128,24 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 1
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      _traceCursor: 0
   - _casterId: 2
     _methods:
     - _tag: 
@@ -134,9 +153,9 @@ MonoBehaviour:
       _methods:
         m_PersistentCalls:
           m_Calls:
-          - m_Target: {fileID: 0}
-            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
-            m_MethodName: InvokeDirecting
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
             m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -172,9 +191,9 @@ MonoBehaviour:
       _methods:
         m_PersistentCalls:
           m_Calls:
-          - m_Target: {fileID: 0}
-            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
-            m_MethodName: InvokeDirecting
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
             m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -203,6 +222,24 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 3
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      _traceCursor: 0
   - _casterId: 5
     _methods:
     - _tag: 
@@ -210,9 +247,9 @@ MonoBehaviour:
       _methods:
         m_PersistentCalls:
           m_Calls:
-          - m_Target: {fileID: 0}
-            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
-            m_MethodName: InvokeDirecting
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
             m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -241,6 +278,24 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 4
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      _traceCursor: 0
   - _casterId: 6
     _methods:
     - _tag: 
@@ -248,9 +303,9 @@ MonoBehaviour:
       _methods:
         m_PersistentCalls:
           m_Calls:
-          - m_Target: {fileID: 0}
-            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
-            m_MethodName: InvokeDirecting
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
             m_Mode: 3
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -278,4 +333,101 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 6915886854968378578}
+            m_TargetAssemblyTypeName: DataController, Assembly-CSharp
+            m_MethodName: ActiveSkillAnim
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 5
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      _traceCursor: 0
+--- !u!114 &2244439148283827206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3286521996168388224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60358ee86484111499825674d816825a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _methods:
+  - _casterId: 1
+    _methods:
+    - _tag: 
+      _order: 1
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 2244439148283827206}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: ArrowRain
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      _traceCursor: 0
+  - _casterId: 2
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 2244439148283827206}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: ArrowRain
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+      _traceCursor: 0
+  - _casterId: 3
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+      _traceCursor: 0
+  - _casterId: 4
+    _methods: []
+  - _casterId: 5
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
+      _traceCursor: 0
+  - _casterId: 6
+    _methods:
+    - _tag: 
+      _order: 0
+      _methods:
+        m_PersistentCalls:
+          m_Calls: []
       _traceCursor: 0

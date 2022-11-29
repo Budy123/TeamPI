@@ -600,7 +600,7 @@ MonoBehaviour:
           m_CallState: 2
   - _actionNumber: 109
     _traceMouseCursor: 1
-    _tag: Enemy
+    _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
