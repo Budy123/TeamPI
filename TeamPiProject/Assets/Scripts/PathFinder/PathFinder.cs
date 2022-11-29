@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class PathFinder : SingleTone<PathFinder>
@@ -22,6 +23,7 @@ public class PathFinder : SingleTone<PathFinder>
     [SerializeField] private List<Node> _finalList;
     private Node[,] _mapNodes;
     public readonly int _maxRoadLenght = 8; // 최대 이동 가능 거리
+    private List<Node> _fixedNodes;
 
     // 디버그
     [SerializeField] private GameObject _start;
@@ -295,20 +297,30 @@ public class PathFinder : SingleTone<PathFinder>
         for (int i = 0; i < _tiles.Length; i++)
         {
             //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
-            _tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
-        }
+            bool isNotExist = true;
+            for(int fi = 0; fi < _fixedNodes.Count; fi++)
+            {
+				if (_fixedNodes[fi]._tile == _tiles[i])
+                {
+                    isNotExist = false;
+                    break;
+                }
+			}
+            if(isNotExist) // 고정된 노드가 아니라면
+				_tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
+		}
     }
 
     // 해당하는 범위 내의 타일을 지정한 스프라이트로 변경
-    public void DrawRange(Node[,] nodes, Sprite drawSprite, int range, bool usePass)
+    public void DrawRange(Node[,] nodes, Sprite drawSprite, int range, bool usePass, bool fixNodes = false)
     {
         DrawTileDeafult();
 
-        for (int i = 0; i < _tiles.Length; i++)
+/*        for (int i = 0; i < _tiles.Length; i++)
         {
             //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
             _tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
-		}
+		}*/
 
         List<Node> activeNodes = GetMovableRangeBasePathFinding(nodes, range, usePass);
 
@@ -316,6 +328,8 @@ public class PathFinder : SingleTone<PathFinder>
         {
 			//activeNodes[i]._tile.ChangeColor(drawColor);
 			activeNodes[i]._tile.ChangeSprite(drawSprite);
+            if(fixNodes)
+                _fixedNodes.Add(activeNodes[i]);
 		}
     }
 
@@ -330,6 +344,20 @@ public class PathFinder : SingleTone<PathFinder>
             Node[,] nodes = CalculateMovableRange(hit.transform.position, _maxRoadLenght);
             DrawRange(nodes, drawSprite, range, usePass);
         }
+    }
+
+    private void FixNodes(List<Node> nodes)
+    {
+        for(int i = 0; i < nodes.Count; i++)
+        {
+            if (!_fixedNodes.Contains(nodes[i]))
+                _fixedNodes.Add(nodes[i]);
+		}
+    }
+
+    public void ClearFixedNodes()
+    {
+        _fixedNodes.Clear();
     }
 
     private void Update()

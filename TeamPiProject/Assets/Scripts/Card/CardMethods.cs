@@ -40,10 +40,8 @@ public class CardMethods : MonoBehaviour
 	// 007
 	public void InstantHpChange(int order, List<int> list)
 	{
-		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-		Character target = objs[order].GetComponent<Character>();
 		pc.DamagedCharacter(-list[0]);
 
 		Debug.Log("card methods - Instant Hp Change");
@@ -52,7 +50,6 @@ public class CardMethods : MonoBehaviour
     // 008
 	public void GetShield(int order, List<int> list)
 	{
-		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         pc.AddSheild(list[0]);
@@ -82,6 +79,18 @@ public class CardMethods : MonoBehaviour
 		Debug.Log("card methods - pick card");
 	}
 
+	// 013
+	public void Rob(int order, List<int> list)
+	{
+		CardManager._Instance.CardToHand(list[0]);
+
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		pc.DamagedCharacter(-10);
+
+		Debug.Log("card methods - Rob");
+	}
+
 	// 014
 	public void KnockBack(int order, List<int> list) // 예를 들어 넉백은 카드 뽑기 = 0, 적 선택 + 데미지 + 넉백 = 1이므로, order = 1
 	{
@@ -102,7 +111,7 @@ public class CardMethods : MonoBehaviour
         Character target = objs[order].GetComponent<Character>();
         pc.AttackCharacter(target, -list[0]);
 
-        Debug.Log("card methods - hp changed");
+        Debug.Log("card methods - Hp Changed Heal");
     }
 
 	// 019
