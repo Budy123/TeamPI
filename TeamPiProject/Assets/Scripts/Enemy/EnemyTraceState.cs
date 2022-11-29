@@ -6,15 +6,15 @@ public class EnemyTraceState : EnemyState
 {
 	public override void BeginState(Enemy _enemy)
 	{
-        PathFinder._Instance.ClearFixedNodes();
+        //PathFinder._Instance.ClearFixedNodes();
         TracePlayer(_enemy);
         _enemy.ChangeState(new EnemyReadyState(), _enemy);
-        TurnManager._Instance.SetPlayerTurn();
-    }
+		EnemyManager._Instance.RegistEndedTurn();
+	}
 
 	public override void EndState(Enemy _enemy)
 	{
-        VisualizeAttackRange();
+        VisualizeAttackRange(_enemy);
     }
 
 	public override void EnemyUpdate(Enemy _enemy)
@@ -29,7 +29,7 @@ public class EnemyTraceState : EnemyState
         Debug.Log("TracePlayer");
     }
 
-    public Tile TargetTile(Enemy _enemy)
+    public virtual Tile TargetTile(Enemy _enemy)
     {
         PlayerCharacter target = FindShortestC(_enemy);
         PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
@@ -44,7 +44,7 @@ public class EnemyTraceState : EnemyState
         return PathFinder._Instance._finalList[1]._tile;
     }
 
-    public PlayerCharacter FindShortestC(Enemy _enemy)
+    public virtual PlayerCharacter FindShortestC(Enemy _enemy)
     {
         List<GameObject> foundObjects = new List<GameObject>(GameObject.FindGameObjectsWithTag("Player"));
         List<PlayerCharacter> foundChar = new List<PlayerCharacter>();
@@ -70,15 +70,13 @@ public class EnemyTraceState : EnemyState
         return character;
     }
 
-    public virtual void VisualizeAttackRange()
+    public virtual void VisualizeAttackRange(Enemy _enemy)
     {
         List<string> _string = new List<string>();
         _string.Add("Enemy");
-        for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
-        {
-            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(EnemyManager._Instance._curEnemyList[i]._CurTile.transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, DataController._Instance._enemyRangeTile, EnemyManager._Instance._curEnemyList[i]._Distance, true, _string, true);
-        }
+
+        PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy._CurTile.transform.position, PathFinder._Instance._maxRoadLenght);
+        PathFinder._Instance.DrawRange(nodes, DataController._Instance._enemyRangeTile, _enemy._Distance, true, _string, true);
 
         Debug.Log("VisualizeAttackRange");
     }
