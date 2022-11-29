@@ -12,7 +12,7 @@ public class Tile : MonoBehaviour
     public Color _DefaultColor { get { return _defaultColor; }}
     private Color _currentColor; // 현재 타일 색
     [SerializeField] private Sprite _defaultSprite; // 기본 타일 스프라이트
-    public Sprite _DefaultSprite { get { return _defaultSprite; } }
+    public Sprite _DefaultSprite { get { return _defaultSprite; } set { _defaultSprite = value; } }
     private Sprite _currentSprite; // 현재 타일 스프라이트
     public enum TileType { Normal, Selected}
     public Dictionary<TileType, Sprite> tileSprite;

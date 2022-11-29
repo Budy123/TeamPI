@@ -332,7 +332,7 @@ public class PathFinder : SingleTone<PathFinder>
         for (int i = 0; i < _tiles.Length; i++)
         {
             //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
-            bool isNotExist = true;
+            /*bool isNotExist = true;
             for(int fi = 0; fi < _fixedNodes.Count; fi++)
             {
 				if (_fixedNodes[fi]._tile == _tiles[i])
@@ -341,7 +341,7 @@ public class PathFinder : SingleTone<PathFinder>
                     break;
                 }
 			}
-            if(isNotExist) // 고정된 노드가 아니라면
+            if(isNotExist) // 고정된 노드가 아니라면*/
 				_tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
 		}
     }
@@ -365,8 +365,11 @@ public class PathFinder : SingleTone<PathFinder>
             {
 				//activeNodes[i]._tile.ChangeColor(drawColor);
 				activeNodes[i]._tile.ChangeSprite(drawSprite);
-				if (fixNodes)
+                if (fixNodes)
+                {
+                    activeNodes[i]._tile._DefaultSprite = drawSprite;
 					_fixedNodes.Add(activeNodes[i]);
+				}
 			}
 		}
     }
@@ -389,13 +392,20 @@ public class PathFinder : SingleTone<PathFinder>
         for(int i = 0; i < nodes.Count; i++)
         {
             if (!_fixedNodes.Contains(nodes[i]))
-                _fixedNodes.Add(nodes[i]);
+            {
+				_fixedNodes.Add(nodes[i]);
+			}
+                
 		}
     }
 
     public void ClearFixedNodes()
     {
-        _fixedNodes.Clear();
+        for(int i = 0; i < _fixedNodes.Count; i++)
+        {
+            _fixedNodes[i]._tile._DefaultSprite = DataController._Instance._defaultTile;
+        }
+        _fixedNodes.Clear();;
 		DrawTileDeafult();
 	}
 
