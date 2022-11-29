@@ -494,4 +494,18 @@ public class CardMethods : MonoBehaviour
 			}
 		}
 	}
+
+	public void ActiveAnimSkill()
+    {
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		pc._animator.SetTrigger("Skill");
+	}
+
+	public void ActiveAnimAttack()
+    {
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		pc._animator.SetTrigger("Attack");
+	}
 }

@@ -26,6 +26,7 @@ public class EnemyAttackState : EnemyState
 	public virtual void EnemyAttack(Enemy _enemy)
     {
         _enemy.AttackCharacter(_enemy._curTarget, _enemy._CurrentDamage);
+		_enemy._curTarget._isHitted = true;
 		Debug.Log("AttackPlayer");
 	}
 }

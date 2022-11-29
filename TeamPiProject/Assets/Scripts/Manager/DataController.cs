@@ -72,4 +72,10 @@ public class DataController : SingleTone<DataController>
     {
         DataSaver._Instance.LoadData();   
     }
+
+    public void ActiveSkillAnim(int caster)
+    {
+        PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+        pc._animator.SetTrigger("Skill");
+    }
 }

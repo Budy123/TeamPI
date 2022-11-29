@@ -92,6 +92,11 @@ public class PlayerCharacter : Character
 		/*if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 			ActivePassive(_casterID);*/
 
+		if (_isHitted)
+		{
+			_animator.SetTrigger("Hit");
+			_isHitted = false;
+		}
 	}
 
     public override float HitCharacter(Character attacker, float damage)
@@ -123,6 +128,12 @@ public class PlayerCharacter : Character
         _CurrentShield += shieldValue;
         _statusUI.UpdateUI(this);
     }
+
+/*	public override float AttackCharacter(Character defenser, float damage)
+	{
+		_animator.SetTrigger("Attack");
+		return AttackCharacter(defenser, damage);
+	}*/
 
 
 

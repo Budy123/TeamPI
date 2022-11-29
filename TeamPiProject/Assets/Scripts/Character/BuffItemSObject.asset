@@ -15,29 +15,22 @@ MonoBehaviour:
   _items:
   - _icon: {fileID: 21300000, guid: 9e27d965c3bd7c441a25e1d2f714df73, type: 3}
     _type: 0
-    _round: 0
+    _isBuff: 1
+  - _icon: {fileID: 21300000, guid: 9e27d965c3bd7c441a25e1d2f714df73, type: 3}
+    _type: 1
     _isBuff: 1
   - _icon: {fileID: 21300000, guid: 5ab7954e3f6e1634a9c46731b4170138, type: 3}
-    _type: 1
-    _round: 0
-    _isBuff: 1
-  - _icon: {fileID: 21300000, guid: e925ad763d0a44b4f8bfb84a9b21dadb, type: 3}
     _type: 2
-    _round: 0
     _isBuff: 1
   - _icon: {fileID: 21300000, guid: 51d2525b4820bbe40ba9eefa68b06fdc, type: 3}
     _type: 3
-    _round: 0
     _isBuff: 0
-  - _icon: {fileID: 21300000, guid: ef4c61ae9b5eca74a906a288fe6f83df, type: 3}
+  - _icon: {fileID: 21300000, guid: e925ad763d0a44b4f8bfb84a9b21dadb, type: 3}
     _type: 4
-    _round: 0
     _isBuff: 0
   - _icon: {fileID: 21300000, guid: d40e27f425ff1e1408a0a83b4d1d18f4, type: 3}
     _type: 5
-    _round: 0
     _isBuff: 0
   - _icon: {fileID: 21300000, guid: d40e27f425ff1e1408a0a83b4d1d18f4, type: 3}
     _type: 6
-    _round: 0
     _isBuff: 0

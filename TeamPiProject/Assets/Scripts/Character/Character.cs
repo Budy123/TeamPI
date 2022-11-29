@@ -39,6 +39,7 @@ public class Character : MonoBehaviour
     public bool _isGetImmortality = false; //불사
     public bool _isGetInvincibility = false; //무적
     //public bool _isGetDefense = false; //방어
+    public bool _isHitted = false;
 
     // 이동 관련
     [Header("Moving option")]
@@ -55,6 +56,7 @@ public class Character : MonoBehaviour
     // 개체 정보
     [Header("Character Status")]
     [SerializeField] private string _name;
+    public Animator _animator;
 
     [Header("Test Only")]
     public bool _testTrigger;
@@ -66,6 +68,11 @@ public class Character : MonoBehaviour
         _testTrigger = false;
         _isLive = true;
         //_currentHp = _maxHp;
+    }
+
+    private void Awake()
+    {
+        _animator = GetComponent<Animator>();
     }
 
     protected virtual void Update()
@@ -167,12 +174,17 @@ public class Character : MonoBehaviour
         if (_isGetInvincibility)
             damage = 0;
 
+        _animator.SetTrigger("Attack");
+
         return defenser.HitCharacter(this, damage);
     }
 
     public virtual void DamagedCharacter(float damage)
     {
 		_currentHp -= damage;
+
+        if (_currentHp <= 0)
+            DeathProc();
 	}
 
     // 본 메소드는 attacker가 한 칸 범위에 있을 때를 상정하고 제작함
@@ -209,8 +221,15 @@ public class Character : MonoBehaviour
 
     public virtual void DeathProc()
     {
+        _animator.SetTrigger("Died");
         _isLive = false;
+        Invoke("SetObjFalse", 1f);
+    }
+
+    private void SetObjFalse()
+    {
         gameObject.SetActive(false);
+        _animator.SetTrigger("Idle");
     }
 
     public virtual void ReviveProc(int revivalHP, bool isFullHP = false)
