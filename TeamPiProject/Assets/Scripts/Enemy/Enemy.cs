@@ -9,7 +9,6 @@ public class Enemy : Character
     [Header("UI Option")]
     [SerializeField] public StatusUI _statusUI;
     [SerializeField] public Vector3 _uiPos;
-    public Sprite _rangeSprite;
 
     // state
     private EnemyAttackState _attackState = new EnemyAttackState();
