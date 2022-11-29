@@ -10,24 +10,13 @@ public class StoryUI : MonoBehaviour
     private string _writerText = "";
     [SerializeField]private List<GameObject> _illust = new List<GameObject>();
     [SerializeField] private GameObject _Story = null;
-    private bool _canMouseDown = false;
+
 
     void Start()
     {
         StartCoroutine(Chat());
     }
 
-    void Update()
-    {
-        if(_canMouseDown)
-        {
-            if(Input.anyKey)
-            {
-                _Story.SetActive(false);
-                _canMouseDown = false;
-            }
-        }
-    }
 
     IEnumerator Chat()
     {
@@ -58,7 +47,34 @@ public class StoryUI : MonoBehaviour
         yield return StartCoroutine(PlayerChat("우리는 이 땅의 주도권을 되찾을 것이다."));
         yield return StartCoroutine(PlayerChat("KILL THE SKY!"));
         ChangeIllust(5);
-        _canMouseDown = true;
+
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(6);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(7);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(8);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(9);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(10);
+        yield return StartCoroutine(PlayerChat(" "));
+
+        ChangeIllust(11);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(12);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(13);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(14);
+        yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(15);
+        yield return StartCoroutine(PlayerChat(" "));
+
+        ChangeIllust(16);
+        yield return StartCoroutine(PlayerChat(" "));
+
+        NextScene("PickCharacter");
     }
 
     IEnumerator PlayerChat(string text)
