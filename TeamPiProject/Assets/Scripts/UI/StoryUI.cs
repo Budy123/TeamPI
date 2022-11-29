@@ -73,6 +73,8 @@ public class StoryUI : MonoBehaviour
 
         ChangeIllust(16);
         yield return StartCoroutine(PlayerChat(" "));
+        ChangeIllust(17);
+        yield return StartCoroutine(PlayerChat(" "));
 
         NextScene("PickCharacter");
     }
