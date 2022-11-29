@@ -30,6 +30,8 @@ public class CardEvent : InteractEvent
 
 	public override void PreEvent(PlayerInteraction interactor)
 	{
+		interactor._isTileSelect = interactor._curCardData._cardItem._methods[0]._tag == "Tile";
+
 		switch (interactor._curCardData._cardItem._methods[0]._tag)
 		{
 			case "": // 즉발사용
@@ -40,7 +42,7 @@ public class CardEvent : InteractEvent
 			case "Tile": // 타일 선택
 				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
 				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
-				if(param != null)
+				if(!interactor._isTileSelect && param != null)
 				{
 					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
 					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
@@ -49,6 +51,8 @@ public class CardEvent : InteractEvent
 				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}
+
+		
 
 		CardManager._Instance.GetCardEnlarge(interactor._curCardData);
 		interactor._cardIsUp = true;
@@ -81,5 +85,30 @@ public class CardEvent : InteractEvent
 	public override void PopFailedEvent(PlayerInteraction interactor)
 	{
 		
+	}
+
+	public override void PopSuccessEvnet(PlayerInteraction interactor)
+	{
+		switch (interactor._curCardData._cardItem._methods[0]._tag)
+		{
+			case "": // 즉발사용
+
+				break;
+			case "Enemy": // 적선택
+			case "Player": // 아군 선택
+			case "Tile": // 타일 선택
+				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
+				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
+				if (param != null)
+				{
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+				}
+
+				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+				break;
+		}
+
+		interactor._isTileSelect = interactor._curCardData._cardItem._methods[0]._tag == "Tile";
 	}
 }

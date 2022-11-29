@@ -35,6 +35,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private InteractEvent _currentEvent;
     private Stack<TagUEvent> _currentStack;
     public int _curCaster;
+    public bool _isTileSelect;
 
     // 임시
     public void OnClickReset()
@@ -256,6 +257,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 {
 					curEvent.InvokeMethods(); // 이벤트 실행
 					stack.Pop();
+                    iEvent.PopSuccessEvnet(this);
 
 					if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
 					{
@@ -334,6 +336,15 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 break;
             case "Status":
                 _hoverObj.GetComponent<SpecialMoveData>().SetPanel(true);
+                break;
+
+            case "Tile":
+                if (_isTileSelect)
+                {
+					TagUEvent.Parameter param = _curCardData._cardItem.GetParameter(_curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_hoverObj.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, _selectedTargets[0].CompareTag("Tile"));
+				}
                 break;
         }
     }
@@ -481,11 +492,13 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if (_currentEvent == null) // 해당 태그가 존재하지 않는다면
             _currentEvent = FindEventByTag("Normal"); // 기본(Normal) 태그를 찾아옴
 
-        if (_currentEvent.GetStartCondition(this))
-        {
-			_currentEvent.Initialize(this);
 
-			PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
+		_currentEvent.Initialize(this);
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
+		PlayerManager._Instance.SetPlayer(pc);
+
+		if (_currentEvent.GetStartCondition(this))
+        {
 			// 캐스터가 0인 경우 GetPlayer에서 얻어지지 않으므로 해당 경우를 포함
 			if (_curCaster == 0 || pc != null) // 캐스터가 존재하는 경우
 			{
