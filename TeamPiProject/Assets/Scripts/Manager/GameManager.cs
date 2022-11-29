@@ -16,4 +16,14 @@ public class GameManager : SingleTone<GameManager>
 	{
 		SceneManager.LoadScene(SceneManager.GetActiveScene().name);
 	}
+
+	public void GoToDungeon()
+	{
+		SceneManager.LoadScene("Dungeon");
+	}
+
+	public void GoToTitle()
+	{
+		SceneManager.LoadScene("Title");
+	}
 }

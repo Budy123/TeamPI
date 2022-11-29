@@ -8,7 +8,14 @@ public class EnemyManager : SingleTone<EnemyManager>
 
     private int _turnEndEnemies = 0;
 
-    public void RegistEndedTurn()
+    public GameObject panelObj;
+
+	private void Start()
+	{
+        panelObj.SetActive(false);
+	}
+
+	public void RegistEndedTurn()
     {
         _turnEndEnemies++;
         if(_turnEndEnemies >= _curEnemyList.Count)
@@ -27,4 +34,12 @@ public class EnemyManager : SingleTone<EnemyManager>
         _curEnemyList.Remove(enemy);
         DestroyImmediate(enemy.gameObject);
     }
+
+	private void Update()
+	{
+		if(_curEnemyList.Count <= 0) {
+            panelObj.SetActive(true);
+
+		}
+	}
 }
