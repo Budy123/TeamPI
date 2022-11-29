@@ -41,7 +41,7 @@ public class Enemy_Spirit_TraceState : EnemyState
 
         PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0, 0), objPos, PathFinder._Instance._maxRoadLenght);
 
-        return PathFinder._Instance._FinalList[1]._tile;
+        return PathFinder._Instance._finalList[1]._tile;
     }
 
     public PlayerCharacter FindShortestC(Enemy _enemy)
@@ -72,12 +72,14 @@ public class Enemy_Spirit_TraceState : EnemyState
 
     public virtual void VisualizeAttackRange()
     {
+        List<string> _string = new List<string>();
+        _string.Add("Enemy");
         for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
         {
             if(EnemyManager._Instance._curEnemyList[i]._isTargetInDistance())
             {
                 PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(EnemyManager._Instance._curEnemyList[i]._curTarget.transform.position, PathFinder._Instance._maxRoadLenght);
-                PathFinder._Instance.DrawRange(nodes, EnemyManager._Instance._curEnemyList[i]._rangeSprite, EnemyManager._Instance._curEnemyList[i]._AttackRange, true, true);
+                PathFinder._Instance.DrawRange(nodes, EnemyManager._Instance._curEnemyList[i]._rangeSprite, EnemyManager._Instance._curEnemyList[i]._AttackRange, true, _string, true);
             }
         }
 
