@@ -339,11 +339,22 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                 break;
 
             case "Tile":
-                if (_isTileSelect)
+                if (_curCardData != null && _isTileSelect)
                 {
 					TagUEvent.Parameter param = _curCardData._cardItem.GetParameter(_curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
-					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_hoverObj.transform.position, PathFinder._Instance._maxRoadLenght);
-					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, _selectedTargets[0].CompareTag("Tile"));
+					int caster = _curCardData._cardItem._caster;
+					PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+                    int x = (int)Mathf.Round(Mathf.Abs(pc.transform.position.x - _hoverObj.transform.position.x));
+                    int y = (int)Mathf.Round(Mathf.Abs(pc.transform.position.y - _hoverObj.transform.position.y));
+                    PathFinder.Pos objPos = new PathFinder.Pos(x, y);
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+                    PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0, 0), objPos, PathFinder._Instance._maxRoadLenght, true);
+
+                    if (PathFinder._Instance._finalList.Count-1 > 0 && PathFinder._Instance._finalList.Count-1 <= param._data)
+                    {
+						PathFinder.Node[,] tileNodes = PathFinder._Instance.CalculateMovableRange(_hoverObj.transform.position, PathFinder._Instance._maxRoadLenght);
+						PathFinder._Instance.DrawRange(tileNodes, DataController._Instance._playerRangeTile, param._data, _selectedTargets[0].CompareTag("Tile"), null);
+					}
 				}
                 break;
         }
@@ -407,7 +418,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true);
+            PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true, null);
             _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
             _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }

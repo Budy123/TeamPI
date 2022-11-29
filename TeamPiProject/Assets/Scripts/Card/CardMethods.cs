@@ -57,7 +57,7 @@ public class CardMethods : MonoBehaviour
 		
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -82,7 +82,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -161,7 +161,7 @@ public class CardMethods : MonoBehaviour
 
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -230,7 +230,7 @@ public class CardMethods : MonoBehaviour
 
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -298,7 +298,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -391,7 +391,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		int enemyCount = 0;
 		for (int i = 0; i < nodesInRange.Count; i++)
@@ -435,7 +435,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 6, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 6, true);
 
 		bool isDied = false;
 		for (int i = 0; i < nodesInRange.Count; i++)
@@ -486,7 +486,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], true);
 		
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{

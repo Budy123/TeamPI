@@ -97,6 +97,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
     - _tag: 
       _order: 2
       _methods:
@@ -114,6 +115,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
   - _casterId: 2
     _methods:
     - _tag: 
@@ -133,6 +135,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
     - _tag: 
       _order: 2
       _methods:
@@ -150,6 +153,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
   - _casterId: 3
     _methods:
     - _tag: 
@@ -169,6 +173,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
     - _tag: 
       _order: 2
       _methods:
@@ -186,6 +191,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
   - _casterId: 5
     _methods:
     - _tag: 
@@ -205,6 +211,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
     - _tag: 
       _order: 2
       _methods:
@@ -222,6 +229,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
   - _casterId: 6
     _methods:
     - _tag: 
@@ -241,6 +249,7 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
     - _tag: 
       _order: 2
       _methods:
@@ -258,3 +267,4 @@ MonoBehaviour:
               m_StringArgument: 
               m_BoolArgument: 0
             m_CallState: 2
+      _traceCursor: 0
