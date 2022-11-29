@@ -123,7 +123,7 @@ public class PathFinder : SingleTone<PathFinder>
                     if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
                     {
                         Tile tile = objs[objIndex].gameObject.GetComponent<Tile>();
-                        if(tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Character"))
+                        if(tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Player"))
                         {
                             PlayerCharacter obj = tile._ObjectOnTile.GetComponent<PlayerCharacter>();
                             return obj;
