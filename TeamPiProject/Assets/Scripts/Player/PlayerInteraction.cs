@@ -344,8 +344,8 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
 					TagUEvent.Parameter param = _curCardData._cardItem.GetParameter(_curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
 					int caster = _curCardData._cardItem._caster;
 					PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-                    int x = (int)Mathf.Round(Mathf.Abs(pc.transform.position.x - _hoverObj.transform.position.x));
-                    int y = (int)Mathf.Round(Mathf.Abs(pc.transform.position.y - _hoverObj.transform.position.y));
+                    int x = (int)Mathf.Round(_hoverObj.transform.position.x - pc.transform.position.x);
+                    int y = (int)Mathf.Round(_hoverObj.transform.position.y - pc.transform.position.y);
                     PathFinder.Pos objPos = new PathFinder.Pos(x, y);
 					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
                     PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0, 0), objPos, PathFinder._Instance._maxRoadLenght, true);

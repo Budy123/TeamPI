@@ -6,35 +6,42 @@ public class EnemyTraceState : EnemyState
 {
 	public override void BeginState(Enemy _enemy)
 	{
-
+        PathFinder._Instance.ClearFixedNodes();
+        TracePlayer(_enemy);
+        _enemy.ChangeState(new EnemyReadyState(), _enemy);
+        TurnManager._Instance.SetPlayerTurn();
     }
 
 	public override void EndState(Enemy _enemy)
 	{
+        VisualizeAttackRange();
     }
 
 	public override void EnemyUpdate(Enemy _enemy)
 	{
-		if(TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
-        {
-            TracePlayer(_enemy);
-            _enemy.ChangeState(new EnemyReadyState());
-            TurnManager._Instance.SetPlayerTurn();
-        }
-	}
+    }
 
 	public virtual void TracePlayer(Enemy _enemy)
 	{
-        PlayerCharacter target;
-        target = FindShortestC(_enemy);
-        List<PathFinder.Node> path = new List<PathFinder.Node>();
-        //가장 가까운 타켓으로 가는 최단 경로 탐색? 한 칸 이동?
-
-        PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
-        List<PathFinder.Node> list = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, _enemy._MoveCount, true);
-        _enemy.RegistTargetForMoving(list[0]._tile);
+        Tile tile = TargetTile(_enemy);
+        _enemy.RegistTargetForMoving(tile);
 
         Debug.Log("TracePlayer");
+    }
+
+    public Tile TargetTile(Enemy _enemy)
+    {
+        PlayerCharacter target = FindShortestC(_enemy);
+        PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
+
+        int x = (int)Mathf.Round(target.transform.position.x - _enemy.transform.position.x);
+        int y = (int)Mathf.Round(target.transform.position.y - _enemy.transform.position.y);
+
+        PathFinder.Pos objPos = new PathFinder.Pos(x, y);
+
+        PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0,0), objPos, PathFinder._Instance._maxRoadLenght, true);
+        
+        return PathFinder._Instance._finalList[1]._tile;
     }
 
     public PlayerCharacter FindShortestC(Enemy _enemy)
@@ -61,5 +68,18 @@ public class EnemyTraceState : EnemyState
             }
         }
         return character;
+    }
+
+    public virtual void VisualizeAttackRange()
+    {
+        List<string> _string = new List<string>();
+        _string.Add("Enemy");
+        for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
+        {
+            PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(EnemyManager._Instance._curEnemyList[i]._CurTile.transform.position, PathFinder._Instance._maxRoadLenght);
+            PathFinder._Instance.DrawRange(nodes, EnemyManager._Instance._curEnemyList[i]._rangeSprite, EnemyManager._Instance._curEnemyList[i]._Distance, true, _string, true);
+        }
+
+        Debug.Log("VisualizeAttackRange");
     }
 }
