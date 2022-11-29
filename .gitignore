@@ -24,6 +24,7 @@
 
 # FMOD
 .cache/
+fmod_editor.log
 
 # Visual Studio cache directory
 .vs/
