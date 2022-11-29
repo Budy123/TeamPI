@@ -1468,6 +1468,14 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 743175448}
     m_Modifications:
+    - target: {fileID: 6724970067600610554, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4375355}
+    - target: {fileID: 6724970067600610554, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: GameRestart
+      objectReference: {fileID: 0}
     - target: {fileID: 6724970068004383032, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

@@ -221,23 +221,18 @@ public class Character : MonoBehaviour
 
     public virtual void DeathProc()
     {
-        _animator.SetTrigger("Died");
+        _animator.SetBool("Died", true);
         _isLive = false;
-        Invoke("SetObjFalse", 1f);
-    }
-
-    private void SetObjFalse()
-    {
-        gameObject.SetActive(false);
-        _animator.SetTrigger("Idle");
-    }
+		gameObject.SetActive(false);
+	}
 
     public virtual void ReviveProc(int revivalHP, bool isFullHP = false)
     {
 		_isLive = true;
 		gameObject.SetActive(true);
+		_animator.SetBool("Died", false);
 
-        if (isFullHP)
+		if (isFullHP)
             _currentHp = _maxHp;
         else
             _currentHp = revivalHP;

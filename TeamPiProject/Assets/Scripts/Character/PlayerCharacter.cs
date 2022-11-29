@@ -144,6 +144,7 @@ public class PlayerCharacter : Character
 		_tombRenderer.enabled = false;
 		_spineRenderer.enabled = true;
 		PlayerManager._Instance._DiedPlayerCount--;
+		gameObject.SetActive(true);
 	}
 
 	public override void DeathProc()
@@ -152,9 +153,9 @@ public class PlayerCharacter : Character
 		_tombRenderer.enabled = true;
 		_spineRenderer.enabled = false;
 		PlayerManager._Instance._DiedPlayerCount++;
+		gameObject.SetActive(true);
+		_isLive = false;
 	}
-
-
 	/*	public override float AttackCharacter(Character defenser, float damage)
 		{
 			_animator.SetTrigger("Attack");
