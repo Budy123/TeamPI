@@ -59,7 +59,6 @@ public class Enemy : Character
         _statusUI.transform.position = transform.position + _uiPos;
     }
 
-
     public bool _isTargetInDistance(int value = 0) // value는 보정치
     {
         PlayerCharacter obj = null;
