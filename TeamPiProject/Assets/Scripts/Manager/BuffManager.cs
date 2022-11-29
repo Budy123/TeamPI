@@ -15,10 +15,20 @@ public class BuffManager : SingleTone<BuffManager>
         {
             if (_itemSObject._items[i]._type == type)
             {
-                var buffObject = Instantiate(_buffPrefab,
-                    target.GetComponent<StatusUI>()._buffPosList[target._getBuffList.Count].position,
-                    Static.QI,
-                    target.GetComponent<StatusUI>()._buffPosList[target._getBuffList.Count]);
+                GameObject buffObject = null;
+
+				if (target.tag == "Player")
+                {
+					buffObject = Instantiate(_buffPrefab,
+					((PlayerCharacter)target)._statusUI._buffPosList[target._getBuffList.Count].position,
+					Static.QI,
+					((PlayerCharacter)target)._statusUI._buffPosList[target._getBuffList.Count]);
+				}
+                else if(target.tag == "Enemy")
+                {
+                    break;
+                }
+                
                 var buff = buffObject.GetComponent<BuffInfo>();
                 buff.MakeBuff(_itemSObject._items[i], round);
                 target._getBuffList.Add(buff);

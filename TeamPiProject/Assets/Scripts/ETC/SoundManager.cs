@@ -47,4 +47,20 @@ public class SoundManager : SingleTone<SoundManager>
 			_emitter.Play();
 		}
 	}
+
+	[System.Serializable]
+	public class SoundEventEmitters
+	{
+		public List<SoundEventEmitter> _eventEmitters;
+
+		public SoundEventEmitter GetSoundEventData(string name)
+		{
+			for (int i = 0; i < _eventEmitters.Count; i++)
+			{
+				if (_eventEmitters[i]._curEvent._name == name)
+					return _eventEmitters[i];
+			}
+			return null;
+		}
+	}
 }

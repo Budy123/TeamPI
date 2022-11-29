@@ -98,6 +98,9 @@ GameObject:
   - component: {fileID: 9118276739351610421}
   - component: {fileID: 9118276739351610420}
   - component: {fileID: 9118276739351610430}
+  - component: {fileID: 628091031444704431}
+  - component: {fileID: 8966182218041305681}
+  - component: {fileID: 8139911178087071179}
   m_Layer: 3
   m_Name: Knight
   m_TagString: Player
@@ -280,10 +283,14 @@ MonoBehaviour:
   _isGetStunned: 0
   _isGetImmortality: 0
   _isGetInvincibility: 0
+  _isHitted: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
   _moveSpeed: 10
+  _isMoving: 0
+  _curTile: {fileID: 0}
   _name: "\uBC29\uD328\uAE30\uC0AC"
+  _animator: {fileID: 0}
   _testTrigger: 0
   _testTarget: {fileID: 0}
   _maxShield: 10
@@ -315,6 +322,38 @@ MonoBehaviour:
   _tombSprite: {fileID: 21300000, guid: 2e002c5ec0f34504a9d812ee946772d4, type: 3}
   _spineRenderer: {fileID: 9118276739351610416}
   _tombRenderer: {fileID: 8587373193915239230}
+  attackSound:
+    _eventEmitters:
+    - _emitter: {fileID: 628091031444704431}
+      _curEvent:
+        _name: 1
+        _soundEvent:
+          Guid:
+            Data1: -633835298
+            Data2: 1130128913
+            Data3: -296714107
+            Data4: -66801169
+          Path: "event:/\uB354\uBE59/Character/Knight/Character_Knight_Attack1"
+    - _emitter: {fileID: 8966182218041305681}
+      _curEvent:
+        _name: 2
+        _soundEvent:
+          Guid:
+            Data1: -1434112653
+            Data2: 1118134163
+            Data3: 962032309
+            Data4: -1097976867
+          Path: "event:/\uB354\uBE59/Character/Knight/Character_Knight_Attack2"
+    - _emitter: {fileID: 8139911178087071179}
+      _curEvent:
+        _name: 3
+        _soundEvent:
+          Guid:
+            Data1: 1265609894
+            Data2: 1157297366
+            Data3: 2010330509
+            Data4: 1273419944
+          Path: "event:/\uB354\uBE59/Character/Knight/Character_Knight_Attack3"
   _casterID: 3
 --- !u!114 &9118276739351610430
 MonoBehaviour:
@@ -334,3 +373,93 @@ MonoBehaviour:
   - overrideDisabled: 0
     originalMaterial: {fileID: 2100000, guid: 04ae34800cca1174b93bda7d58bcaeee, type: 2}
     replacementMaterial: {fileID: 2100000, guid: 9ec2740097bd6b542a1e17e7b3c46e56, type: 2}
+--- !u!114 &628091031444704431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9118276739351610422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &8966182218041305681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9118276739351610422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &8139911178087071179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9118276739351610422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1

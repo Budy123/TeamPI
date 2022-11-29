@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.ComponentModel;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -80,6 +81,9 @@ public class PlayerCharacter : Character
 	[SerializeField] MeshRenderer _spineRenderer;
 	[SerializeField] SpriteRenderer _tombRenderer;
 
+	[Header("Sound")]
+	[SerializeField] SoundManager.SoundEventEmitters attackSound;
+
 	[Header("ETC")]
 	public int _casterID;
 
@@ -132,7 +136,14 @@ public class PlayerCharacter : Character
 		return finalDamage;
     }
 
-    public void AddSheild(float shieldValue)
+	public override float AttackCharacter(Character defenser, float damage)
+	{
+		int rand = UnityEngine.Random.Range(0, 3);
+		attackSound._eventEmitters[rand].Play();
+		return base.AttackCharacter(defenser, damage);
+	}
+
+	public void AddSheild(float shieldValue)
     {
         _CurrentShield += shieldValue;
         _statusUI.UpdateUI(this);

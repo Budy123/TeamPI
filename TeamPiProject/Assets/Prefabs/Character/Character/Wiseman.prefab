@@ -97,6 +97,9 @@ GameObject:
   - component: {fileID: 8864613823442738678}
   - component: {fileID: 7761171794767812802}
   - component: {fileID: 3118170920614343325}
+  - component: {fileID: 1842094119392253210}
+  - component: {fileID: 5078001111124516237}
+  - component: {fileID: 4286438760733371690}
   m_Layer: 3
   m_Name: Wiseman
   m_TagString: Player
@@ -315,4 +318,126 @@ MonoBehaviour:
   _tombSprite: {fileID: 21300000, guid: 2e002c5ec0f34504a9d812ee946772d4, type: 3}
   _spineRenderer: {fileID: 5388683401524740120}
   _tombRenderer: {fileID: 901936607766113962}
+  attackSound:
+    _eventEmitters:
+    - _emitter: {fileID: 1842094119392253210}
+      _curEvent:
+        _name: 1
+        _soundEvent:
+          Guid:
+            Data1: -1654596184
+            Data2: 1099238988
+            Data3: 1305269669
+            Data4: 357079300
+          Path: "event:/\uB354\uBE59/Character/Wiseman/Character_Wiseman_Attack1"
+    - _emitter: {fileID: 5078001111124516237}
+      _curEvent:
+        _name: 2
+        _soundEvent:
+          Guid:
+            Data1: -1774729969
+            Data2: 1089432592
+            Data3: 157637010
+            Data4: 1689656401
+          Path: "event:/\uB354\uBE59/Character/Wiseman/Character_Wiseman_Attack2"
+    - _emitter: {fileID: 4286438760733371690}
+      _curEvent:
+        _name: 3
+        _soundEvent:
+          Guid:
+            Data1: 1295051412
+            Data2: 1131356388
+            Data3: -901725286
+            Data4: 713441933
+          Path: "event:/\uB354\uBE59/Character/Wiseman/Character_Wiseman_Attack3"
   _casterID: 6
+--- !u!114 &1842094119392253210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5559911648145727069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &5078001111124516237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5559911648145727069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &4286438760733371690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5559911648145727069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1

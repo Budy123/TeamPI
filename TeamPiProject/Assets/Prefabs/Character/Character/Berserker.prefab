@@ -15,6 +15,9 @@ GameObject:
   - component: {fileID: 314560118502845504}
   - component: {fileID: 4151908262096708044}
   - component: {fileID: 7362032292755172916}
+  - component: {fileID: 3012226633366709936}
+  - component: {fileID: 6967288028514939264}
+  - component: {fileID: 3126592123009235195}
   m_Layer: 3
   m_Name: Berserker
   m_TagString: Player
@@ -233,7 +236,129 @@ MonoBehaviour:
   _tombSprite: {fileID: 21300000, guid: 2e002c5ec0f34504a9d812ee946772d4, type: 3}
   _spineRenderer: {fileID: 1058198482488306080}
   _tombRenderer: {fileID: 6695507958863580575}
+  attackSound:
+    _eventEmitters:
+    - _emitter: {fileID: 3012226633366709936}
+      _curEvent:
+        _name: 1
+        _soundEvent:
+          Guid:
+            Data1: 1767190828
+            Data2: 1329777356
+            Data3: 229046447
+            Data4: -1085682766
+          Path: "event:/\uB354\uBE59/Character/Berserker/Character_Berserker_Attack1"
+    - _emitter: {fileID: 6967288028514939264}
+      _curEvent:
+        _name: 2
+        _soundEvent:
+          Guid:
+            Data1: 1176045540
+            Data2: 1183175332
+            Data3: -226760799
+            Data4: -468492850
+          Path: "event:/\uB354\uBE59/Character/Berserker/Character_Berserker_Attack2"
+    - _emitter: {fileID: 3126592123009235195}
+      _curEvent:
+        _name: 3
+        _soundEvent:
+          Guid:
+            Data1: 51034032
+            Data2: 1096597467
+            Data3: 1983390614
+            Data4: -514872442
+          Path: "event:/\uB354\uBE59/Character/Berserker/Character_Berserker_Attack3"
   _casterID: 1
+--- !u!114 &3012226633366709936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77782887772660459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &6967288028514939264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77782887772660459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &3126592123009235195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77782887772660459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
 --- !u!1 &5063679561033655218
 GameObject:
   m_ObjectHideFlags: 0

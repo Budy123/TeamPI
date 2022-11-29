@@ -98,6 +98,9 @@ GameObject:
   - component: {fileID: 4132605168624800159}
   - component: {fileID: 4132605168624800156}
   - component: {fileID: 4132605168624800154}
+  - component: {fileID: 5793121350343395670}
+  - component: {fileID: 7805381311828639079}
+  - component: {fileID: 1069291822406141260}
   m_Layer: 3
   m_Name: Shaman
   m_TagString: Player
@@ -297,10 +300,14 @@ MonoBehaviour:
   _isGetStunned: 0
   _isGetImmortality: 0
   _isGetInvincibility: 0
+  _isHitted: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
   _moveSpeed: 10
+  _isMoving: 0
+  _curTile: {fileID: 0}
   _name: "\uC8FC\uC220\uC0AC"
+  _animator: {fileID: 0}
   _testTrigger: 0
   _testTarget: {fileID: 0}
   _maxShield: 10
@@ -331,4 +338,126 @@ MonoBehaviour:
   _tombSprite: {fileID: 21300000, guid: 2e002c5ec0f34504a9d812ee946772d4, type: 3}
   _spineRenderer: {fileID: 4132605168624800152}
   _tombRenderer: {fileID: 2611609117291439388}
+  attackSound:
+    _eventEmitters:
+    - _emitter: {fileID: 5793121350343395670}
+      _curEvent:
+        _name: 1
+        _soundEvent:
+          Guid:
+            Data1: 830626608
+            Data2: 1154733391
+            Data3: 573091490
+            Data4: -947772907
+          Path: "event:/\uB354\uBE59/Character/Shaman/Character_Shaman_Attack1"
+    - _emitter: {fileID: 7805381311828639079}
+      _curEvent:
+        _name: 2
+        _soundEvent:
+          Guid:
+            Data1: -1296210544
+            Data2: 1075829288
+            Data3: 678705331
+            Data4: 652305889
+          Path: "event:/\uB354\uBE59/Character/Shaman/Character_Shaman_Attack2"
+    - _emitter: {fileID: 1069291822406141260}
+      _curEvent:
+        _name: 3
+        _soundEvent:
+          Guid:
+            Data1: 684554920
+            Data2: 1116052091
+            Data3: 1117419933
+            Data4: 877780975
+          Path: "event:/\uB354\uBE59/Character/Shaman/Character_Shaman_Attack3"
   _casterID: 5
+--- !u!114 &5793121350343395670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4132605168624800130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &7805381311828639079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4132605168624800130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &1069291822406141260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4132605168624800130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
