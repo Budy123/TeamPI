@@ -98,12 +98,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffTargetToEnemy
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -115,12 +115,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffTargetToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -132,12 +132,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: DamageForRange
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -149,12 +149,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: RemoveHand
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -234,12 +234,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffAreaToEnemy
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -269,8 +269,8 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
           m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-          m_MethodName: 
-          m_Mode: 1
+          m_MethodName: Rob
+          m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -319,12 +319,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: HealAreaToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -336,12 +336,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: DeactiveBuffTargetToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -353,12 +353,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffTargetToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -387,12 +387,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: AddBuff
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -518,17 +518,17 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 106
-    _tag: Enemy,Player
+    _tag: Character
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: ShareLife
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -540,12 +540,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: EchoOfDeath
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -574,12 +574,12 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: ThickFog
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
