@@ -50,8 +50,6 @@ public class CardMethods : MonoBehaviour
 	// 004
 	public void BuffAreaToPlayer(int order, List<int> list)
 	{
-		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		Character target = objs[order].GetComponent<Character>();
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 		
@@ -154,8 +152,6 @@ public class CardMethods : MonoBehaviour
 	// 011
 	public void BuffAreaToEnemy(int order, List<int> list)
 	{
-		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		Character target = objs[order].GetComponent<Character>();
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
@@ -225,8 +221,6 @@ public class CardMethods : MonoBehaviour
 	public void HealAreaToPlayer(int order, List<int> list)
 	{
 		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);

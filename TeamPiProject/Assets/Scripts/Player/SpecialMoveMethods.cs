@@ -30,8 +30,7 @@ public class SpecialMoveMethods : MonoBehaviour
 	// ±Ã¼ö - È­»ìºñ
 	public void ArrowRain()
 	{
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(2); // ±Ã¼öÀÇ id
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
 		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 6, false);

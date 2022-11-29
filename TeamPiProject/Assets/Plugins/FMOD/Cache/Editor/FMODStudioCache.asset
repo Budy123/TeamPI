@@ -19,7 +19,7 @@ MonoBehaviour:
     Data3: 962032309
     Data4: -1097976867
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -46,7 +46,7 @@ MonoBehaviour:
     Data3: -567810687
     Data4: 244065498
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -73,7 +73,7 @@ MonoBehaviour:
     Data3: -636305267
     Data4: 1669174628
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -100,7 +100,7 @@ MonoBehaviour:
     Data3: -821864034
     Data4: -1253004597
   Banks:
-  - {fileID: -8629177891570909746}
+  - {fileID: 2487822972583737460}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -156,7 +156,7 @@ MonoBehaviour:
     Data3: 603745964
     Data4: 757531066
   Banks:
-  - {fileID: 6551559638808381903}
+  - {fileID: 2485514637754037620}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -183,7 +183,7 @@ MonoBehaviour:
     Data3: 2108842159
     Data4: 711160391
   Banks:
-  - {fileID: 3374838453292112479}
+  - {fileID: -1371906795820656939}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -238,7 +238,7 @@ MonoBehaviour:
     Data3: -1209088353
     Data4: 1170484898
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -273,7 +273,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 835
---- !u!114 &-8629177891570909746
+--- !u!114 &-8656276965757565598
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -283,15 +283,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/CardEF.bank
+  m_Name: bank:/ArcherEF+BS+Dub.bank
   m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CardEF.bank"
-  Name: CardEF
-  StudioPath: bank:/EF/CardEF
-  lastModified: 638053503951283599
+  Path: ../FMOD Sound Project/Build/Desktop/ArcherEF+BS+Dub.bank
+  Name: ArcherEF+BS+Dub
+  StudioPath: bank:/Character/ArcherEF+BS+Dub
+  lastModified: 638053597517994547
   FileSizes:
   - Name: Desktop
-    Value: 102496
+    Value: 534912
   Exists: 1
 --- !u!114 &-8615291458874866123
 MonoBehaviour:
@@ -314,7 +314,7 @@ MonoBehaviour:
     Data3: 511997103
     Data4: -455706180
   Banks:
-  - {fileID: -6119681586220819639}
+  - {fileID: -903992284602001661}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -368,7 +368,7 @@ MonoBehaviour:
     Data3: 997763975
     Data4: -2126412660
   Banks:
-  - {fileID: -1036746298986241998}
+  - {fileID: -7471296274935895847}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -403,26 +403,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1600
---- !u!114 &-8513006145787850894
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/ShamanEF+BS+Dub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ShamanEF+BS+Dub.bank"
-  Name: ShamanEF+BS+Dub
-  StudioPath: bank:/Character/ShamanEF+BS+Dub
-  lastModified: 638053503953124005
-  FileSizes:
-  - Name: Desktop
-    Value: 493024
-  Exists: 1
 --- !u!114 &-8479384622930882876
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -442,7 +422,7 @@ MonoBehaviour:
     Data3: -2078578296
     Data4: 1105210436
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -502,26 +482,6 @@ MonoBehaviour:
   Labels:
   - start
   - end
-  Exists: 1
---- !u!114 &-8354590777578087737
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/ZeusEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ZeusEF.bank"
-  Name: ZeusEF
-  StudioPath: bank:/Monster/ZeusEF
-  lastModified: 638053503953344060
-  FileSizes:
-  - Name: Desktop
-    Value: 1002432
   Exists: 1
 --- !u!114 &-8291914005091688909
 MonoBehaviour:
@@ -595,7 +555,7 @@ MonoBehaviour:
     Data3: 678705331
     Data4: 652305889
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -649,7 +609,7 @@ MonoBehaviour:
     Data3: -2089168242
     Data4: -276885191
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -716,7 +676,7 @@ MonoBehaviour:
     Data3: 1464074884
     Data4: 1952673972
   Banks:
-  - {fileID: -4152389470168388339}
+  - {fileID: -6623854971375605038}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -796,7 +756,7 @@ MonoBehaviour:
     Data3: 2010298301
     Data4: 1341900307
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -823,7 +783,7 @@ MonoBehaviour:
     Data3: -959142998
     Data4: 339299258
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -956,7 +916,7 @@ MonoBehaviour:
     Data3: -19725683
     Data4: -1389302888
   Banks:
-  - {fileID: 3374838453292112479}
+  - {fileID: -1371906795820656939}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -984,7 +944,7 @@ MonoBehaviour:
     Data3: 2049355194
     Data4: 358297493
   Banks:
-  - {fileID: -3862698997285335399}
+  - {fileID: -493627345099182763}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -1072,6 +1032,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1375
+--- !u!114 &-7471296274935895847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EnemyFlyDub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EnemyFlyDub.bank
+  Name: EnemyFlyDub
+  StudioPath: bank:/Monster/EnemyFlyDub
+  lastModified: 638053597519023221
+  FileSizes:
+  - Name: Desktop
+    Value: 38208
+  Exists: 1
 --- !u!114 &-7431788939142054613
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1091,8 +1071,8 @@ MonoBehaviour:
     Data3: 1753805491
     Data4: 385555687
   Banks:
-  - {fileID: 4823472949435087859}
-  - {fileID: -6119681586220819639}
+  - {fileID: -8656276965757565598}
+  - {fileID: -903992284602001661}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -1146,7 +1126,7 @@ MonoBehaviour:
     Data3: -1071071337
     Data4: -1359461912
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -1154,6 +1134,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 966
+--- !u!114 &-7177556727181076603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/ZeusEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/ZeusEF.bank
+  Name: ZeusEF
+  StudioPath: bank:/Monster/ZeusEF
+  lastModified: 638053597519875717
+  FileSizes:
+  - Name: Desktop
+    Value: 1002432
+  Exists: 1
 --- !u!114 &-7150193439716524196
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1263,26 +1263,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1384
---- !u!114 &-6923268981164589778
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/UltOtherEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/UltOtherEF.bank"
-  Name: UltOtherEF
-  StudioPath: bank:/EF/UltOtherEF
-  lastModified: 638053503953184026
-  FileSizes:
-  - Name: Desktop
-    Value: 56032
-  Exists: 1
 --- !u!114 &-6897157797948007750
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1329,7 +1309,7 @@ MonoBehaviour:
     Data3: -723927153
     Data4: -1146832340
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -1411,7 +1391,7 @@ MonoBehaviour:
     Data3: 207867562
     Data4: 1241326551
   Banks:
-  - {fileID: -4152389470168388339}
+  - {fileID: -6623854971375605038}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -1438,7 +1418,7 @@ MonoBehaviour:
     Data3: 1157538970
     Data4: 20849281
   Banks:
-  - {fileID: 1063927419628182133}
+  - {fileID: -1867608362351943988}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -1473,6 +1453,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3134
+--- !u!114 &-6623854971375605038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EnemyGoatDub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EnemyGoatDub.bank
+  Name: EnemyGoatDub
+  StudioPath: bank:/Monster/EnemyGoatDub
+  lastModified: 638053597519033222
+  FileSizes:
+  - Name: Desktop
+    Value: 49440
+  Exists: 1
 --- !u!114 &-6600380344724606644
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1492,7 +1492,7 @@ MonoBehaviour:
     Data3: 93592248
     Data4: 1393181346
   Banks:
-  - {fileID: -2958487990561658429}
+  - {fileID: 6721912117569384522}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -1500,26 +1500,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1740
---- !u!114 &-6566815250382536130
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/KnightEF+BS+Dub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/KnightEF+BS+Dub.bank"
-  Name: KnightEF+BS+Dub
-  StudioPath: bank:/Character/KnightEF+BS+Dub
-  lastModified: 638053503952093772
-  FileSizes:
-  - Name: Desktop
-    Value: 478240
-  Exists: 1
 --- !u!114 &-6563477538792244685
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1613,8 +1593,8 @@ MonoBehaviour:
     Data3: 1139233155
     Data4: 2019689745
   Banks:
-  - {fileID: -6119681586220819639}
-  - {fileID: -8513006145787850894}
+  - {fileID: -903992284602001661}
+  - {fileID: -5662236454746243576}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -1622,26 +1602,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 14262
---- !u!114 &-6329999877477517084
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Boss+EndingBS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Boss+EndingBS.bank"
-  Name: Boss+EndingBS
-  StudioPath: bank:/Monster/Boss+EndingBS
-  lastModified: 638053503951233579
-  FileSizes:
-  - Name: Desktop
-    Value: 9273280
-  Exists: 1
 --- !u!114 &-6317967446603540578
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1661,7 +1621,7 @@ MonoBehaviour:
     Data3: 788077225
     Data4: -1631217512
   Banks:
-  - {fileID: -8354590777578087737}
+  - {fileID: -7177556727181076603}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -1688,7 +1648,7 @@ MonoBehaviour:
     Data3: 1117419933
     Data4: 877780975
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -1843,7 +1803,7 @@ MonoBehaviour:
     Data3: 541587386
     Data4: -2109363439
   Banks:
-  - {fileID: -3862698997285335399}
+  - {fileID: -493627345099182763}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -1870,7 +1830,7 @@ MonoBehaviour:
     Data3: -445530691
     Data4: 1921725854
   Banks:
-  - {fileID: -4930282970122234673}
+  - {fileID: -2042797666530882298}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -1905,46 +1865,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3160
---- !u!114 &-6119681586220819639
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/CharUltBS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CharUltBS.bank"
-  Name: CharUltBS
-  StudioPath: bank:/BS/CharUltBS
-  lastModified: 638053503951433626
-  FileSizes:
-  - Name: Desktop
-    Value: 1116480
-  Exists: 1
---- !u!114 &-6063010909545914765
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Master.strings.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.strings.bank"
-  Name: Master.strings
-  StudioPath: bank:/Master.strings
-  lastModified: 638053503952543877
-  FileSizes:
-  - Name: Desktop
-    Value: 9818
-  Exists: 1
 --- !u!114 &-6006655071248026862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1964,7 +1884,7 @@ MonoBehaviour:
     Data3: 638646441
     Data4: -610787497
   Banks:
-  - {fileID: -6923268981164589778}
+  - {fileID: 663137953666782568}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2011,7 +1931,7 @@ MonoBehaviour:
     Data3: 1359832220
     Data4: -994983332
   Banks:
-  - {fileID: -8629177891570909746}
+  - {fileID: 2487822972583737460}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2127,6 +2047,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3840
+--- !u!114 &-5662236454746243576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/ShamanEF+BS+Dub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/ShamanEF+BS+Dub.bank
+  Name: ShamanEF+BS+Dub
+  StudioPath: bank:/Character/ShamanEF+BS+Dub
+  lastModified: 638053597519775699
+  FileSizes:
+  - Name: Desktop
+    Value: 493024
+  Exists: 1
 --- !u!114 &-5621098994184462130
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2263,26 +2203,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 136742
---- !u!114 &-5398903606650006492
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/RestAS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/RestAS.bank"
-  Name: RestAS
-  StudioPath: bank:/AS/RestAS
-  lastModified: 638053503953013979
-  FileSizes:
-  - Name: Desktop
-    Value: 1776352
-  Exists: 1
 --- !u!114 &-5392177733508976769
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2356,7 +2276,7 @@ MonoBehaviour:
     Data3: -1884707960
     Data4: 400742263
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -2418,26 +2338,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 8500
---- !u!114 &-4930282970122234673
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/MapEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapEF.bank"
-  Name: MapEF
-  StudioPath: bank:/EF/MapEF
-  lastModified: 638053503952503868
-  FileSizes:
-  - Name: Desktop
-    Value: 44096
-  Exists: 1
 --- !u!114 &-4891282617211274704
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2511,7 +2411,7 @@ MonoBehaviour:
     Data3: -1698519124
     Data4: 1624602407
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2574,6 +2474,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2298
+--- !u!114 &-4628634592899443489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/MapAS.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/MapAS.bank
+  Name: MapAS
+  StudioPath: bank:/AS/MapAS
+  lastModified: 638053597519384989
+  FileSizes:
+  - Name: Desktop
+    Value: 4049376
+  Exists: 1
 --- !u!114 &-4617066706205517233
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2620,7 +2540,7 @@ MonoBehaviour:
     Data3: 8079525
     Data4: 703440832
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -2702,7 +2622,7 @@ MonoBehaviour:
     Data3: -404302915
     Data4: 2065835225
   Banks:
-  - {fileID: -2958487990561658429}
+  - {fileID: 6721912117569384522}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2811,7 +2731,7 @@ MonoBehaviour:
     Data3: -1740589919
     Data4: -2043130662
   Banks:
-  - {fileID: 1063927419628182133}
+  - {fileID: -1867608362351943988}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -2892,7 +2812,7 @@ MonoBehaviour:
     Data3: 638015391
     Data4: 12348759
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -2973,7 +2893,7 @@ MonoBehaviour:
     Data3: -2085971780
     Data4: 1554542336
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -2981,26 +2901,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1854
---- !u!114 &-4152389470168388339
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EnemyGoatDub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyGoatDub.bank"
-  Name: EnemyGoatDub
-  StudioPath: bank:/Monster/EnemyGoatDub
-  lastModified: 638053503951973755
-  FileSizes:
-  - Name: Desktop
-    Value: 49440
-  Exists: 1
 --- !u!114 &-4148183014124526805
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3047,7 +2947,7 @@ MonoBehaviour:
     Data3: 690510218
     Data4: -2078759680
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3074,7 +2974,7 @@ MonoBehaviour:
     Data3: -1562539367
     Data4: 1878013786
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3101,7 +3001,7 @@ MonoBehaviour:
     Data3: -40686416
     Data4: -658504860
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3128,7 +3028,7 @@ MonoBehaviour:
     Data3: -1489223789
     Data4: -1074751578
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3244,7 +3144,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 4257
---- !u!114 &-3862698997285335399
+--- !u!114 &-3824119019030920928
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3254,15 +3154,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/PlayBeforeEF.bank
+  m_Name: bank:/Master.bank
   m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/PlayBeforeEF.bank"
-  Name: PlayBeforeEF
-  StudioPath: bank:/EF/PlayBeforeEF
-  lastModified: 638053503952883956
+  Path: ../FMOD Sound Project/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638053597519394984
   FileSizes:
   - Name: Desktop
-    Value: 167488
+    Value: 1036
   Exists: 1
 --- !u!114 &-3748902801133756603
 MonoBehaviour:
@@ -3283,7 +3183,7 @@ MonoBehaviour:
     Data3: 33784203
     Data4: 175508060
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3310,7 +3210,7 @@ MonoBehaviour:
     Data3: 686722204
     Data4: -167165601
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -3358,7 +3258,7 @@ MonoBehaviour:
     Data3: 1722953350
     Data4: 97078045
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3385,7 +3285,7 @@ MonoBehaviour:
     Data3: 1491084729
     Data4: 1783420096
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3412,7 +3312,7 @@ MonoBehaviour:
     Data3: 499030444
     Data4: -884340052
   Banks:
-  - {fileID: -1036746298986241998}
+  - {fileID: -7471296274935895847}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3439,7 +3339,7 @@ MonoBehaviour:
     Data3: -338036299
     Data4: -1310654368
   Banks:
-  - {fileID: -3862698997285335399}
+  - {fileID: -493627345099182763}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -3466,7 +3366,7 @@ MonoBehaviour:
     Data3: 2010330509
     Data4: 1273419944
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3547,7 +3447,7 @@ MonoBehaviour:
     Data3: 2105674890
     Data4: -1950804117
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3582,26 +3482,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1906
---- !u!114 &-2958487990561658429
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/RestEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/RestEF.bank"
-  Name: RestEF
-  StudioPath: bank:/EF/RestEF
-  lastModified: 638053503953053990
-  FileSizes:
-  - Name: Desktop
-    Value: 118496
-  Exists: 1
 --- !u!114 &-2924146537062681988
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3621,7 +3501,7 @@ MonoBehaviour:
     Data3: 1780227989
     Data4: 1739019014
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3648,8 +3528,8 @@ MonoBehaviour:
     Data3: -297396838
     Data4: 545773100
   Banks:
-  - {fileID: -6119681586220819639}
-  - {fileID: -6566815250382536130}
+  - {fileID: -903992284602001661}
+  - {fileID: 4196872228630173744}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -3676,7 +3556,7 @@ MonoBehaviour:
     Data3: 1006616456
     Data4: -620447454
   Banks:
-  - {fileID: 3083622327063259170}
+  - {fileID: -1293529698031415292}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3756,7 +3636,7 @@ MonoBehaviour:
     Data3: 229046447
     Data4: -1085682766
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3840,7 +3720,7 @@ MonoBehaviour:
     Data3: 1239197324
     Data4: -1441960586
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -3894,7 +3774,7 @@ MonoBehaviour:
     Data3: -1914111092
     Data4: -1094494098
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3921,7 +3801,7 @@ MonoBehaviour:
     Data3: 788015258
     Data4: 1161222057
   Banks:
-  - {fileID: 3083622327063259170}
+  - {fileID: -1293529698031415292}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -3948,7 +3828,7 @@ MonoBehaviour:
     Data3: -1393592177
     Data4: 761999600
   Banks:
-  - {fileID: 7088692729747779123}
+  - {fileID: -4628634592899443489}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -3975,7 +3855,7 @@ MonoBehaviour:
     Data3: 1456353948
     Data4: -828890119
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4030,6 +3910,26 @@ MonoBehaviour:
   - Name: Desktop
     Value: 45312
   Exists: 1
+--- !u!114 &-2042797666530882298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/MapEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/MapEF.bank
+  Name: MapEF
+  StudioPath: bank:/EF/MapEF
+  lastModified: 638053597519394984
+  FileSizes:
+  - Name: Desktop
+    Value: 44096
+  Exists: 1
 --- !u!114 &-2038545937487750673
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4049,8 +3949,8 @@ MonoBehaviour:
     Data3: -1763933298
     Data4: -1520865812
   Banks:
-  - {fileID: -6119681586220819639}
-  - {fileID: 582060772789843058}
+  - {fileID: -903992284602001661}
+  - {fileID: -862596487720688389}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -4058,26 +3958,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 16039
---- !u!114 &-2020203313827630622
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/MainBS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MainBS.bank"
-  Name: MainBS
-  StudioPath: bank:/BS/MainBS
-  lastModified: 638053503952243805
-  FileSizes:
-  - Name: Desktop
-    Value: 2443520
-  Exists: 1
 --- !u!114 &-2018125705739929054
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4124,7 +4004,7 @@ MonoBehaviour:
     Data3: 1206379194
     Data4: 404049483
   Banks:
-  - {fileID: 6551559638808381903}
+  - {fileID: 2485514637754037620}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -4151,7 +4031,7 @@ MonoBehaviour:
     Data3: -1854792016
     Data4: -1858395592
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4179,6 +4059,26 @@ MonoBehaviour:
   - Name: Desktop
     Value: 2834592
   Exists: 1
+--- !u!114 &-1867608362351943988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/UIEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/UIEF.bank
+  Name: UIEF
+  StudioPath: bank:/EF/UIEF
+  lastModified: 638053597519785707
+  FileSizes:
+  - Name: Desktop
+    Value: 74848
+  Exists: 1
 --- !u!114 &-1646544848223495006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4198,7 +4098,7 @@ MonoBehaviour:
     Data3: 830208931
     Data4: -1417275860
   Banks:
-  - {fileID: 6551559638808381903}
+  - {fileID: 2485514637754037620}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -4225,7 +4125,7 @@ MonoBehaviour:
     Data3: 2108079017
     Data4: 876384225
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -4280,6 +4180,26 @@ MonoBehaviour:
   - Name: Desktop
     Value: 624000
   Exists: 1
+--- !u!114 &-1371906795820656939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/DungeonBS.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/DungeonBS.bank
+  Name: DungeonBS
+  StudioPath: bank:/BS/DungeonBS
+  lastModified: 638053597518963208
+  FileSizes:
+  - Name: Desktop
+    Value: 5155360
+  Exists: 1
 --- !u!114 &-1342713779860587541
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4333,6 +4253,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1488
+--- !u!114 &-1293529698031415292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EnemyGhostDub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EnemyGhostDub.bank
+  Name: EnemyGhostDub
+  StudioPath: bank:/Monster/EnemyGhostDub
+  lastModified: 638053597519023221
+  FileSizes:
+  - Name: Desktop
+    Value: 54336
+  Exists: 1
 --- !u!114 &-1155954045513148669
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4352,7 +4292,7 @@ MonoBehaviour:
     Data3: 73169339
     Data4: -68817645
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -4414,6 +4354,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 600
+--- !u!114 &-1122828243146977639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/NarrationDub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/NarrationDub.bank
+  Name: NarrationDub
+  StudioPath: bank:/Narration/NarrationDub
+  lastModified: 638053597519465003
+  FileSizes:
+  - Name: Desktop
+    Value: 1109216
+  Exists: 1
 --- !u!114 &-1076209530712784945
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4487,7 +4447,7 @@ MonoBehaviour:
     Data3: 979359419
     Data4: 545025987
   Banks:
-  - {fileID: -8629177891570909746}
+  - {fileID: 2487822972583737460}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -4495,26 +4455,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 248
---- !u!114 &-1036746298986241998
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EnemyFlyDub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyFlyDub.bank"
-  Name: EnemyFlyDub
-  StudioPath: bank:/Monster/EnemyFlyDub
-  lastModified: 638053503951913732
-  FileSizes:
-  - Name: Desktop
-    Value: 38208
-  Exists: 1
 --- !u!114 &-1020752271526435482
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4542,6 +4482,46 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 679
+--- !u!114 &-903992284602001661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CharUltBS.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/CharUltBS.bank
+  Name: CharUltBS
+  StudioPath: bank:/BS/CharUltBS
+  lastModified: 638053597518656643
+  FileSizes:
+  - Name: Desktop
+    Value: 1116480
+  Exists: 1
+--- !u!114 &-862596487720688389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/WisemanEF+BS+Dub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/WisemanEF+BS+Dub.bank
+  Name: WisemanEF+BS+Dub
+  StudioPath: bank:/Character/WisemanEF+BS+Dub
+  lastModified: 638053597519825710
+  FileSizes:
+  - Name: Desktop
+    Value: 624000
+  Exists: 1
 --- !u!114 &-792705617317030243
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4561,7 +4541,7 @@ MonoBehaviour:
     Data3: -1350030180
     Data4: 631338254
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4588,7 +4568,7 @@ MonoBehaviour:
     Data3: 922974639
     Data4: 1828042374
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4661,7 +4641,7 @@ MonoBehaviour:
     Data3: 1133620642
     Data4: -739815259
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -4715,7 +4695,7 @@ MonoBehaviour:
     Data3: -968907900
     Data4: 1242335445
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4742,7 +4722,7 @@ MonoBehaviour:
     Data3: -2055552883
     Data4: 1482125074
   Banks:
-  - {fileID: 3043440599751329679}
+  - {fileID: 2342130205840482183}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4750,6 +4730,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1880
+--- !u!114 &-559440465555973462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CharOtherEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/CharOtherEF.bank
+  Name: CharOtherEF
+  StudioPath: bank:/EF/CharOtherEF
+  lastModified: 638053597518585487
+  FileSizes:
+  - Name: Desktop
+    Value: 45312
+  Exists: 1
 --- !u!114 &-528743523614451215
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4769,7 +4769,7 @@ MonoBehaviour:
     Data3: 270929797
     Data4: -287520677
   Banks:
-  - {fileID: 3043440599751329679}
+  - {fileID: 2342130205840482183}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4796,7 +4796,7 @@ MonoBehaviour:
     Data3: 1916143760
     Data4: 1635981089
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -4804,6 +4804,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 136742
+--- !u!114 &-493627345099182763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/PlayBeforeEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/PlayBeforeEF.bank
+  Name: PlayBeforeEF
+  StudioPath: bank:/EF/PlayBeforeEF
+  lastModified: 638053597519640342
+  FileSizes:
+  - Name: Desktop
+    Value: 167488
+  Exists: 1
 --- !u!114 &-447797072792352260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4823,7 +4843,7 @@ MonoBehaviour:
     Data3: -1246013310
     Data4: 1602338350
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4850,7 +4870,7 @@ MonoBehaviour:
     Data3: 442337163
     Data4: 1898332515
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4958,7 +4978,7 @@ MonoBehaviour:
     Data3: -226760799
     Data4: -468492850
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -4985,7 +5005,7 @@ MonoBehaviour:
     Data3: -1730609738
     Data4: -1319414173
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -5012,7 +5032,7 @@ MonoBehaviour:
     Data3: 148614838
     Data4: 1777115161
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5086,7 +5106,7 @@ MonoBehaviour:
     Data3: -1272020821
     Data4: -1971375163
   Banks:
-  - {fileID: -8629177891570909746}
+  - {fileID: 2487822972583737460}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -5113,7 +5133,7 @@ MonoBehaviour:
     Data3: -318947435
     Data4: 151625710
   Banks:
-  - {fileID: 6551559638808381903}
+  - {fileID: 2485514637754037620}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -5134,36 +5154,36 @@ MonoBehaviour:
   m_Name: FMODStudioCache
   m_EditorClassIdentifier: 
   EditorBanks:
-  - {fileID: -6063010909545914765}
-  - {fileID: 4224693062456027461}
-  - {fileID: 4823472949435087859}
-  - {fileID: 5249133207865269450}
-  - {fileID: -6329999877477517084}
-  - {fileID: -8629177891570909746}
-  - {fileID: 4367595406998213586}
-  - {fileID: -6119681586220819639}
-  - {fileID: 3374838453292112479}
-  - {fileID: 754406669539276877}
-  - {fileID: 6551559638808381903}
-  - {fileID: -1036746298986241998}
-  - {fileID: 3083622327063259170}
-  - {fileID: -4152389470168388339}
-  - {fileID: 3043440599751329679}
-  - {fileID: 6314865271754787208}
-  - {fileID: -6566815250382536130}
-  - {fileID: -2020203313827630622}
-  - {fileID: 7088692729747779123}
-  - {fileID: -4930282970122234673}
-  - {fileID: 2014495411885682572}
-  - {fileID: 2867076571823714836}
-  - {fileID: -3862698997285335399}
-  - {fileID: -5398903606650006492}
-  - {fileID: -2958487990561658429}
-  - {fileID: -8513006145787850894}
-  - {fileID: 1063927419628182133}
-  - {fileID: -6923268981164589778}
-  - {fileID: 582060772789843058}
-  - {fileID: -8354590777578087737}
+  - {fileID: 5564799087769073157}
+  - {fileID: -8656276965757565598}
+  - {fileID: 6540152592778656374}
+  - {fileID: 5906529005525412472}
+  - {fileID: 2487822972583737460}
+  - {fileID: -559440465555973462}
+  - {fileID: -903992284602001661}
+  - {fileID: -1371906795820656939}
+  - {fileID: 7678222129288901805}
+  - {fileID: 2485514637754037620}
+  - {fileID: -7471296274935895847}
+  - {fileID: -1293529698031415292}
+  - {fileID: -6623854971375605038}
+  - {fileID: 2342130205840482183}
+  - {fileID: 6033370139540516264}
+  - {fileID: 4196872228630173744}
+  - {fileID: 7773249572543722877}
+  - {fileID: -4628634592899443489}
+  - {fileID: -2042797666530882298}
+  - {fileID: -3824119019030920928}
+  - {fileID: -1122828243146977639}
+  - {fileID: 843769070758379540}
+  - {fileID: -493627345099182763}
+  - {fileID: 5241804783369358478}
+  - {fileID: 6721912117569384522}
+  - {fileID: -5662236454746243576}
+  - {fileID: -1867608362351943988}
+  - {fileID: 663137953666782568}
+  - {fileID: -862596487720688389}
+  - {fileID: -7177556727181076603}
   EditorEvents:
   - {fileID: 3111649933062433932}
   - {fileID: 7834009780275149824}
@@ -5330,10 +5350,10 @@ MonoBehaviour:
   - {fileID: -6134229205918257616}
   EditorParameters: []
   MasterBanks:
-  - {fileID: 4224693062456027461}
+  - {fileID: -3824119019030920928}
   StringsBanks:
-  - {fileID: -6063010909545914765}
-  cacheTime: 638053503953344060
+  - {fileID: 5564799087769073157}
+  cacheTime: 638053597519875717
   cacheVersion: 131593
 --- !u!114 &16599228356699053
 MonoBehaviour:
@@ -5354,7 +5374,7 @@ MonoBehaviour:
     Data3: -506288216
     Data4: -2133598378
   Banks:
-  - {fileID: -8629177891570909746}
+  - {fileID: 2487822972583737460}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -5481,7 +5501,7 @@ MonoBehaviour:
     Data3: -1993840722
     Data4: -600122202
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5615,7 +5635,7 @@ MonoBehaviour:
     Data3: 1840907654
     Data4: -1174214084
   Banks:
-  - {fileID: -2020203313827630622}
+  - {fileID: 7773249572543722877}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -5692,7 +5712,7 @@ MonoBehaviour:
     Data3: 2032080304
     Data4: 1202975334
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5719,7 +5739,7 @@ MonoBehaviour:
     Data3: -1316263252
     Data4: 1301027943
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5766,7 +5786,7 @@ MonoBehaviour:
     Data3: 965704856
     Data4: 1757334593
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5774,26 +5794,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 4101
---- !u!114 &582060772789843058
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/WisemanEF+BS+Dub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/WisemanEF+BS+Dub.bank"
-  Name: WisemanEF+BS+Dub
-  StudioPath: bank:/Character/WisemanEF+BS+Dub
-  lastModified: 638053503953254034
-  FileSizes:
-  - Name: Desktop
-    Value: 624000
-  Exists: 1
 --- !u!114 &602549415088128828
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5821,6 +5821,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2821
+--- !u!114 &663137953666782568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/UltOtherEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/UltOtherEF.bank
+  Name: UltOtherEF
+  StudioPath: bank:/EF/UltOtherEF
+  lastModified: 638053597519785707
+  FileSizes:
+  - Name: Desktop
+    Value: 56032
+  Exists: 1
 --- !u!114 &669234688861946134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5840,7 +5860,7 @@ MonoBehaviour:
     Data3: 157637010
     Data4: 1689656401
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5867,7 +5887,7 @@ MonoBehaviour:
     Data3: 541878200
     Data4: 1035622009
   Banks:
-  - {fileID: -6923268981164589778}
+  - {fileID: 663137953666782568}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -5875,26 +5895,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1619
---- !u!114 &754406669539276877
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EndingEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EndingEF.bank"
-  Name: EndingEF
-  StudioPath: bank:/EF/EndingEF
-  lastModified: 638053503951823713
-  FileSizes:
-  - Name: Desktop
-    Value: 345056
-  Exists: 1
 --- !u!114 &802924610654244703
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5914,7 +5914,7 @@ MonoBehaviour:
     Data3: -901725286
     Data4: 713441933
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -5922,6 +5922,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1044
+--- !u!114 &843769070758379540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Normal+EliteBS.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/Normal+EliteBS.bank
+  Name: Normal+EliteBS
+  StudioPath: bank:/BS/Normal+EliteBS
+  lastModified: 638053597519620339
+  FileSizes:
+  - Name: Desktop
+    Value: 2834592
+  Exists: 1
 --- !u!114 &915266960582366779
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6022,7 +6042,7 @@ MonoBehaviour:
     Data3: 1365536679
     Data4: -955137416
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6057,26 +6077,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 966
---- !u!114 &1063927419628182133
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/UIEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/UIEF.bank"
-  Name: UIEF
-  StudioPath: bank:/EF/UIEF
-  lastModified: 638053503953154013
-  FileSizes:
-  - Name: Desktop
-    Value: 74848
-  Exists: 1
 --- !u!114 &1143224164876435336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6096,7 +6096,7 @@ MonoBehaviour:
     Data3: -1712016255
     Data4: -1322614146
   Banks:
-  - {fileID: -5398903606650006492}
+  - {fileID: 5241804783369358478}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -6123,7 +6123,7 @@ MonoBehaviour:
     Data3: -906748240
     Data4: 272681587
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6177,7 +6177,7 @@ MonoBehaviour:
     Data3: -1641705795
     Data4: 1496724989
   Banks:
-  - {fileID: 3083622327063259170}
+  - {fileID: -1293529698031415292}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6204,8 +6204,8 @@ MonoBehaviour:
     Data3: 1252370834
     Data4: -1841150239
   Banks:
-  - {fileID: 5249133207865269450}
-  - {fileID: -6119681586220819639}
+  - {fileID: 6540152592778656374}
+  - {fileID: -903992284602001661}
   IsStream: 1
   Is3D: 1
   IsOneShot: 1
@@ -6232,7 +6232,7 @@ MonoBehaviour:
     Data3: 1948861100
     Data4: 1708345860
   Banks:
-  - {fileID: 2867076571823714836}
+  - {fileID: 843769070758379540}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -6287,7 +6287,7 @@ MonoBehaviour:
     Data3: -842315120
     Data4: 194769868
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6314,7 +6314,7 @@ MonoBehaviour:
     Data3: 1513090488
     Data4: 1319403974
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6368,7 +6368,7 @@ MonoBehaviour:
     Data3: -1251514433
     Data4: -1745367564
   Banks:
-  - {fileID: 4367595406998213586}
+  - {fileID: -559440465555973462}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -6395,7 +6395,7 @@ MonoBehaviour:
     Data3: 343655310
     Data4: 968620939
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -6422,7 +6422,7 @@ MonoBehaviour:
     Data3: 909016469
     Data4: -2070533104
   Banks:
-  - {fileID: -3862698997285335399}
+  - {fileID: -493627345099182763}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -6551,7 +6551,7 @@ MonoBehaviour:
     Data3: 237985447
     Data4: -65474920
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -6586,26 +6586,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2664
---- !u!114 &2014495411885682572
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/NarrationDub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/NarrationDub.bank"
-  Name: NarrationDub
-  StudioPath: bank:/Narration/NarrationDub
-  lastModified: 638053503952643897
-  FileSizes:
-  - Name: Desktop
-    Value: 1109216
-  Exists: 1
 --- !u!114 &2020311790772215427
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6678,7 +6658,7 @@ MonoBehaviour:
     Data3: -2101833815
     Data4: 1885270412
   Banks:
-  - {fileID: -8354590777578087737}
+  - {fileID: -7177556727181076603}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -6732,7 +6712,7 @@ MonoBehaviour:
     Data3: -814654838
     Data4: 1807745768
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -6740,6 +6720,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 159330
+--- !u!114 &2342130205840482183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EnemyRandomDub.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EnemyRandomDub.bank
+  Name: EnemyRandomDub
+  StudioPath: bank:/Monster/EnemyRandomDub
+  lastModified: 638053597519043217
+  FileSizes:
+  - Name: Desktop
+    Value: 43136
+  Exists: 1
 --- !u!114 &2358710353374059809
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6786,7 +6786,7 @@ MonoBehaviour:
     Data3: -87359353
     Data4: 1292539550
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6841,6 +6841,46 @@ MonoBehaviour:
   - Name: Desktop
     Value: 54336
   Exists: 1
+--- !u!114 &2485514637754037620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EnemyBasicEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EnemyBasicEF.bank
+  Name: EnemyBasicEF
+  StudioPath: bank:/Monster/EnemyBasicEF
+  lastModified: 638053597519013215
+  FileSizes:
+  - Name: Desktop
+    Value: 403552
+  Exists: 1
+--- !u!114 &2487822972583737460
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/CardEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/CardEF.bank
+  Name: CardEF
+  StudioPath: bank:/EF/CardEF
+  lastModified: 638053597518575500
+  FileSizes:
+  - Name: Desktop
+    Value: 102496
+  Exists: 1
 --- !u!114 &2567119093532287957
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6860,7 +6900,7 @@ MonoBehaviour:
     Data3: 2109627016
     Data4: 2103401879
   Banks:
-  - {fileID: -4152389470168388339}
+  - {fileID: -6623854971375605038}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -6914,7 +6954,7 @@ MonoBehaviour:
     Data3: -888553552
     Data4: -1740452926
   Banks:
-  - {fileID: -8629177891570909746}
+  - {fileID: 2487822972583737460}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -6941,7 +6981,7 @@ MonoBehaviour:
     Data3: -2125049197
     Data4: 792139252
   Banks:
-  - {fileID: -3862698997285335399}
+  - {fileID: -493627345099182763}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -7050,7 +7090,7 @@ MonoBehaviour:
     Data3: 1577070487
     Data4: 267449059
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7104,7 +7144,7 @@ MonoBehaviour:
     Data3: 1872397969
     Data4: 1667704429
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7112,26 +7152,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 4048
---- !u!114 &2867076571823714836
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Normal+EliteBS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Normal+EliteBS.bank"
-  Name: Normal+EliteBS
-  StudioPath: bank:/BS/Normal+EliteBS
-  lastModified: 638053503952833939
-  FileSizes:
-  - Name: Desktop
-    Value: 2834592
-  Exists: 1
 --- !u!114 &2881529877244397246
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7204,7 +7224,7 @@ MonoBehaviour:
     Data3: -620470885
     Data4: -1112390086
   Banks:
-  - {fileID: 6551559638808381903}
+  - {fileID: 2485514637754037620}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -7266,26 +7286,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 81981
---- !u!114 &3043440599751329679
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EnemyRandomDub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyRandomDub.bank"
-  Name: EnemyRandomDub
-  StudioPath: bank:/Monster/EnemyRandomDub
-  lastModified: 638053503952003753
-  FileSizes:
-  - Name: Desktop
-    Value: 43136
-  Exists: 1
 --- !u!114 &3077111523802599060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7313,26 +7313,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2821
---- !u!114 &3083622327063259170
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EnemyGhostDub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyGhostDub.bank"
-  Name: EnemyGhostDub
-  StudioPath: bank:/Monster/EnemyGhostDub
-  lastModified: 638053503951943739
-  FileSizes:
-  - Name: Desktop
-    Value: 54336
-  Exists: 1
 --- !u!114 &3086572832908617975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7379,7 +7359,7 @@ MonoBehaviour:
     Data3: -1173987945
     Data4: -1998361439
   Banks:
-  - {fileID: -1036746298986241998}
+  - {fileID: -7471296274935895847}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7406,7 +7386,7 @@ MonoBehaviour:
     Data3: -902235237
     Data4: -766602307
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -7505,7 +7485,7 @@ MonoBehaviour:
     Data3: -949646952
     Data4: 1231691188
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7532,7 +7512,7 @@ MonoBehaviour:
     Data3: -532197466
     Data4: -2009592409
   Banks:
-  - {fileID: -4930282970122234673}
+  - {fileID: -2042797666530882298}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -7559,7 +7539,7 @@ MonoBehaviour:
     Data3: 262208401
     Data4: -44702298
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7586,7 +7566,7 @@ MonoBehaviour:
     Data3: 1232248998
     Data4: -494693989
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7613,7 +7593,7 @@ MonoBehaviour:
     Data3: -1720838757
     Data4: -1308901502
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7621,26 +7601,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2873
---- !u!114 &3374838453292112479
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/DungeonBS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/DungeonBS.bank"
-  Name: DungeonBS
-  StudioPath: bank:/BS/DungeonBS
-  lastModified: 638053503951753700
-  FileSizes:
-  - Name: Desktop
-    Value: 5155360
-  Exists: 1
 --- !u!114 &3403537464336651337
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7660,7 +7620,7 @@ MonoBehaviour:
     Data3: -1068336207
     Data4: 1744528068
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7707,7 +7667,7 @@ MonoBehaviour:
     Data3: 311517081
     Data4: 1188507531
   Banks:
-  - {fileID: -4152389470168388339}
+  - {fileID: -6623854971375605038}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7734,7 +7694,7 @@ MonoBehaviour:
     Data3: -296714107
     Data4: -66801169
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7867,7 +7827,7 @@ MonoBehaviour:
     Data3: -230838861
     Data4: -545028077
   Banks:
-  - {fileID: -8354590777578087737}
+  - {fileID: -7177556727181076603}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -7894,7 +7854,7 @@ MonoBehaviour:
     Data3: -2096268666
     Data4: 192745122
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -7902,7 +7862,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 4571
---- !u!114 &4224693062456027461
+--- !u!114 &4196872228630173744
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -7912,15 +7872,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Master.bank
+  m_Name: bank:/KnightEF+BS+Dub.bank
   m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/Master.bank"
-  Name: Master
-  StudioPath: bank:/Master
-  lastModified: 638053503952523871
+  Path: ../FMOD Sound Project/Build/Desktop/KnightEF+BS+Dub.bank
+  Name: KnightEF+BS+Dub
+  StudioPath: bank:/Character/KnightEF+BS+Dub
+  lastModified: 638053597519073224
   FileSizes:
   - Name: Desktop
-    Value: 1036
+    Value: 478240
   Exists: 1
 --- !u!114 &4264357112872881583
 MonoBehaviour:
@@ -7968,7 +7928,7 @@ MonoBehaviour:
     Data3: 1490849211
     Data4: -262935472
   Banks:
-  - {fileID: 4367595406998213586}
+  - {fileID: -559440465555973462}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -8057,26 +8017,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 2821
---- !u!114 &4367595406998213586
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/CharOtherEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/CharOtherEF.bank"
-  Name: CharOtherEF
-  StudioPath: bank:/EF/CharOtherEF
-  lastModified: 638053503951323599
-  FileSizes:
-  - Name: Desktop
-    Value: 45312
-  Exists: 1
 --- !u!114 &4371630901126142135
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8313,7 +8253,7 @@ MonoBehaviour:
     Data3: 576778687
     Data4: 2108357227
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -8375,26 +8315,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1541
---- !u!114 &4823472949435087859
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/ArcherEF+BS+Dub.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/ArcherEF+BS+Dub.bank"
-  Name: ArcherEF+BS+Dub
-  StudioPath: bank:/Character/ArcherEF+BS+Dub
-  lastModified: 638053503950612785
-  FileSizes:
-  - Name: Desktop
-    Value: 534912
-  Exists: 1
 --- !u!114 &4873430267069966019
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8414,7 +8334,7 @@ MonoBehaviour:
     Data3: -1407139689
     Data4: -1643025283
   Banks:
-  - {fileID: 6314865271754787208}
+  - {fileID: 6033370139540516264}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -8488,7 +8408,7 @@ MonoBehaviour:
     Data3: 1247492260
     Data4: 1387356894
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -8516,7 +8436,7 @@ MonoBehaviour:
     Data3: 1983390614
     Data4: -514872442
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -8543,7 +8463,7 @@ MonoBehaviour:
     Data3: 125850815
     Data4: -142337960
   Banks:
-  - {fileID: 3043440599751329679}
+  - {fileID: 2342130205840482183}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -8570,7 +8490,7 @@ MonoBehaviour:
     Data3: 1278299039
     Data4: -1392693344
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -8597,7 +8517,7 @@ MonoBehaviour:
     Data3: 1305269669
     Data4: 357079300
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -8686,7 +8606,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 153234
---- !u!114 &5249133207865269450
+--- !u!114 &5241804783369358478
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8696,15 +8616,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/BerserkerEF+BS+Dub.bank
+  m_Name: bank:/RestAS.bank
   m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/BerserkerEF+BS+Dub.bank"
-  Name: BerserkerEF+BS+Dub
-  StudioPath: bank:/Character/BerserkerEF+BS+Dub
-  lastModified: 638053503950708222
+  Path: ../FMOD Sound Project/Build/Desktop/RestAS.bank
+  Name: RestAS
+  StudioPath: bank:/AS/RestAS
+  lastModified: 638053597519730364
   FileSizes:
   - Name: Desktop
-    Value: 795168
+    Value: 1776352
   Exists: 1
 --- !u!114 &5279989574386132556
 MonoBehaviour:
@@ -8745,7 +8665,7 @@ MonoBehaviour:
     Data3: 453726885
     Data4: 1594330611
   Banks:
-  - {fileID: 7088692729747779123}
+  - {fileID: -4628634592899443489}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -8799,7 +8719,7 @@ MonoBehaviour:
     Data3: -1761151076
     Data4: 1289433074
   Banks:
-  - {fileID: 2867076571823714836}
+  - {fileID: 843769070758379540}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -8847,7 +8767,7 @@ MonoBehaviour:
     Data3: 573091490
     Data4: -947772907
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -8855,6 +8775,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1306
+--- !u!114 &5564799087769073157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638053597519404991
+  FileSizes:
+  - Name: Desktop
+    Value: 9818
+  Exists: 1
 --- !u!114 &5618667732390207617
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8874,7 +8814,7 @@ MonoBehaviour:
     Data3: -1999599979
     Data4: -2053807754
   Banks:
-  - {fileID: -5398903606650006492}
+  - {fileID: 5241804783369358478}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -8982,7 +8922,7 @@ MonoBehaviour:
     Data3: -1926044790
     Data4: -407237268
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -9009,7 +8949,7 @@ MonoBehaviour:
     Data3: -6802245
     Data4: 801746090
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -9036,7 +8976,7 @@ MonoBehaviour:
     Data3: 394062745
     Data4: -1055359964
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -9044,6 +8984,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1185
+--- !u!114 &5906529005525412472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Boss+EndingBS.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/Boss+EndingBS.bank
+  Name: Boss+EndingBS
+  StudioPath: bank:/Monster/Boss+EndingBS
+  lastModified: 638053597518565472
+  FileSizes:
+  - Name: Desktop
+    Value: 9273280
+  Exists: 1
 --- !u!114 &5906733797405974906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9117,7 +9077,7 @@ MonoBehaviour:
     Data3: -249896307
     Data4: -1386330126
   Banks:
-  - {fileID: 1063927419628182133}
+  - {fileID: -1867608362351943988}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -9125,6 +9085,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 307
+--- !u!114 &6033370139540516264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EventEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EventEF.bank
+  Name: EventEF
+  StudioPath: bank:/EF/EventEF
+  lastModified: 638053597519043217
+  FileSizes:
+  - Name: Desktop
+    Value: 42816
+  Exists: 1
 --- !u!114 &6037971853555523979
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9171,7 +9151,7 @@ MonoBehaviour:
     Data3: -164188800
     Data4: 1776269443
   Banks:
-  - {fileID: 3043440599751329679}
+  - {fileID: 2342130205840482183}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -9225,7 +9205,7 @@ MonoBehaviour:
     Data3: -135993447
     Data4: 2032472167
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -9279,7 +9259,7 @@ MonoBehaviour:
     Data3: 570101379
     Data4: 1508839718
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -9306,7 +9286,7 @@ MonoBehaviour:
     Data3: 1209111955
     Data4: -742180168
   Banks:
-  - {fileID: 6551559638808381903}
+  - {fileID: 2485514637754037620}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -9342,26 +9322,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 89364
---- !u!114 &6314865271754787208
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EventEF.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EventEF.bank"
-  Name: EventEF
-  StudioPath: bank:/EF/EventEF
-  lastModified: 638053503952033759
-  FileSizes:
-  - Name: Desktop
-    Value: 42816
-  Exists: 1
 --- !u!114 &6329998442306319370
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9381,7 +9341,7 @@ MonoBehaviour:
     Data3: -1973284971
     Data4: 634383329
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -9455,7 +9415,7 @@ MonoBehaviour:
     Data3: -1277533254
     Data4: -656444742
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -9490,7 +9450,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 11500
---- !u!114 &6551559638808381903
+--- !u!114 &6540152592778656374
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -9500,15 +9460,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/EnemyBasicEF.bank
+  m_Name: bank:/BerserkerEF+BS+Dub.bank
   m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/EnemyBasicEF.bank"
-  Name: EnemyBasicEF
-  StudioPath: bank:/Monster/EnemyBasicEF
-  lastModified: 638053503951893727
+  Path: ../FMOD Sound Project/Build/Desktop/BerserkerEF+BS+Dub.bank
+  Name: BerserkerEF+BS+Dub
+  StudioPath: bank:/Character/BerserkerEF+BS+Dub
+  lastModified: 638053597518044558
   FileSizes:
   - Name: Desktop
-    Value: 403552
+    Value: 795168
   Exists: 1
 --- !u!114 &6572311316712041477
 MonoBehaviour:
@@ -9637,7 +9597,7 @@ MonoBehaviour:
     Data3: -858392130
     Data4: -1614263590
   Banks:
-  - {fileID: -2958487990561658429}
+  - {fileID: 6721912117569384522}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -9645,6 +9605,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 800
+--- !u!114 &6721912117569384522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/RestEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/RestEF.bank
+  Name: RestEF
+  StudioPath: bank:/EF/RestEF
+  lastModified: 638053597519735669
+  FileSizes:
+  - Name: Desktop
+    Value: 118496
+  Exists: 1
 --- !u!114 &6788434666674025272
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9664,7 +9644,7 @@ MonoBehaviour:
     Data3: -448755057
     Data4: 297386040
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -9691,7 +9671,7 @@ MonoBehaviour:
     Data3: -1907409252
     Data4: 911855452
   Banks:
-  - {fileID: 3374838453292112479}
+  - {fileID: -1371906795820656939}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -9719,7 +9699,7 @@ MonoBehaviour:
     Data3: 566612922
     Data4: 2014942775
   Banks:
-  - {fileID: 3083622327063259170}
+  - {fileID: -1293529698031415292}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -9848,26 +9828,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 1584
---- !u!114 &7088692729747779123
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/MapAS.bank
-  m_EditorClassIdentifier: 
-  Path: "../\uC0AC\uC6B4\uB4DC_\uD3B8\uC9D1\uC644\uB8CC(fmod)/Build/Desktop/MapAS.bank"
-  Name: MapAS
-  StudioPath: bank:/AS/MapAS
-  lastModified: 638053503952473858
-  FileSizes:
-  - Name: Desktop
-    Value: 4049376
-  Exists: 1
 --- !u!114 &7172172845746038148
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9887,7 +9847,7 @@ MonoBehaviour:
     Data3: 349402258
     Data4: -438378837
   Banks:
-  - {fileID: 754406669539276877}
+  - {fileID: 7678222129288901805}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -9995,7 +9955,7 @@ MonoBehaviour:
     Data3: 710318751
     Data4: 132261812
   Banks:
-  - {fileID: 754406669539276877}
+  - {fileID: 7678222129288901805}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -10050,7 +10010,7 @@ MonoBehaviour:
     Data3: -479613311
     Data4: -1740283751
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -10078,7 +10038,7 @@ MonoBehaviour:
     Data3: 1533782160
     Data4: -1227540847
   Banks:
-  - {fileID: 582060772789843058}
+  - {fileID: -862596487720688389}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -10105,7 +10065,7 @@ MonoBehaviour:
     Data3: 1513794971
     Data4: 1736175955
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10113,6 +10073,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3030
+--- !u!114 &7678222129288901805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/EndingEF.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/EndingEF.bank
+  Name: EndingEF
+  StudioPath: bank:/EF/EndingEF
+  lastModified: 638053597518993210
+  FileSizes:
+  - Name: Desktop
+    Value: 345056
+  Exists: 1
 --- !u!114 &7757462422310959324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10132,7 +10112,7 @@ MonoBehaviour:
     Data3: 549369016
     Data4: -632013518
   Banks:
-  - {fileID: -2020203313827630622}
+  - {fileID: 7773249572543722877}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -10168,6 +10148,26 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 3996
+--- !u!114 &7773249572543722877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/MainBS.bank
+  m_EditorClassIdentifier: 
+  Path: ../FMOD Sound Project/Build/Desktop/MainBS.bank
+  Name: MainBS
+  StudioPath: bank:/BS/MainBS
+  lastModified: 638053597519198758
+  FileSizes:
+  - Name: Desktop
+    Value: 2443520
+  Exists: 1
 --- !u!114 &7783323414785865099
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10214,7 +10214,7 @@ MonoBehaviour:
     Data3: -1036644713
     Data4: 78229932
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10288,7 +10288,7 @@ MonoBehaviour:
     Data3: -1498177643
     Data4: 1504879352
   Banks:
-  - {fileID: -6329999877477517084}
+  - {fileID: 5906529005525412472}
   IsStream: 1
   Is3D: 1
   IsOneShot: 0
@@ -10343,7 +10343,7 @@ MonoBehaviour:
     Data3: -1130604158
     Data4: -866342590
   Banks:
-  - {fileID: -1036746298986241998}
+  - {fileID: -7471296274935895847}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10397,7 +10397,7 @@ MonoBehaviour:
     Data3: -1709389135
     Data4: 82549779
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 1
   Is3D: 0
   IsOneShot: 1
@@ -10444,7 +10444,7 @@ MonoBehaviour:
     Data3: -1127960182
     Data4: -907502151
   Banks:
-  - {fileID: 2014495411885682572}
+  - {fileID: -1122828243146977639}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10498,7 +10498,7 @@ MonoBehaviour:
     Data3: -1188255601
     Data4: 77998473
   Banks:
-  - {fileID: -8513006145787850894}
+  - {fileID: -5662236454746243576}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10525,7 +10525,7 @@ MonoBehaviour:
     Data3: 514649476
     Data4: 1449912941
   Banks:
-  - {fileID: -6566815250382536130}
+  - {fileID: 4196872228630173744}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10706,7 +10706,7 @@ MonoBehaviour:
     Data3: -1625566802
     Data4: -1958763135
   Banks:
-  - {fileID: 5249133207865269450}
+  - {fileID: 6540152592778656374}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10793,7 +10793,7 @@ MonoBehaviour:
     Data3: -1400631391
     Data4: -957160703
   Banks:
-  - {fileID: 4823472949435087859}
+  - {fileID: -8656276965757565598}
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
@@ -10820,7 +10820,7 @@ MonoBehaviour:
     Data3: -1576684407
     Data4: 919468083
   Banks:
-  - {fileID: 6314865271754787208}
+  - {fileID: 6033370139540516264}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1

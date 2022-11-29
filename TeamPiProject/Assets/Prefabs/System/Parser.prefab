@@ -120,7 +120,7 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
           m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-          m_MethodName: BuffTargetToPlayer
+          m_MethodName: BuffAreaToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
