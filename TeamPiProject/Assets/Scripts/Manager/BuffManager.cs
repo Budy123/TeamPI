@@ -10,7 +10,7 @@ public class BuffManager : SingleTone<BuffManager>
   
     public void ActiveBuff(int type, int round, Character target)
     {
-        //버프 사용 함수 (타입 - 0: 약점, 1: 약화, 2: 기절, 3: 강화, 4: 불사, 5: 무적, 6: 방어 / 지속 라운드 / 타겟)
+        //버프 사용 함수 (타입 - 1: 약점, 2: 약화, 4: 기절, 3: 강화, 5: 무적 / 지속 라운드 / 타겟)
         for (int i = 0; i < _itemSObject._items.Count; i++)
         {
             if (_itemSObject._items[i]._type == type)
@@ -48,17 +48,17 @@ public class BuffManager : SingleTone<BuffManager>
     {
         switch (type)
         {
-            case 0:
+            case 1:
                 //약점: 받는 피해량이 50% 증가
                 target._isGetWeakness = true;
 
                 break;
-            case 1:
+            case 2:
                 //약화: 주는 피해량이 50% 감소
                 target._CurrentDamage -= target._CurrentDamage / 2;
 
                 break;
-            case 2:
+            case 4:
                 //기절: 행동불가(이동x, 카드 사용x)
                 target._isGetStunned = true;
 
@@ -68,19 +68,9 @@ public class BuffManager : SingleTone<BuffManager>
                 target._CurrentDamage += target._CurrentDamage / 2;
 
                 break;
-            case 4:
-                //불사: 체력이 1이하로 내려가지 않음
-                target._isGetImmortality = true;
-
-                break;
             case 5:
                 //무적: 받는 피해량이 0이 됨
                 target._isGetInvincibility = true;
-
-                break;
-            case 6:
-                //방어: 
-                target.GetComponent<PlayerCharacter>()._CurrentShield += 10;
 
                 break;
         }
@@ -90,15 +80,15 @@ public class BuffManager : SingleTone<BuffManager>
     {
         switch (type)
         {
-            case 0:
+            case 1:
                 target._isGetWeakness = false;
 
                 break;
-            case 1:
+            case 2:
                 target._CurrentDamage = target._OriginDamage;
 
                 break;
-            case 2:
+            case 4:
                 target._isGetStunned = false;
 
                 break;
@@ -106,16 +96,8 @@ public class BuffManager : SingleTone<BuffManager>
                 target._CurrentDamage = target._OriginDamage;
 
                 break;
-            case 4:
-                target._isGetImmortality = false;
-
-                break;
             case 5:
                 target._isGetInvincibility = false;
-
-                break;
-            case 6:
-                target.GetComponent<PlayerCharacter>()._CurrentShield = 0;
 
                 break;
         }

@@ -198,6 +198,7 @@ MonoBehaviour:
   _curPlayer: {fileID: 0}
   _CharacterParent: {fileID: 1096817362}
   smMethods: {fileID: 1250147693}
+  _diedPlayerCount: 0
   _smPanel: {fileID: 1234093632}
   _line: {fileID: 754454584}
   _emblem: {fileID: 2063616726}
@@ -2436,6 +2437,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
+  isLive: 0
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
@@ -7353,7 +7355,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800130, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4132605168624800154, guid: d3095bc7d4b4bd949a80e93f298dd35c, type: 3}
       propertyPath: _statusUI
@@ -7626,7 +7628,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8002592578034670506, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8002592578034670507, guid: f395e1bb6010fe948b5aa409478a98d2, type: 3}
       propertyPath: m_RootOrder
@@ -7699,7 +7701,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9118276739351610422, guid: c291146cf003bf74e910b735f2f92444, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9118276739351610423, guid: c291146cf003bf74e910b735f2f92444, type: 3}
       propertyPath: m_RootOrder

@@ -89,8 +89,8 @@ public class PlayerCharacter : Character
     protected override void Update() 
     {
         base.Update();
-		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
-			ActivePassive(_casterID);
+		/*if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
+			ActivePassive(_casterID);*/
 
 	}
 
@@ -197,11 +197,11 @@ public class PlayerCharacter : Character
 
 	private void ArcherPassive()
 	{
-		//플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
+        //플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
 
-/*		Enemy obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
-		BuffManager._Instance.ActiveBuff(0, 1, obj);*/
-	}
+        Enemy obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
+        BuffManager._Instance.ActiveBuff(0, 1, obj);
+    }
 
 	private void KnightPassive(float value)
 	{
@@ -228,7 +228,6 @@ public class PlayerCharacter : Character
 
 	private void WisemanPassive()
 	{
-		//스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
 		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 		{
 			PlayerCharacter obj = null;

@@ -9,7 +9,7 @@ public class EnemyReadyState : EnemyState
 	public override void BeginState(Enemy _enemy)
 	{
 		_enemy._curTarget = null;
-
+		//VisualizeAttackRange(_enemy);
 	}
 
 	public override void EndState(Enemy _enemy)
@@ -19,20 +19,27 @@ public class EnemyReadyState : EnemyState
 
 	public override void EnemyUpdate(Enemy _enemy)
 	{
-		if(TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
-        {
+		if (TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
+		{
+			PathFinder._Instance.DrawTileDeafult();
 			bool _isTarget = _enemy._isTargetInDistance();
 
-			if (_isTarget)
+			if (_enemy._CurrentHp <= 0)
+				_enemy.ChangeState(new EnemyDeadState());
+
+			else if (_isTarget)
 				_enemy.ChangeState(new EnemyAttackState());
 			else if (!_isTarget)
 				_enemy.ChangeState(new EnemyTraceState());
+
 		}
 	}
 
 	public virtual void VisualizeAttackRange(Enemy _enemy)
 	{
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
+		PathFinder._Instance.DrawRange(nodes, _enemy._rangeSprite, _enemy._Distance, true);
 
+		Debug.Log("VisualizeAttackRange");
 	}
-
 }
