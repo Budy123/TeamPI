@@ -45,6 +45,8 @@ public class DataController : SingleTone<DataController>
     public Sprite _playerRangeTile;
     public Sprite _defaultTile;
 
+    public SoundManager.SoundEventEmitter _smEmitter;
+
 	// AP 사용 함수
 	public bool ComsumeAP(int ap = 1)
     {
