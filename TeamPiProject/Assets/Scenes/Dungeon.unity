@@ -12331,6 +12331,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _stageString:
   - Battle_Normal01
+  - Battle_Normal02
   _markPos:
   - {fileID: 1031498420}
   - {fileID: 835138873}
