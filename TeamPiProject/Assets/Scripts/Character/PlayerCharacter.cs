@@ -74,12 +74,14 @@ public class PlayerCharacter : Character
 
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;
-	
+
+
 	[Header("State Option")]
 	[SerializeField] Sprite _tombSprite;
 	[SerializeField] MeshRenderer _spineRenderer;
 	[SerializeField] SpriteRenderer _tombRenderer;
 
+	[Header("ETC")]
     public int _casterID;
 
     protected override void Start()
@@ -89,6 +91,10 @@ public class PlayerCharacter : Character
         _statusUI.SetFace(_facecut);
         _smData = _statusUI.gameObject.GetComponent<SpecialMoveData>();
         _smData._casterID = _casterID;
+		if(_tombRenderer == null) gameObject.AddComponent<SpriteRenderer>();
+		_tombRenderer.enabled = false;
+		_tombRenderer.sprite = _tombSprite;
+		_spineRenderer.enabled = true;
     }
 
     protected override void Update() 
@@ -118,6 +124,8 @@ public class PlayerCharacter : Character
 
         _CurrentHp -= remainDamage; // 실제 체력 차감
 
+		if(_CurrentHp <= 0) DeathProc();
+
         _statusUI.UpdateUI(this);
 
 		return finalDamage;
@@ -134,7 +142,7 @@ public class PlayerCharacter : Character
 		base.ReviveProc(revivalHP, isFullHP);
 		_tombRenderer.enabled = false;
 		_spineRenderer.enabled = true;
-		PlayerManager._Instance._diedPlayerCount--;
+		PlayerManager._Instance._DiedPlayerCount--;
 	}
 
 	public override void DeathProc()
@@ -142,7 +150,7 @@ public class PlayerCharacter : Character
 		base.DeathProc();
 		_tombRenderer.enabled = true;
 		_spineRenderer.enabled = false;
-		PlayerManager._Instance._diedPlayerCount++;
+		PlayerManager._Instance._DiedPlayerCount++;
 	}
 
 	#region BuffSystem
@@ -163,12 +171,12 @@ public class PlayerCharacter : Character
 			case 0:
 				break;
 			case 1:
-				//Berserker
-				BerserkerPassive();
-				break;
-			case 2:
 				//Archer
 				ArcherPassive();
+				break;
+			case 2:
+				//Berserker
+				BerserkerPassive(30);
 				break;
 			case 3:
 				//Knight
@@ -191,10 +199,14 @@ public class PlayerCharacter : Character
 		}
 	}
 
-
-	private void BerserkerPassive()
+	private void ArcherPassive()
 	{
-		if (_CurrentHp < _MaxHp * 0.5) //일정 이하 수치로 체력 내려갈 경우
+		//전투 시작할 때 적 랜덤 1인에게 타겟팅이 되고, 그 적에겐 추가 대미지가 붙는다.
+	}
+
+	private void BerserkerPassive(float limit)
+	{
+		if (_CurrentHp < limit) //일정 이하 수치로 체력 내려갈 경우
 		{
 			//턴 시작시 카드 추가 수급 가능
 			if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
@@ -203,34 +215,12 @@ public class PlayerCharacter : Character
 				CardManager._Instance.CardToHand(1);
 			}
 		}
-		if(_CurrentHp < _MaxHp * 0.25)
-        {
-			//턴 시작시 카드 추가 수급 가능
-			if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
-			{
-				Debug.Log("Berserker Passive : 카드 추가 수급");
-				CardManager._Instance.CardToHand(1);
-			}
-		}
-	}
-
-	private void ArcherPassive()
-	{
-		//플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
-
-		Enemy obj = null;
-		obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
-		BuffManager._Instance.ActiveBuff(0, 1, obj);
 	}
 
 	private void KnightPassive(float value)
 	{
 		//게임 시작시 자신에게 쉴드 부여
-		if(TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
-        {
-			_currentShield = 0;
-			this.AddSheild(value);
-		}
+		this.AddSheild(value);
 	}
 
 	private void ShamanPassive()
@@ -251,10 +241,7 @@ public class PlayerCharacter : Character
 		//스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
 		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 		{
-			PlayerCharacter obj = null;
-			obj = PathFinder._Instance.WhichInDistance(this.transform.position, 1);
-			obj.DamagedCharacter(-8);
-			this.DamagedCharacter(-8);
+
 		}
 	}
 

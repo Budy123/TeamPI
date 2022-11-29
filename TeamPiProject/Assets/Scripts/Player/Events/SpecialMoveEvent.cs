@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class SpecialMoveEvent : InteractEvent
 {
+	[SerializeField] private SpecialMoveDirecting _direction;
 	public override void Initialize(PlayerInteraction interactor)
 	{
 		SpecialMoveData smData = interactor._selectedTargets[0].GetComponent<SpecialMoveData>();
@@ -44,5 +45,15 @@ public class SpecialMoveEvent : InteractEvent
 	public override bool GetStartCondition(PlayerInteraction interactor)
 	{
 		return DataController._Instance._CurrentSpecialPoint >= DataController._Instance._MaxSpecialPoint;
+	}
+
+	public override bool GetPopCondition(PlayerInteraction interactor)
+	{
+		return !_direction._isInvoke;
+	}
+
+	public override void PopFailedEvent(PlayerInteraction interactor)
+	{
+		Debug.Log("Proc Directing...");
 	}
 }

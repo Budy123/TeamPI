@@ -72,4 +72,14 @@ public class CardEvent : InteractEvent
 		// 기절 상태가 아니거나, AP가 충분하다면
 		return !pc._isGetStunned && DataController._Instance._CurrentAP >= GetAPCost(interactor);
 	}
+
+	public override bool GetPopCondition(PlayerInteraction interactor)
+	{
+		return true;
+	}
+
+	public override void PopFailedEvent(PlayerInteraction interactor)
+	{
+		
+	}
 }
