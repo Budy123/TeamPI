@@ -21,6 +21,7 @@ public class DontDestroyData : SingleTone<DontDestroyData>
     private void Awake()
     {
         DontDestroyOnLoad(gameObject);
+        _curStage = 0;
     }
 
     public void SetGold(int value)
