@@ -10923,7 +10923,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1259092368
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12332,6 +12332,7 @@ MonoBehaviour:
   _stageString:
   - Battle_Normal01
   - Battle_Normal02
+  - Battle_Normal02
   _markPos:
   - {fileID: 1031498420}
   - {fileID: 835138873}
@@ -12349,6 +12350,7 @@ MonoBehaviour:
   - {fileID: 1465692176}
   - {fileID: 1476220975}
   _getItemText: {fileID: 1339183888}
+  _eventChoicUI: {fileID: 909724432}
   _OptionUI: {fileID: 889860749}
   _RecoveryUI: {fileID: 329392291}
   _RecoveryPos:
@@ -16395,7 +16397,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 248, y: -410}
+  m_AnchoredPosition: {x: 5, y: -410}
   m_SizeDelta: {x: 250, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1981281526

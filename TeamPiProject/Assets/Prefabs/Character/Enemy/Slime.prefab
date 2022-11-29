@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 6842782479483757610}
   - component: {fileID: 8608312207631993666}
   - component: {fileID: 4262677566741421222}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Slime
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -185,7 +185,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _maxHp: 70
   _currentHp: 70
-  isLive: 0
+  _isLive: 0
   _currentDamage: 20
   _originDamage: 20
   _maxDamage: 100
@@ -194,18 +194,22 @@ MonoBehaviour:
   _isGetStunned: 0
   _isGetImmortality: 0
   _isGetInvincibility: 0
+  _isHitted: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _isMoving: 0
+  _curTile: {fileID: 0}
   _name: 
-  testTrigger: 0
-  testTarget: {fileID: 0}
+  _animator: {fileID: 0}
+  _testTrigger: 0
+  _testTarget: {fileID: 0}
   _statusUI: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
   _uiPos: {x: 0, y: 0, z: 0}
-  _rangeSprite: {fileID: 21300000, guid: fc94212fb6d087e4dbe5e577ee28c1a8, type: 3}
   _damageRange: 10
   _distance: 1
   _moveCount: 1
   _attackRange: 1
   _attackType: 0
   _curTarget: {fileID: 0}
+  _isMelee: 0

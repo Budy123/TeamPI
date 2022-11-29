@@ -15,9 +15,9 @@ GameObject:
   - component: {fileID: 9211737095033585401}
   - component: {fileID: 8937518896252566622}
   - component: {fileID: 159087541178278863}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spirit
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -194,19 +194,22 @@ MonoBehaviour:
   _isGetStunned: 0
   _isGetImmortality: 0
   _isGetInvincibility: 0
+  _isHitted: 0
   _yCorrectionValue: 0
   _distanceForEndMove: 0
   _moveSpeed: 10
+  _isMoving: 0
   _curTile: {fileID: 0}
   _name: 
+  _animator: {fileID: 0}
   _testTrigger: 0
   _testTarget: {fileID: 0}
   _statusUI: {fileID: 0}
   _uiPos: {x: 0, y: 0, z: 0}
-  _rangeSprite: {fileID: 0}
   _damageRange: 10
   _distance: 1
   _moveCount: 1
   _attackRange: 1
   _attackType: 0
   _curTarget: {fileID: 0}
+  _isMelee: 0
