@@ -44,7 +44,22 @@ public class CardManager : SingleTone<CardManager>
         HandAlignment();
     }
 
-    void SuffleCardInDeck()
+	public void RemoveCard(int index)
+	{
+        var targetCard = _myCardInHand;
+        CardInfo card = targetCard[index];
+		targetCard.RemoveAt(index);
+		card.transform.DOKill();
+		DestroyImmediate(card.gameObject);
+		HandAlignment();
+	}
+
+    public int HandCount()
+    {
+        return _myCardInHand.Count;
+    }
+
+	void SuffleCardInDeck()
     {
         _cardDeck = new List<CardItem>(100);
 

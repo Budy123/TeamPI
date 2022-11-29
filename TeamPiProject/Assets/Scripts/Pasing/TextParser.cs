@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.Events;
 using static BackgroundManager;
 
@@ -11,6 +12,7 @@ public class TextParser : MonoBehaviour
 	public class UMData
 	{
 		public int _actionNumber;
+		public bool _traceMouseCursor;
 		public string _tag;
 		[System.Serializable] public class CardAction : UnityEvent<int, List<int>> { }
 		public CardAction _event;
@@ -18,6 +20,8 @@ public class TextParser : MonoBehaviour
 
 	[SerializeField] private UMData[] _methods;
 	[SerializeField] private CardItemSObject _cardDatas;
+	[SerializeField] private List<Sprite> _emblemSprites;
+	[SerializeField] private List<Sprite> _ilustSprites;
 	private Dictionary<string, int> _casterTable = new Dictionary<string, int>();
 	public Dictionary<string, int> _CasterTable { get { return _casterTable; } }
 
@@ -72,6 +76,16 @@ public class TextParser : MonoBehaviour
 		return data;
 	}
 
+	public Sprite GetSprite(List<Sprite> sprites, string name)
+	{
+		for(int i = 0; i < sprites.Count; i++)
+		{
+			if (sprites[i].name== name) return sprites[i];
+		}
+
+		return null;
+	}
+
 	// 대화 장소 상수
 	const int CardCode = 0;
 	const int CardName = 1;
@@ -112,8 +126,8 @@ public class TextParser : MonoBehaviour
 
 			// 그외 데이터 할당
 			cardData._name = row[CardName];
-			cardData._sprite = AssetDatabase.LoadAssetAtPath(GetAssetPathWithAssetName(row[CardImage]), typeof(Sprite)) as Sprite;
-			cardData._emblemSprite = AssetDatabase.LoadAssetAtPath(GetAssetPathWithAssetName(row[CardEmblem]), typeof(Sprite)) as Sprite;
+			cardData._sprite = GetSprite(_ilustSprites, row[CardImage]);		 //AssetDatabase.LoadAssetAtPath(GetAssetPathWithAssetName(row[CardImage]), typeof(Sprite)) as Sprite;
+			cardData._emblemSprite = GetSprite(_emblemSprites, row[CardEmblem]); //AssetDatabase.LoadAssetAtPath(GetAssetPathWithAssetName(row[CardEmblem]), typeof(Sprite)) as Sprite;
 			cardData._description = row[CardText];
 			cardData._cost = int.Parse(row[CardCost]);
 			cardData._grade = int.Parse(row[CardGrade]);
@@ -158,6 +172,7 @@ public class TextParser : MonoBehaviour
 				{
 					cardData._methods.Add(new TagUEvent());
 					cardData._methods[eventCount]._tag = _methods[umIndex]._tag;
+					cardData._methods[eventCount]._traceCursor = _methods[umIndex]._traceMouseCursor;
 					cardData._methods[eventCount]._order = curOrder;
 					cardData._methods[eventCount]._params = actionParams;
 					cardData._methods[cardData._methods.Count - 1]._methods = new UnityEvent();

@@ -50,14 +50,12 @@ public class CardMethods : MonoBehaviour
 	// 004
 	public void BuffAreaToPlayer(int order, List<int> list)
 	{
-		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		Character target = objs[order].GetComponent<Character>();
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 		
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -82,7 +80,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -100,7 +98,22 @@ public class CardMethods : MonoBehaviour
 	}
 
 	// 006
-	
+	public void RemoveHand(int order, List<int> list)
+	{
+		for(int i = 0; i < list[0]; i++)
+		{
+			int count = CardManager._Instance.HandCount();
+
+			if (count > 0)
+			{
+				int rand = Random.Range(0, count);
+				CardManager._Instance.RemoveCard(rand);
+			}
+		}
+		
+
+		Debug.Log("card methods - pick card");
+	}
 
 	// 007
 	public void InstantHpChange(int order, List<int> list)
@@ -139,14 +152,12 @@ public class CardMethods : MonoBehaviour
 	// 011
 	public void BuffAreaToEnemy(int order, List<int> list)
 	{
-		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		Character target = objs[order].GetComponent<Character>();
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -210,12 +221,10 @@ public class CardMethods : MonoBehaviour
 	public void HealAreaToPlayer(int order, List<int> list)
 	{
 		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -283,7 +292,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		for (int i = 0; i < nodesInRange.Count; i++)
 		{
@@ -376,7 +385,7 @@ public class CardMethods : MonoBehaviour
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
 
 		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, false);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 1, true);
 
 		int enemyCount = 0;
 		for (int i = 0; i < nodesInRange.Count; i++)
@@ -393,6 +402,54 @@ public class CardMethods : MonoBehaviour
 		pc.AddSheild(enemyCount * list[0]);
 
 		Debug.Log("card methods - Brave");
+	}
+
+	// 106
+	public void ShareLife(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+
+		Character c = objs[order].GetComponent<Character>();
+		if (c != null)
+		{
+			if (objs[order].tag == "Enemy")
+				pc.AttackCharacter(c, list[0]);
+			else if (objs[order].tag == "Player")
+				pc.AttackCharacter(c, -list[1]);
+		}
+	}
+
+	// 107
+	public void EchoOfDeath(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 6, true);
+
+		bool isDied = false;
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character target = nodesInRange[i]._tile._ObjectOnTile.GetComponent<Enemy>();
+				if (target != null)
+				{
+					pc.AttackCharacter(target, list[0]);
+					if (!target._isLive)
+						isDied = true;
+				}
+			}
+		}
+
+		if(isDied)
+			EchoOfDeath(order, list);
+
+		Debug.Log("card methods - Damage For Range");
 	}
 
 	// 108
@@ -413,5 +470,28 @@ public class CardMethods : MonoBehaviour
 		pc.AttackCharacter(target, healValue);
 
 		Debug.Log("card methods - First Aid");
+	}
+
+	// 109
+	public void ThickFog(int order, List<int> list)
+	{
+		List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
+		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(objs[order].transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, list[1], true);
+		
+		for (int i = 0; i < nodesInRange.Count; i++)
+		{
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Character target = nodesInRange[i]._tile._ObjectOnTile.GetComponent<Character>();
+				if (nodesInRange[i]._tile._ObjectOnTile.tag == "Enemy")
+					pc.AttackCharacter(target, list[0]);
+				else if (nodesInRange[i]._tile._ObjectOnTile.tag == "Player")
+					pc.AttackCharacter(target, -list[2]);
+			}
+		}
 	}
 }

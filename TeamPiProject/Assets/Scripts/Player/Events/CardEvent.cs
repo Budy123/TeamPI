@@ -30,7 +30,10 @@ public class CardEvent : InteractEvent
 
 	public override void PreEvent(PlayerInteraction interactor)
 	{
-		interactor._isTileSelect = interactor._curCardData._cardItem._methods[0]._tag == "Tile";
+		interactor._isTileSelect = interactor._curCardData._cardItem._methods[0]._traceCursor;
+
+		PlayerCharacter pc = PlayerManager._Instance._curPlayer;
+		TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
 
 		switch (interactor._curCardData._cardItem._methods[0]._tag)
 		{
@@ -38,14 +41,39 @@ public class CardEvent : InteractEvent
 
 				break;
 			case "Enemy": // 적선택
+				if (!interactor._isTileSelect && param != null)
+				{
+					List<string> tags = new List<string>();
+					tags.Add("Player");
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, false, tags);
+				}
+
+				break;
 			case "Player": // 아군 선택
+				if (!interactor._isTileSelect && param != null)
+				{
+					List<string> tags = new List<string>();
+					tags.Add("Enemy");
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, false, tags);
+				}
+
+				break;
+			case "Character":
+				if (!interactor._isTileSelect && param != null)
+				{
+					List<string> tags = new List<string>();
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, false, tags);
+				}
+				break;
 			case "Tile": // 타일 선택
-				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
-				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
 				if(!interactor._isTileSelect && param != null)
 				{
+					List<string> tags = new List<string>();
 					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, true, tags);
 				}
 				
 				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
@@ -89,26 +117,54 @@ public class CardEvent : InteractEvent
 
 	public override void PopSuccessEvnet(PlayerInteraction interactor)
 	{
+		interactor._isTileSelect = interactor._curCardData._cardItem._methods[0]._traceCursor;
+
+		PlayerCharacter pc = PlayerManager._Instance._curPlayer;
+		TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
+
 		switch (interactor._curCardData._cardItem._methods[0]._tag)
 		{
 			case "": // 즉발사용
 
 				break;
 			case "Enemy": // 적선택
-			case "Player": // 아군 선택
-			case "Tile": // 타일 선택
-				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
-				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
-				if (param != null)
+				if (!interactor._isTileSelect && param != null)
 				{
+					List<string> tags = new List<string>();
+					tags.Add("Player");
 					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, false, tags);
+				}
+
+				break;
+			case "Player": // 아군 선택
+				if (!interactor._isTileSelect && param != null)
+				{
+					List<string> tags = new List<string>();
+					tags.Add("Enemy");
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, false, tags);
+				}
+
+				break;
+			case "Character":
+				if (!interactor._isTileSelect && param != null)
+				{
+					List<string> tags = new List<string>();
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, false, tags);
+				}
+				break;
+			case "Tile": // 타일 선택
+				if (!interactor._isTileSelect && param != null)
+				{
+					List<string> tags = new List<string>();
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, true, tags);
 				}
 
 				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}
-
-		interactor._isTileSelect = interactor._curCardData._cardItem._methods[0]._tag == "Tile";
 	}
 }
