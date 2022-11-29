@@ -199,6 +199,7 @@ MonoBehaviour:
   _yCorrectionValue: 0
   _distanceForEndMove: 0.01
   _moveSpeed: 10
+  _isMoving: 0
   _curTile: {fileID: 0}
   _name: "\uAD11\uC804\uC0AC"
   _animator: {fileID: 0}
@@ -229,6 +230,9 @@ MonoBehaviour:
       _uiSprite: {fileID: 21300000, guid: f1f3cb7caad90df49bec1bd0c173a3cf, type: 3}
   _smDescText: "\uAD11\uC804\uC0AC\uC5D0\uAC8C \uBD88\uC0AC 3 \uBD80\uC5EC\uD569\uB2C8\uB2E4.  "
   _canShamanSave: 1
+  _tombSprite: {fileID: 21300000, guid: 2e002c5ec0f34504a9d812ee946772d4, type: 3}
+  _spineRenderer: {fileID: 1058198482488306080}
+  _tombRenderer: {fileID: 6695507958863580575}
   _casterID: 1
 --- !u!1 &5063679561033655218
 GameObject:

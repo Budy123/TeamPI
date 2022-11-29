@@ -65,6 +65,7 @@ public class Character : MonoBehaviour
 	private void Awake()
 	{
 		_isMoving = false;
+		_animator = GetComponent<Animator>();
 	}
 
 	protected virtual void Start()
@@ -72,11 +73,6 @@ public class Character : MonoBehaviour
         _testTrigger = false;
         _isLive = true;
         //_currentHp = _maxHp;
-    }
-
-    private void Awake()
-    {
-        _animator = GetComponent<Animator>();
     }
 
     protected virtual void Update()

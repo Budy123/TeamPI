@@ -489,6 +489,7 @@ GameObject:
   - component: {fileID: 776014392}
   - component: {fileID: 776014391}
   - component: {fileID: 776014388}
+  - component: {fileID: 776014393}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -629,6 +630,24 @@ MonoBehaviour:
   m_RequiresDepthTexture: 0
   m_RequiresColorTexture: 0
   m_Version: 2
+--- !u!114 &776014393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 776014387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9468c5f457ace64f8d4df6d642b107f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LoadEvent: 1
+  UnloadEvent: 0
+  Banks:
+  - NarrationDub
+  CollisionTag: 
+  PreloadSamples: 0
 --- !u!1 &780193980
 GameObject:
   m_ObjectHideFlags: 0
@@ -1877,6 +1896,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1844760062}
   - component: {fileID: 1844760061}
+  - component: {fileID: 1844760063}
+  - component: {fileID: 1844760064}
   m_Layer: 0
   m_Name: ChatController
   m_TagString: Untagged
@@ -1917,6 +1938,139 @@ MonoBehaviour:
   - {fileID: 2019259866}
   - {fileID: 35286898}
   _Story: {fileID: 482956935}
+  _data:
+    _datas:
+    - _name: 1
+      _soundEvent:
+        Guid:
+          Data1: 1705656950
+          Data2: 1149182463
+          Data3: -2096268666
+          Data4: 192745122
+        Path: "event:/\uB354\uBE59/Narration/Scene#1/Narration_Scene#1_1"
+    - _name: 2
+      _soundEvent:
+        Guid:
+          Data1: 127500944
+          Data2: 1328367504
+          Data3: 1133620642
+          Data4: -739815259
+        Path: "event:/\uB354\uBE59/Narration/Scene#1/Narration_Scene#1_2"
+    - _name: 3
+      _soundEvent:
+        Guid:
+          Data1: -733798963
+          Data2: 1098474885
+          Data3: 690510218
+          Data4: -2078759680
+        Path: "event:/\uB354\uBE59/Narration/Scene#1/Narration_Scene#1_3"
+    - _name: 4
+      _soundEvent:
+        Guid:
+          Data1: -1777362895
+          Data2: 1155717546
+          Data3: 1232248998
+          Data4: -494693989
+        Path: "event:/\uB354\uBE59/Narration/Scene#1/Narration_Scene#1_4"
+    - _name: 5
+      _soundEvent:
+        Guid:
+          Data1: 803193086
+          Data2: 1130717949
+          Data3: -1854792016
+          Data4: -1858395592
+        Path: "event:/\uB354\uBE59/Narration/Scene#2/Narration_Scene#2_5"
+    - _name: 6
+      _soundEvent:
+        Guid:
+          Data1: -611145121
+          Data2: 1320577625
+          Data3: 1722953350
+          Data4: 97078045
+        Path: "event:/\uB354\uBE59/Narration/Scene#2/Narration_Scene#2_6"
+    - _name: 7
+      _soundEvent:
+        Guid:
+          Data1: 703653516
+          Data2: 1095892343
+          Data3: -567810687
+          Data4: 244065498
+        Path: "event:/\uB354\uBE59/Narration/Scene#2/Narration_Scene#2_7"
+    - _name: 8
+      _soundEvent:
+        Guid:
+          Data1: -294065407
+          Data2: 1266272290
+          Data3: -1884707960
+          Data4: 400742263
+        Path: "event:/\uB354\uBE59/Narration/Scene#3/Narration_Scene#3_8"
+    - _name: 9
+      _soundEvent:
+        Guid:
+          Data1: -710194149
+          Data2: 1226114663
+          Data3: 442337163
+          Data4: 1898332515
+        Path: "event:/\uB354\uBE59/Narration/Scene#3/Narration_Scene#3_9"
+    - _name: 10
+      _soundEvent:
+        Guid:
+          Data1: -2024072166
+          Data2: 1091917867
+          Data3: -1914111092
+          Data4: -1094494098
+        Path: "event:/\uB354\uBE59/Narration/Scene#3/Narration_Scene#3_10"
+    - _name: 11
+      _soundEvent:
+        Guid:
+          Data1: 939774990
+          Data2: 1138748588
+          Data3: -40686416
+          Data4: -658504860
+        Path: "event:/\uB354\uBE59/Narration/Scene#3/Narration_Scene#3_11"
+    - _name: 12
+      _soundEvent:
+        Guid:
+          Data1: 884036177
+          Data2: 1286931712
+          Data3: -968907900
+          Data4: 1242335445
+        Path: "event:/\uB354\uBE59/Narration/Scene#4/Narration_Scene#4_12"
+    - _name: 13
+      _soundEvent:
+        Guid:
+          Data1: -438230348
+          Data2: 1164333950
+          Data3: -448755057
+          Data4: 297386040
+        Path: "event:/\uB354\uBE59/Narration/Scene#4/Narration_Scene#4_13"
+    - _name: 14
+      _soundEvent:
+        Guid:
+          Data1: -6148315
+          Data2: 1315263587
+          Data3: -1068336207
+          Data4: 1744528068
+        Path: "event:/\uB354\uBE59/Narration/Scene#4/Narration_Scene#4_14"
+    - _name: 15
+      _soundEvent:
+        Guid:
+          Data1: 1933282349
+          Data2: 1148233203
+          Data3: -1127960182
+          Data4: -907502151
+        Path: "event:/\uB354\uBE59/Narration/Scene#4/Narration_Scene#4_15"
+  _emitter:
+    _emitter: {fileID: 1844760063}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: 502338274
+          Data2: 1228281638
+          Data3: 566612922
+          Data4: 2014942775
+        Path: "event:/\uB354\uBE59/Monster/Ghost/Monster_Ghost_Death"
 --- !u!4 &1844760062
 Transform:
   m_ObjectHideFlags: 0
@@ -1931,6 +2085,49 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1844760063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1844760060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -52808178
+      Data2: 1325042616
+      Data3: -1393592177
+      Data4: 761999600
+    Path: "event:/\uD658\uACBD\uC74C/S03AS_01Ending_02Map"
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!114 &1844760064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1844760060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 1844760060}
 --- !u!1 &1908745697
 GameObject:
   m_ObjectHideFlags: 0
