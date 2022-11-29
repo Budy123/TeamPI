@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using static UnityEngine.GraphicsBuffer;
 
 public class SpecialMoveMethods : MonoBehaviour
 {
@@ -29,101 +30,84 @@ public class SpecialMoveMethods : MonoBehaviour
 	// 궁수 - 화살비
 	public void ArrowRain()
 	{
-		Debug.Log("Arrow Rain");
-		/*List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
 		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
 		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-		Character target = objs[order].GetComponent<Character>();
 
-		int healValue = -list[0];
+		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+		List<PathFinder.Node> nodesInRange = PathFinder._Instance.GetMovableRangeBasePathFinding(nodes, 6, false);
 
-		if (target._CurrentHp <= (target._MaxHp * 0.5f))
+		List<Enemy> enemies = new List<Enemy>();
+		for (int i = 0; i < nodesInRange.Count; i++)
 		{
-			healValue = -list[2];
+			if (nodesInRange[i]._tile._ObjectOnTile != null)
+			{
+				Enemy target = nodesInRange[i]._tile._ObjectOnTile.GetComponent<Enemy>();
+				if (target != null)
+				{
+					enemies.Add(target);
+				}
+			}
 		}
 
-		pc.AttackCharacter(target, healValue);
+		for(int i = 0; i < 10; i++)
+		{
+			int rand = Random.Range(0, enemies.Count);
+			pc.AttackCharacter(enemies[rand], 5);
+		}
 
-		Debug.Log("card methods - First Aid");*/
+		Debug.Log("Arrow Rain");
 	}
 
 	// 광전사 - 불멸자
 	public void Immortal()
 	{
-		/*List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-		Character target = objs[order].GetComponent<Character>();
+		Character berserker = PlayerManager._Instance.GetPlayer(1); // 1은 버서커의 ID
+		BuffManager._Instance.ActiveBuff(6, 3, berserker); // 불사
 
-		int healValue = -list[0];
-
-		if (target._CurrentHp <= (target._MaxHp * 0.5f))
-		{
-			healValue = -list[2];
-		}
-
-		pc.AttackCharacter(target, healValue);
-
-		Debug.Log("card methods - First Aid");*/
+		Debug.Log("Immortal");
 	}
 
 	// 방패기사 - 용기의 함성
 	public void ShoutOfCourage()
 	{
-		/*List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-		Character target = objs[order].GetComponent<Character>();
-
-		int healValue = -list[0];
-
-		if (target._CurrentHp <= (target._MaxHp * 0.5f))
+		for (int i = 0; i < PlayerManager._Instance._PlayersList.Count; i++)
 		{
-			healValue = -list[2];
+			if (PlayerManager._Instance._PlayersList[i]._isLive)
+			{
+				BuffManager._Instance.ActiveBuff(5, 1, PlayerManager._Instance._PlayersList[i]); // 무적
+			}
 		}
 
-		pc.AttackCharacter(target, healValue);
-
-		Debug.Log("card methods - First Aid");*/
+		Debug.Log("Shout Of Courage");
 	}
 
-	// ??? - 부활
+	// 주술사 - 부활
 	public void ReviveAll()
 	{
-		/*List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-		Character target = objs[order].GetComponent<Character>();
+		Character berserker = PlayerManager._Instance.GetPlayer(1); // 1은 버서커의 ID
 
-		int healValue = -list[0];
-
-		if (target._CurrentHp <= (target._MaxHp * 0.5f))
+		for (int i = 0; i < PlayerManager._Instance._PlayersList.Count; i++)
 		{
-			healValue = -list[2];
+			if (!PlayerManager._Instance._PlayersList[i]._isLive)
+			{
+				PlayerManager._Instance._PlayersList[i].ReviveProc(50);
+			}
 		}
 
-		pc.AttackCharacter(target, healValue);
-
-		Debug.Log("card methods - First Aid");*/
+		Debug.Log("Revive All");
 	}
-	// ??? - 각성
+	// 현자 - 각성
 	public void Awakeness()
 	{
-		/*List<GameObject> objs = PlayerInteraction._Instance._selectedTargets;
-		int caster = PlayerInteraction._Instance._curCardData._cardItem._caster;
-		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
-		Character target = objs[order].GetComponent<Character>();
-
-		int healValue = -list[0];
-
-		if (target._CurrentHp <= (target._MaxHp * 0.5f))
+		for (int i = 0; i < PlayerManager._Instance._PlayersList.Count; i++)
 		{
-			healValue = -list[2];
+			if (PlayerManager._Instance._PlayersList[i]._isLive)
+			{
+				BuffManager._Instance.ActiveBuff(3, 1, PlayerManager._Instance._PlayersList[i]); // 강화
+			}
 		}
 
-		pc.AttackCharacter(target, healValue);
-
-		Debug.Log("card methods - First Aid");*/
+		Debug.Log("Awakeness");
 	}
 
 }

@@ -242,7 +242,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         InteractEvent iEvent = _currentEvent;
         bool isConsume = true;
 
-        if (curEvent._tag == hitTag || curEvent._tag == "") // 이벤트가 발동해야 할 타이밍이라면
+        if (curEvent._tag == hitTag || curEvent._tag == "" || (curEvent._tag == "Character" && (hitTag == "Enemy" || hitTag == "Player"))) // 이벤트가 발동해야 할 타이밍이라면
         {
 			isConsume = DataController._Instance.CheckComsumeAP(iEvent.GetAPCost(this));
             if (isConsume) // ap 검사
