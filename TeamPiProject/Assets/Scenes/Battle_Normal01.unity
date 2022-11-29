@@ -8728,6 +8728,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4775127489247638, guid: d7cf63af0cc9ec54396e208ba69a61dd, type: 3}
+      propertyPath: _methods.Array.data[30]._tag
+      value: Tile
+      objectReference: {fileID: 0}
     - target: {fileID: 4775127489247639, guid: d7cf63af0cc9ec54396e208ba69a61dd, type: 3}
       propertyPath: m_Name
       value: Parser
