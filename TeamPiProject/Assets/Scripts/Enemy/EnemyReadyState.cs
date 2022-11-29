@@ -8,18 +8,31 @@ public class EnemyReadyState : EnemyState
 {
 	public override void BeginState(Enemy _enemy)
 	{
+		_enemy._curTarget = null;
+
 	}
 
 	public override void EndState(Enemy _enemy)
 	{
+
 	}
 
 	public override void EnemyUpdate(Enemy _enemy)
 	{
+		if(TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
+        {
+			bool _isTarget = _enemy._isTargetInDistance();
+
+			if (_isTarget)
+				_enemy.ChangeState(new EnemyAttackState());
+			else if (!_isTarget)
+				_enemy.ChangeState(new EnemyTraceState());
+		}
 	}
 
 	public virtual void VisualizeAttackRange(Enemy _enemy)
 	{
 
 	}
+
 }

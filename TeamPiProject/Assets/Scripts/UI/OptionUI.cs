@@ -2,12 +2,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 public class OptionUI : MonoBehaviour
 {
     FullScreenMode _screenMode;
-    public TMP_Dropdown _resolutionDropdown;
+    public Dropdown _resolutionDropdown;
     public Toggle _fullscreenBtn;
     List<Resolution> _resolutions = new List<Resolution>();
     int _resolutionNum;
@@ -30,7 +29,7 @@ public class OptionUI : MonoBehaviour
 
         foreach (Resolution item in _resolutions)
         {
-            TMP_Dropdown.OptionData option = new TMP_Dropdown.OptionData();
+            Dropdown.OptionData option = new Dropdown.OptionData();
             option.text = item.width + "x" + item.height + " " + item.refreshRate + "hz";
             _resolutionDropdown.options.Add(option);
 
@@ -42,6 +41,7 @@ public class OptionUI : MonoBehaviour
 
         _fullscreenBtn.isOn = Screen.fullScreenMode.Equals(FullScreenMode.FullScreenWindow) ? true : false;
     }
+
 
     public void ResolutionChange(int x)
     {
@@ -59,4 +59,5 @@ public class OptionUI : MonoBehaviour
             _resolutions[_resolutionNum].height,
             _screenMode);
     }
+    
 }

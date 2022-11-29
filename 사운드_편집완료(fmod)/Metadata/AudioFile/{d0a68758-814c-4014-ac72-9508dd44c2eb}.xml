@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{d0a68758-814c-4014-ac72-9508dd44c2eb}">
+		<property name="assetPath">
+			<value>효과음/10캐릭터 피격/S01EF_10CharHit_03Wiseman.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.49875283446712015</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2b2e4e0a-7f83-4e30-818a-0e594d9a4b95}</destination>
+		</relationship>
+	</object>
+</objects>

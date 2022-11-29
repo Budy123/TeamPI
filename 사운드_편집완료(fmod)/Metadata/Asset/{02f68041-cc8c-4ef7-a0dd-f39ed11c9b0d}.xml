@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EncodableAsset" id="{02f68041-cc8c-4ef7-a0dd-f39ed11c9b0d}">
+		<property name="assetPath">
+			<value>효과음/12캐릭터 필살기/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{2b2e4e0a-7f83-4e30-818a-0e594d9a4b95}</destination>
+		</relationship>
+	</object>
+</objects>

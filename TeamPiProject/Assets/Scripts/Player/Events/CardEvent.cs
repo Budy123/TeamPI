@@ -25,23 +25,28 @@ public class CardEvent : InteractEvent
 	{
 		interactor.CardRearrangement(); // 카드 재정렬
 		interactor.ResetInteraction();
+		Debug.Log("AP is low");
 	}
 
 	public override void PreEvent(PlayerInteraction interactor)
 	{
-		switch (interactor._curCardData._cardItem._useType)
+		switch (interactor._curCardData._cardItem._methods[0]._tag)
 		{
-			case 0: // 즉발사용
+			case "": // 즉발사용
 
 				break;
-			case 1: // 적선택
-			case 2: // 아군 선택
-			case 3: // 타일 선택
-			case 4: // 맵 전체
+			case "Enemy": // 적선택
+			case "Player": // 아군 선택
+			case "Tile": // 타일 선택
 				PlayerCharacter pc = PlayerManager._Instance._curPlayer;
-				PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
-				PathFinder._Instance.DrawRange(nodes, Color.green, interactor._curCardData._cardItem._distance, interactor._selectedTargets[0].CompareTag("Tile"));
-				pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
+				TagUEvent.Parameter param = interactor._curCardData._cardItem.GetParameter(interactor._curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
+				if(param != null)
+				{
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+					PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, param._data, interactor._selectedTargets[0].CompareTag("Tile"));
+				}
+				
+				//pc.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
 				break;
 		}
 
@@ -58,5 +63,13 @@ public class CardEvent : InteractEvent
 	public override Stack<TagUEvent> GetEventStack(PlayerInteraction interactor)
 	{
 		return new Stack<TagUEvent>(interactor._curCardData._methods);
+	}
+
+	public override bool GetStartCondition(PlayerInteraction interactor)
+	{
+		PlayerCharacter pc = PlayerManager._Instance._curPlayer;
+
+		// 기절 상태가 아니거나, AP가 충분하다면
+		return !pc._isGetStunned && DataController._Instance._CurrentAP >= GetAPCost(interactor);
 	}
 }

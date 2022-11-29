@@ -9,6 +9,8 @@ TagManager:
   - Card
   - Enemy
   - Status
+  - Canvas
+  - DiedCharacter
   layers:
   - Default
   - TransparentFX

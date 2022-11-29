@@ -21,7 +21,11 @@ public class CardManager : SingleTone<CardManager>
     [SerializeField] List<CardInfo> _myCardInHand; //ÇÚµå ¸®½ºÆ®
 
     [SerializeField] List<CardItem> _cardDeck; //µ¦
-    [SerializeField] List<CardInfo> _equipmentDeck; //µ¦¿¡¼­ ÀåºñÄ«µå »Ì¾Æ¿È
+
+    public Sprite _jobCardFrameSprite;
+    public Sprite _equipmentCardFrameSprite;
+
+    public SoundManager.SoundEventDatas _soundEvents;  
 
     CardInfo _selectCard;
 
@@ -29,7 +33,6 @@ public class CardManager : SingleTone<CardManager>
     {
         SuffleCardInDeck();
     }
-
 
     public void DoCard()
     {
@@ -47,11 +50,17 @@ public class CardManager : SingleTone<CardManager>
 
 
         //µ¦¿¡ Ä«µå¸¦ È®·ü¸¸Å­ Ã¤¿ò
-        for (int i = 0; i<_itemSObject.items.Length; i++)
+        for (int i = 0; i<_itemSObject.items.Count; i++)
         {
             CardItem cardItem = _itemSObject.items[i];
-            for (int j = 0; j < cardItem._percentage; j++)
-                _cardDeck.Add(cardItem);
+            for(int j = 0; j< DontDestroyData._Instance._ChosenCaster.Count; j++)
+            {
+                if(DontDestroyData._Instance._ChosenCaster[j]._casterID == cardItem._caster)
+                {
+                    for (int k = 0; k < cardItem._percentage; k++)
+                        _cardDeck.Add(cardItem);
+                }
+            }
         }
 
 
@@ -194,12 +203,12 @@ public class CardManager : SingleTone<CardManager>
     {
         if (isEnlarge)
         {
-            Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, _enLargeHeight, -10f);
+            Vector3 enlargePos = new Vector3(card._originPosRotSc._position.x, card._originPosRotSc._position.y + _enLargeHeight, -10f);
+
             card.MoveTransform(new PosRotSc(enlargePos, Static.QI, Vector3.one * _enLargeSize), true, 0.2f);
         }
         else
             card.MoveTransform(card._originPosRotSc, true, 0.4f);
-
         //card.GetComponent<TMPOrderInLayer>().SetCardMostFront(isEnlarge);
     }
 

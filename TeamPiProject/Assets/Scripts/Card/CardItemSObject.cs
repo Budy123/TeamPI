@@ -6,9 +6,31 @@ using UnityEngine.Events;
 [System.Serializable]
 public class TagUEvent
 {
+    public class Parameter
+    {
+        public enum ParamType { Damage = 1, Distance, Buff, RemainedTurn, Shield, CardCount, Hp, Ap };
+        public ParamType _type;
+        public int _data;
+    }
     public string _tag;
-    public UnityEvent _methods;
+	public List<Parameter> _params;
+    public int _order;
+	public UnityEvent _methods;
 
+    public void InvokeMethods()
+    {
+        _methods.Invoke();
+    }
+
+	//리스트 스택 변환
+	public static Stack<TagUEvent> ListToStack(List<TagUEvent> list)
+	{
+		Stack<TagUEvent> stack = new Stack<TagUEvent>();
+
+		for (int i = 0; i < list.Count; i++)
+			stack.Push(list[i]);
+		return stack;
+	}
 }
 
 [System.Serializable]
@@ -20,14 +42,27 @@ public class CardItem
     public string _name; //이름
     public string _description; //설명
     public Sprite _sprite; //이미지
+    public Sprite _emblemSprite; //이미지
 
+    public bool isEquip;
+
+    public int _grade;
     public int _caster; //시전 직업
     public int _cost; //ap비용
-    public int _distance; //사거리 범위
-    public int _useType; //사거리 타입
 
-    public float _percentage = 1; //뽑힐 확률
+    public float _percentage = 0; //뽑힐 확률
+
+    public TagUEvent.Parameter GetParameter(TagUEvent uEvent, TagUEvent.Parameter.ParamType type)
+    {
+        for (int i = 0; i < uEvent._params.Count; i++)
+        {
+            if (uEvent._params[i]._type == type)
+                return uEvent._params[i];
+        }
+
+        return null;
+    }
 }
 
 [CreateAssetMenu(fileName = "CardItemSObject", menuName = "Scriptable Object/CardItemSObject")]
-public class CardItemSObject : ScriptableObject { public CardItem[] items; }
+public class CardItemSObject : ScriptableObject { public List<CardItem> items; }

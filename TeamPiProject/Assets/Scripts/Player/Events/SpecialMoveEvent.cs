@@ -16,10 +16,14 @@ public class SpecialMoveEvent : InteractEvent
 		// 필살기 데이터 갱신
 		DataController._Instance._CurrentSpecialPoint = 0;
 		GameManager._Instance.specialMoveUI.UpdateUI();
+
+		// 컷씬 연출
+		PlayerManager._Instance._curPlayer._smIndicator.SetUI();
 	}
 	public override void FailEvent(PlayerInteraction interactor)
 	{
 		interactor.ResetInteraction();
+		Debug.Log("Special Point is low");
 	}
 	public override void PreEvent(PlayerInteraction interactor)
 	{
@@ -35,5 +39,10 @@ public class SpecialMoveEvent : InteractEvent
 		PlayerCharacter pc = PlayerManager._Instance._curPlayer;
 		Stack<TagUEvent> stack = pc._statusUI.GetComponent<SpecialMoveData>()._methods;
 		return new Stack<TagUEvent>(stack);
+	}
+
+	public override bool GetStartCondition(PlayerInteraction interactor)
+	{
+		return DataController._Instance._CurrentSpecialPoint >= DataController._Instance._MaxSpecialPoint;
 	}
 }

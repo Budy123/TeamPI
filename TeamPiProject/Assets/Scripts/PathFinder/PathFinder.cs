@@ -12,6 +12,7 @@ public class PathFinder : SingleTone<PathFinder>
     // 타일 레이어
     [SerializeField] private LayerMask _tileLayer;
     [SerializeField] private Vector3 _mapPos;
+    public Vector3 _MapPos { get { return _mapPos; } }
 
     // 맵 크기
     [SerializeField] private int _mapWidth;
@@ -97,6 +98,76 @@ public class PathFinder : SingleTone<PathFinder>
         return nodes;
     }
 
+    public PlayerCharacter WhichInDistance(Vector3 origin, int tileCount)
+    {
+        int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
+        int yCount = tileCount; // // 최대 y타일 수는 yCount * 2 + 1
+        int topLeftX = yCount - xCount; // 범위 내 타일 중, 가장 윗 줄의 가장 왼쪽 타일
+
+        origin += _mapPos; // 맵의 위치에 따른 보정
+
+        int length = yCount * 2 + 1;
+        Node[,] nodes = new Node[length, length];
+
+        for (int y = yCount; y >= -yCount; y--)
+        {
+            int usingY = (y >= 0) ? y : -y;
+            int initX = usingY - tileCount + topLeftX; // x 시작 값 지정용
+            for (int x = initX; x <= -initX; x += 2)
+            {
+                Collider2D[] objs = Physics2D.OverlapCircleAll(new Vector2(origin.x + x, origin.y + y), 0.05f, _tileLayer); // 해당 위치 타일 검사
+                for (int objIndex = 0; objIndex < objs.Length; objIndex++)
+                {
+                    if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
+                    {
+                        Tile tile = objs[objIndex].gameObject.GetComponent<Tile>();
+                        if(tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Character"))
+                        {
+                            PlayerCharacter obj = tile._ObjectOnTile.GetComponent<PlayerCharacter>();
+                            return obj;
+                        }
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
+    public Enemy EnemyInDistance(Vector3 origin, int tileCount)
+    {
+        int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
+        int yCount = tileCount; // // 최대 y타일 수는 yCount * 2 + 1
+        int topLeftX = yCount - xCount; // 범위 내 타일 중, 가장 윗 줄의 가장 왼쪽 타일
+
+        origin += _mapPos; // 맵의 위치에 따른 보정
+
+        int length = yCount * 2 + 1;
+        Node[,] nodes = new Node[length, length];
+
+        for (int y = yCount; y >= -yCount; y--)
+        {
+            int usingY = (y >= 0) ? y : -y;
+            int initX = usingY - tileCount + topLeftX; // x 시작 값 지정용
+            for (int x = initX; x <= -initX; x += 2)
+            {
+                Collider2D[] objs = Physics2D.OverlapCircleAll(new Vector2(origin.x + x, origin.y + y), 0.05f, _tileLayer); // 해당 위치 타일 검사
+                for (int objIndex = 0; objIndex < objs.Length; objIndex++)
+                {
+                    if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
+                    {
+                        Tile tile = objs[objIndex].gameObject.GetComponent<Tile>();
+                        if (tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Enemy"))
+                        {
+                            Enemy obj = tile._ObjectOnTile.GetComponent<Enemy>();
+                            return obj;
+                        }
+                    }
+                }
+            }
+        }
+        return null;
+    }
+
     // 경로 계산
     public void CalculatePath(Node[,] nodes, Pos origin, Pos target, int range)
     {
@@ -121,48 +192,51 @@ public class PathFinder : SingleTone<PathFinder>
         List<Node> closeList = new List<Node>();
         _finalList.Clear();
 
-        Node curNode;
-        while (openList.Count > 0)
+        if (endNode._isPass)
         {
-            // 현재 노드 설정
-            curNode = openList[0];
-            for (int i = 0; i < openList.Count; i++)
-            {
-                // F가 작거나 F가 같고 H가 작으면 통과
-                if (openList[i]._F < curNode._F || openList[i]._F == curNode._F && openList[i]._H < curNode._H)
-                    curNode = openList[i];
-            }
-            openList.Remove(curNode);
-            closeList.Add(curNode);
+			Node curNode;
+			while (openList.Count > 0)
+			{
+				// 현재 노드 설정
+				curNode = openList[0];
+				for (int i = 0; i < openList.Count; i++)
+				{
+					// F가 작거나 F가 같고 H가 작으면 통과
+					if (openList[i]._F < curNode._F || openList[i]._F == curNode._F && openList[i]._H < curNode._H)
+						curNode = openList[i];
+				}
+				openList.Remove(curNode);
+				closeList.Add(curNode);
 
-            // 목표 노드에 도달했다면
-            if (curNode == endNode)
-            {
-                Node node = endNode;
-                while (node != startNode) // 경로 노드를 역순으로 Add
-                {
-                    _finalList.Add(node);
-                    node = node._parentNode;
-                }
-                _finalList.Add(startNode);
-                _finalList.Reverse(); // 반전하여 startNode~endNode의 경로를 생성
+				// 목표 노드에 도달했다면
+				if (curNode == endNode)
+				{
+					Node node = endNode;
+					while (node != startNode) // 경로 노드를 역순으로 Add
+					{
+						_finalList.Add(node);
+						node = node._parentNode;
+					}
+					_finalList.Add(startNode);
+					_finalList.Reverse(); // 반전하여 startNode~endNode의 경로를 생성
 
-                return;
-            }
+					return;
+				}
 
-            Pos rightUp = new Pos(curNode._pos._x + 1, curNode._pos._y + 1);    // ↗
-            Pos right = new Pos(curNode._pos._x + 2, curNode._pos._y);          // →
-            Pos rightDown = new Pos(curNode._pos._x + 1, curNode._pos._y - 1);  // ↘
-            Pos leftUp = new Pos(curNode._pos._x - 1, curNode._pos._y + 1);     // ↖
-            Pos left = new Pos(curNode._pos._x - 2, curNode._pos._y);           // ←
-            Pos leftDown = new Pos(curNode._pos._x - 1, curNode._pos._y - 1);   // ↙
-            AddOpenList(curNode, origin, endNode, rightUp, nodes, closeList, openList, tileCount);     // ↗
-            AddOpenList(curNode, origin, endNode, right, nodes, closeList, openList, tileCount);       // →
-            AddOpenList(curNode, origin, endNode, rightDown, nodes, closeList, openList, tileCount);   // ↘
-            AddOpenList(curNode, origin, endNode, leftDown, nodes, closeList, openList, tileCount);    // ↙
-            AddOpenList(curNode, origin, endNode, left, nodes, closeList, openList, tileCount);        // ←
-            AddOpenList(curNode, origin, endNode, leftUp, nodes, closeList, openList, tileCount);      // ↖
-        }
+				Pos rightUp = new Pos(curNode._pos._x + 1, curNode._pos._y + 1);    // ↗
+				Pos right = new Pos(curNode._pos._x + 2, curNode._pos._y);          // →
+				Pos rightDown = new Pos(curNode._pos._x + 1, curNode._pos._y - 1);  // ↘
+				Pos leftUp = new Pos(curNode._pos._x - 1, curNode._pos._y + 1);     // ↖
+				Pos left = new Pos(curNode._pos._x - 2, curNode._pos._y);           // ←
+				Pos leftDown = new Pos(curNode._pos._x - 1, curNode._pos._y - 1);   // ↙
+				AddOpenList(curNode, origin, endNode, rightUp, nodes, closeList, openList, tileCount);     // ↗
+				AddOpenList(curNode, origin, endNode, right, nodes, closeList, openList, tileCount);       // →
+				AddOpenList(curNode, origin, endNode, rightDown, nodes, closeList, openList, tileCount);   // ↘
+				AddOpenList(curNode, origin, endNode, leftDown, nodes, closeList, openList, tileCount);    // ↙
+				AddOpenList(curNode, origin, endNode, left, nodes, closeList, openList, tileCount);        // ←
+				AddOpenList(curNode, origin, endNode, leftUp, nodes, closeList, openList, tileCount);      // ↖
+			}
+		}
     }
 
     private void AddOpenList(Node curNode, Pos origin, Node targetNode, Pos pos, Node[,] nodes, List<Node> close, List<Node> open, int tileCount)
@@ -233,6 +307,7 @@ public class PathFinder : SingleTone<PathFinder>
     {
         List<Node> result = new List<Node>();
         int origin = (int)(nodes.GetLength(0) * 0.5f);
+
         for (int i = 0; i < nodes.GetLength(0); i++)
         {
             for (int j = 0; j < nodes.GetLength(1); j++)
@@ -240,7 +315,7 @@ public class PathFinder : SingleTone<PathFinder>
                 if (nodes[i, j] != null && (nodes[i, j]._isPass || !usePass) && nodes[i,j]._tile._tileIsActive)
                 {
                     CalculatePath(nodes, nodes[origin, origin]._pos, nodes[i, j]._pos, _maxRoadLenght);
-                    if (_finalList.Count - 1 <= range)
+                    if (_finalList.Count - 1 <= range && _finalList.Count > 0)
                         result.Add(nodes[i, j]);
                 }
             }
@@ -254,30 +329,33 @@ public class PathFinder : SingleTone<PathFinder>
     {
         for (int i = 0; i < _tiles.Length; i++)
         {
-            _tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+            //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+            _tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
         }
     }
 
-    // 해당하는 범위 내의 타일을 지정한 색으로 변경
-    public void DrawRange(Node[,] nodes, Color drawColor, int range, bool usePass)
+    // 해당하는 범위 내의 타일을 지정한 스프라이트로 변경
+    public void DrawRange(Node[,] nodes, Sprite drawSprite, int range, bool usePass)
     {
         DrawTileDeafult();
 
         for (int i = 0; i < _tiles.Length; i++)
         {
-            _tiles[i].ChangeColor(_tiles[i]._DefaultColor);
-        }
+            //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
+            _tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
+		}
 
         List<Node> activeNodes = GetMovableRangeBasePathFinding(nodes, range, usePass);
 
         for (int i = 0; i < activeNodes.Count; i++)
         {
-            activeNodes[i]._tile.ChangeColor(drawColor);
-        }
+			//activeNodes[i]._tile.ChangeColor(drawColor);
+			activeNodes[i]._tile.ChangeSprite(drawSprite);
+		}
     }
 
     // 이동 가능한 타일을 구하고, 그 후 Draw
-    public void ProcMovableRange(int range, Color drawColor, bool usePass)
+    public void ProcMovableRange(int range, Sprite drawSprite, bool usePass)
     {
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
         RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 20, _tileLayer);
@@ -285,7 +363,7 @@ public class PathFinder : SingleTone<PathFinder>
         if (hit.collider != null)
         {
             Node[,] nodes = CalculateMovableRange(hit.transform.position, _maxRoadLenght);
-            DrawRange(nodes, drawColor, range, usePass);
+            DrawRange(nodes, drawSprite, range, usePass);
         }
     }
 

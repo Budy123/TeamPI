@@ -5,6 +5,7 @@ using UnityEngine.UI;
 
 public class Enemy : Character
 {
+
     [Header("UI Option")]
     [SerializeField] public StatusUI _statusUI;
     [SerializeField] private Vector3 _uiPos;
@@ -16,15 +17,18 @@ public class Enemy : Character
     private EnemyState _currentState;
 
     // Status
-    enum AttackType { SINGLE, RANGE};
+    enum AttackType { SINGLE, RANGE };
 
     [Header("Status(Enemy Only)")]
     [Tooltip("Original Damage를 기준으로 +- 몇만큼 범위로 삼을지 결정하는 변수")]
     [SerializeField] private float _damageRange = 10f;
     [SerializeField] private int _distance = 1;
     [SerializeField] private int _moveCount = 1;
+    public int _MoveCount { get { return _moveCount; } }
     [SerializeField] private int _attackRange = 1;
     [SerializeField] private AttackType _attackType = AttackType.SINGLE;
+
+    public PlayerCharacter _curTarget = null;
 
     public void ChangeState(EnemyState nextState)
 	{
@@ -33,11 +37,32 @@ public class Enemy : Character
         _currentState.BeginState(this);
 	}
 
+    private void Start()
+    {
+        _currentState = _readyState;
+        _currentState.BeginState(this);
+    }
+
     protected override void Update()
     {
         base.Update();
         _currentState.EnemyUpdate(this);
         _statusUI.UpdateEnemyUI(this);
         _statusUI.transform.position = Camera.main.WorldToScreenPoint(transform.position + _uiPos);
+    }
+
+
+    public bool _isTargetInDistance()
+    {
+        PlayerCharacter obj = null;
+        obj = PathFinder._Instance.WhichInDistance(this.transform.position, _distance);
+        _curTarget = obj;
+
+        if (obj!=null)
+        {
+            return true;
+        }
+        else
+            return false;
     }
 }

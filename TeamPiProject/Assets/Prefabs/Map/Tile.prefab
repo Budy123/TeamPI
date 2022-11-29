@@ -73,8 +73,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: e32f6b1dd8f097944813f360af6eae88, type: 3}
-  m_Color: {r: 0.17254902, g: 0.17163582, b: 0.17163582, a: 0.6627451}
+  m_Sprite: {fileID: 21300000, guid: 7cbc35c241111614c960ae4318377b51, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 1
@@ -97,7 +97,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _defaultColor: {r: 0.17254902, g: 0.17254902, b: 0.17254902, a: 0.6666667}
-  _defaultSprite: {fileID: 21300000, guid: 987f4c92d172ce34592eefd692c9f5f1, type: 3}
+  _defaultSprite: {fileID: 21300000, guid: 9a34a5d1c97fa55478bdf7655b3f9c2f, type: 3}
   _objectOnTile: {fileID: 0}
   _tileIsActive: 0
   _size: {x: 1.38, y: 1.08}
@@ -118,7 +118,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 5, y: 4}
+    oldSize: {x: 4.9, y: 3.65}
     newSize: {x: 1.38, y: 1.08}
     adaptiveTilingThreshold: 0.5
     drawMode: 1
