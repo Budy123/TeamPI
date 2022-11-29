@@ -11,20 +11,12 @@ public class Enemy_Spirit : Enemy
 
     protected override void Start()
     {
-        base.Start();
-        this.RegistTargetForMoving(_CurTile);
-        _Distance = 2;
-
-        _currentState = _readyState;
-        _traceState.VisualizeAttackRange();
+		_Distance = 2;
+		base.Start();
     }
 
     protected override void Update()
     {
         base.Update();
-        _currentState.EnemyUpdate(this);
-
-        _statusUI.UpdateEnemyUI(this);
-        _statusUI.transform.position = Camera.main.WorldToScreenPoint(transform.position + _uiPos);
     }
 }
