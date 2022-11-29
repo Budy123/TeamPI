@@ -4966,7 +4966,7 @@ MonoBehaviour:
           m_Calls:
           - m_Target: {fileID: 1250147693}
             m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
-            m_MethodName: ArrowRain
+            m_MethodName: Immortal
             m_Mode: 1
             m_Arguments:
               m_ObjectArgument: {fileID: 0}
@@ -5015,26 +5015,111 @@ MonoBehaviour:
   - _casterId: 3
     _methods:
     - _tag: 
-      _order: 0
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls: []
-  - _casterId: 4
-    _methods: []
+          m_Calls:
+          - m_Target: {fileID: 4375358}
+            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
+            m_MethodName: InvokeDirecting
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 3
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1250147693}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: ShoutOfCourage
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
   - _casterId: 5
     _methods:
     - _tag: 
-      _order: 0
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls: []
+          m_Calls:
+          - m_Target: {fileID: 4375358}
+            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
+            m_MethodName: InvokeDirecting
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 5
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1250147693}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: ReviveAll
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
   - _casterId: 6
     _methods:
     - _tag: 
-      _order: 0
+      _order: 1
       _methods:
         m_PersistentCalls:
-          m_Calls: []
+          m_Calls:
+          - m_Target: {fileID: 4375358}
+            m_TargetAssemblyTypeName: SpecialMoveDirecting, Assembly-CSharp
+            m_MethodName: InvokeDirecting
+            m_Mode: 3
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 6
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
+    - _tag: 
+      _order: 2
+      _methods:
+        m_PersistentCalls:
+          m_Calls:
+          - m_Target: {fileID: 1250147693}
+            m_TargetAssemblyTypeName: SpecialMoveMethods, Assembly-CSharp
+            m_MethodName: Awakeness
+            m_Mode: 1
+            m_Arguments:
+              m_ObjectArgument: {fileID: 0}
+              m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+              m_IntArgument: 0
+              m_FloatArgument: 0
+              m_StringArgument: 
+              m_BoolArgument: 0
+            m_CallState: 2
 --- !u!114 &1258726172 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 854425216262575480, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
