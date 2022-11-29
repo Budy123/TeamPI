@@ -28,4 +28,23 @@ public class SoundManager : SingleTone<SoundManager>
 			return null;
 		}
 	}
+
+	[System.Serializable]
+	public class SoundEventEmitter
+	{
+		public StudioEventEmitter _emitter;
+		public SoundEventData _curEvent;
+
+		public void Play(SoundEventData data)
+		{
+			_emitter.EventReference = data._soundEvent;
+			_emitter.Play();
+		}
+
+		public void Play()
+		{
+			_emitter.EventReference = _curEvent._soundEvent;
+			_emitter.Play();
+		}
+	}
 }

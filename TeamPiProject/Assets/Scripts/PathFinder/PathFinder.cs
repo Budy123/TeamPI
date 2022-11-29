@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class PathFinder : SingleTone<PathFinder>
@@ -19,9 +20,10 @@ public class PathFinder : SingleTone<PathFinder>
     [SerializeField] private int _mapHeight;
 
     // 노드 데이터
-    [SerializeField] private List<Node> _finalList;
+    public List<Node> _finalList;
     private Node[,] _mapNodes;
     public readonly int _maxRoadLenght = 8; // 최대 이동 가능 거리
+    private List<Node> _fixedNodes = new List<Node>();
 
     // 디버그
     [SerializeField] private GameObject _start;
@@ -121,7 +123,7 @@ public class PathFinder : SingleTone<PathFinder>
                     if (objs[objIndex].gameObject.layer == LayerMask.NameToLayer("Interactable") && objs[objIndex].gameObject.CompareTag("Tile")) // 타일이 있는가
                     {
                         Tile tile = objs[objIndex].gameObject.GetComponent<Tile>();
-                        if(tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Character"))
+                        if(tile._ObjectOnTile != null && tile._ObjectOnTile.CompareTag("Player"))
                         {
                             PlayerCharacter obj = tile._ObjectOnTile.GetComponent<PlayerCharacter>();
                             return obj;
@@ -169,7 +171,7 @@ public class PathFinder : SingleTone<PathFinder>
     }
 
     // 경로 계산
-    public void CalculatePath(Node[,] nodes, Pos origin, Pos target, int range)
+    public void CalculatePath(Node[,] nodes, Pos origin, Pos target, int range, bool ignoreObstacle = false)
     {
         int tileCount = range;
         int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
@@ -192,7 +194,7 @@ public class PathFinder : SingleTone<PathFinder>
         List<Node> closeList = new List<Node>();
         _finalList.Clear();
 
-        if (endNode._isPass)
+        if (endNode._isPass || ignoreObstacle)
         {
 			Node curNode;
 			while (openList.Count > 0)
@@ -229,17 +231,17 @@ public class PathFinder : SingleTone<PathFinder>
 				Pos leftUp = new Pos(curNode._pos._x - 1, curNode._pos._y + 1);     // ↖
 				Pos left = new Pos(curNode._pos._x - 2, curNode._pos._y);           // ←
 				Pos leftDown = new Pos(curNode._pos._x - 1, curNode._pos._y - 1);   // ↙
-				AddOpenList(curNode, origin, endNode, rightUp, nodes, closeList, openList, tileCount);     // ↗
-				AddOpenList(curNode, origin, endNode, right, nodes, closeList, openList, tileCount);       // →
-				AddOpenList(curNode, origin, endNode, rightDown, nodes, closeList, openList, tileCount);   // ↘
-				AddOpenList(curNode, origin, endNode, leftDown, nodes, closeList, openList, tileCount);    // ↙
-				AddOpenList(curNode, origin, endNode, left, nodes, closeList, openList, tileCount);        // ←
-				AddOpenList(curNode, origin, endNode, leftUp, nodes, closeList, openList, tileCount);      // ↖
+				AddOpenList(curNode, origin, endNode, rightUp, nodes, closeList, openList, tileCount, ignoreObstacle);     // ↗
+				AddOpenList(curNode, origin, endNode, right, nodes, closeList, openList, tileCount, ignoreObstacle);       // →
+				AddOpenList(curNode, origin, endNode, rightDown, nodes, closeList, openList, tileCount, ignoreObstacle);   // ↘
+				AddOpenList(curNode, origin, endNode, leftDown, nodes, closeList, openList, tileCount, ignoreObstacle);    // ↙
+				AddOpenList(curNode, origin, endNode, left, nodes, closeList, openList, tileCount, ignoreObstacle);        // ←
+				AddOpenList(curNode, origin, endNode, leftUp, nodes, closeList, openList, tileCount, ignoreObstacle);      // ↖
 			}
 		}
     }
 
-    private void AddOpenList(Node curNode, Pos origin, Node targetNode, Pos pos, Node[,] nodes, List<Node> close, List<Node> open, int tileCount)
+    private void AddOpenList(Node curNode, Pos origin, Node targetNode, Pos pos, Node[,] nodes, List<Node> close, List<Node> open, int tileCount, bool ignoreObstacle)
     {
         int xCount = 2 * tileCount; // 최대 x타일 수는 xCount * 2 + 1
         int yCount = tileCount;
@@ -251,7 +253,7 @@ public class PathFinder : SingleTone<PathFinder>
 
         if (nodes[calX, calY] == null                                                   // 존재하지 않거나
             || IsOutOfRange(_mapWidth, _mapHeight, origin + pos, worldOrigin)           // 맵 바깥이거나
-            || (!nodes[calX, calY]._isPass || !nodes[calX,calY]._tile._tileIsActive)    // 지나갈 수 없는 타일이거나
+            ||(!ignoreObstacle && (!nodes[calX, calY]._isPass || !nodes[calX,calY]._tile._tileIsActive))    // 지나갈 수 없는 타일이거나
             || close.Contains(nodes[calX, calY]))                                       // 닫힌 리스트에 들어간 노드라면
             return;
 
@@ -314,7 +316,7 @@ public class PathFinder : SingleTone<PathFinder>
             {
                 if (nodes[i, j] != null && (nodes[i, j]._isPass || !usePass) && nodes[i,j]._tile._tileIsActive)
                 {
-                    CalculatePath(nodes, nodes[origin, origin]._pos, nodes[i, j]._pos, _maxRoadLenght);
+                    CalculatePath(nodes, nodes[origin, origin]._pos, nodes[i, j]._pos, _maxRoadLenght, !usePass);
                     if (_finalList.Count - 1 <= range && _finalList.Count > 0)
                         result.Add(nodes[i, j]);
                 }
@@ -330,32 +332,47 @@ public class PathFinder : SingleTone<PathFinder>
         for (int i = 0; i < _tiles.Length; i++)
         {
             //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
-            _tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
-        }
+            bool isNotExist = true;
+            for(int fi = 0; fi < _fixedNodes.Count; fi++)
+            {
+				if (_fixedNodes[fi]._tile == _tiles[i])
+                {
+                    isNotExist = false;
+                    break;
+                }
+			}
+            if(isNotExist) // 고정된 노드가 아니라면
+				_tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
+		}
     }
 
     // 해당하는 범위 내의 타일을 지정한 스프라이트로 변경
-    public void DrawRange(Node[,] nodes, Sprite drawSprite, int range, bool usePass)
+    public void DrawRange(Node[,] nodes, Sprite drawSprite, int range, bool usePass, List<string> nonDrawObjTag, bool fixNodes = false)
     {
         DrawTileDeafult();
 
-        for (int i = 0; i < _tiles.Length; i++)
+/*        for (int i = 0; i < _tiles.Length; i++)
         {
             //_tiles[i].ChangeColor(_tiles[i]._DefaultColor);
             _tiles[i].ChangeSprite(_tiles[i]._DefaultSprite);
-		}
+		}*/
 
         List<Node> activeNodes = GetMovableRangeBasePathFinding(nodes, range, usePass);
 
         for (int i = 0; i < activeNodes.Count; i++)
         {
-			//activeNodes[i]._tile.ChangeColor(drawColor);
-			activeNodes[i]._tile.ChangeSprite(drawSprite);
+            if (nonDrawObjTag == null || activeNodes[i]._tile._ObjectOnTile == null || !nonDrawObjTag.Contains(activeNodes[i]._tile._ObjectOnTile.tag))
+            {
+				//activeNodes[i]._tile.ChangeColor(drawColor);
+				activeNodes[i]._tile.ChangeSprite(drawSprite);
+				if (fixNodes)
+					_fixedNodes.Add(activeNodes[i]);
+			}
 		}
     }
 
     // 이동 가능한 타일을 구하고, 그 후 Draw
-    public void ProcMovableRange(int range, Sprite drawSprite, bool usePass)
+    public void ProcMovableRange(int range, Sprite drawSprite, bool usePass, List<string> nonDrawObjTag)
     {
         Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
         RaycastHit2D hit = Physics2D.GetRayIntersection(ray, 20, _tileLayer);
@@ -363,9 +380,24 @@ public class PathFinder : SingleTone<PathFinder>
         if (hit.collider != null)
         {
             Node[,] nodes = CalculateMovableRange(hit.transform.position, _maxRoadLenght);
-            DrawRange(nodes, drawSprite, range, usePass);
+            DrawRange(nodes, drawSprite, range, usePass, nonDrawObjTag);
         }
     }
+
+    private void FixNodes(List<Node> nodes)
+    {
+        for(int i = 0; i < nodes.Count; i++)
+        {
+            if (!_fixedNodes.Contains(nodes[i]))
+                _fixedNodes.Add(nodes[i]);
+		}
+    }
+
+    public void ClearFixedNodes()
+    {
+        _fixedNodes.Clear();
+		DrawTileDeafult();
+	}
 
     private void Update()
     {

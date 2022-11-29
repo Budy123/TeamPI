@@ -45,8 +45,8 @@ public class DungeonUI : MonoBehaviour
         Set_CardList();
         if (DontDestroyData._Instance._CurStage == 0)
         {
-            Invoke("SetMark", 1.5f);
-            //Invoke("NextScene", 4f);
+            Invoke("SetMark", 1f);
+            Invoke("NextScene", 3f);
         }
 
     }
@@ -71,7 +71,7 @@ public class DungeonUI : MonoBehaviour
 
     private void NextScene()
     {
-        SceneManager.LoadScene(_stageString[0]);
+        SceneManager.LoadScene(_stageString[DontDestroyData._Instance._CurStage]);
     }
 
     #endregion

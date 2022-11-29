@@ -49,7 +49,8 @@ public class Character : MonoBehaviour
     [SerializeField] private float _moveSpeed = 10f;
     private bool _isMoving;
     private GameObject _target;
-    private Tile _curTile;
+    [SerializeField]private Tile _curTile;
+    public Tile _CurTile { get { return _curTile; } set { _curTile = value; } }
 
     // 개체 정보
     [Header("Character Status")]

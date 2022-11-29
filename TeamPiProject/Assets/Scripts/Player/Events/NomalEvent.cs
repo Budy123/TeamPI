@@ -29,6 +29,20 @@ public class NomalEvent : InteractEvent
 
 	public override bool GetStartCondition(PlayerInteraction interactor)
 	{
-		throw new System.NotImplementedException();
+		return true;
+	}
+
+	public override bool GetPopCondition(PlayerInteraction interactor)
+	{
+		return true;
+	}
+
+	public override void PopFailedEvent(PlayerInteraction interactor)
+	{
+
+	}
+
+	public override void PopSuccessEvnet(PlayerInteraction interactor)
+	{
 	}
 }

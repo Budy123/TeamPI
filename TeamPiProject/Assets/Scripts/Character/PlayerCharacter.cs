@@ -74,11 +74,6 @@ public class PlayerCharacter : Character
 
 	[Header("Passive Option")]
     [SerializeField] private bool _canShamanSave = true;
-	
-	[Header("State Option")]
-	[SerializeField] Sprite _tombSprite;
-	[SerializeField] MeshRenderer _spineRenderer;
-	[SerializeField] SpriteRenderer _tombRenderer;
 
     public int _casterID;
 
@@ -94,8 +89,8 @@ public class PlayerCharacter : Character
     protected override void Update() 
     {
         base.Update();
-		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
-			ActivePassive(_casterID);
+		/*if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
+			ActivePassive(_casterID);*/
 
 	}
 
@@ -129,21 +124,7 @@ public class PlayerCharacter : Character
         _statusUI.UpdateUI(this);
     }
 
-	public override void ReviveProc(int revivalHP, bool isFullHP = false)
-	{
-		base.ReviveProc(revivalHP, isFullHP);
-		_tombRenderer.enabled = false;
-		_spineRenderer.enabled = true;
-		PlayerManager._Instance._diedPlayerCount--;
-	}
 
-	public override void DeathProc()
-	{
-		base.DeathProc();
-		_tombRenderer.enabled = true;
-		_spineRenderer.enabled = false;
-		PlayerManager._Instance._diedPlayerCount++;
-	}
 
 	#region BuffSystem
 
@@ -216,12 +197,11 @@ public class PlayerCharacter : Character
 
 	private void ArcherPassive()
 	{
-		//플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
+        //플레이어 턴시작시 랜덤 적 하나에게 디버프: 약점1 부여함
 
-		Enemy obj = null;
-		obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
-		BuffManager._Instance.ActiveBuff(0, 1, obj);
-	}
+        Enemy obj = PathFinder._Instance.EnemyInDistance(this.transform.position, PathFinder._Instance._maxRoadLenght);
+        BuffManager._Instance.ActiveBuff(0, 1, obj);
+    }
 
 	private void KnightPassive(float value)
 	{
@@ -248,7 +228,6 @@ public class PlayerCharacter : Character
 
 	private void WisemanPassive()
 	{
-		//스테이지 진입 시 장비 카드 세장 중 한 장을 골라서 부여.
 		if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)
 		{
 			PlayerCharacter obj = null;

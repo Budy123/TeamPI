@@ -35,6 +35,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
     private InteractEvent _currentEvent;
     private Stack<TagUEvent> _currentStack;
     public int _curCaster;
+    public bool _isTileSelect;
 
     // 임시
     public void OnClickReset()
@@ -241,7 +242,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         InteractEvent iEvent = _currentEvent;
         bool isConsume = true;
 
-        if (curEvent._tag == hitTag || curEvent._tag == "") // 이벤트가 발동해야 할 타이밍이라면
+        if (curEvent._tag == hitTag || curEvent._tag == "" || (curEvent._tag == "Character" && (hitTag == "Enemy" || hitTag == "Player"))) // 이벤트가 발동해야 할 타이밍이라면
         {
 			isConsume = DataController._Instance.CheckComsumeAP(iEvent.GetAPCost(this));
             if (isConsume) // ap 검사
@@ -252,17 +253,26 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
                     return false;
                 }
 
-                curEvent.InvokeMethods(); // 이벤트 실행
-                stack.Pop();
-
-                if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+                if (iEvent.GetPopCondition(this))
                 {
-                    isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
-                    if (!isConsume) Debug.LogWarning("AP가 존재한다 했으나, 소비되지 않음");
-                    _currentEvent = null;
-                    iEvent.SuccessEvent(this);
+					curEvent.InvokeMethods(); // 이벤트 실행
+					stack.Pop();
+                    iEvent.PopSuccessEvnet(this);
+
+					if (stack.Count <= 0) // 스택의 이벤트가 모두 실행됐다면
+					{
+						isConsume = DataController._Instance.ComsumeAP(iEvent.GetAPCost(this));
+						if (!isConsume) Debug.LogWarning("AP가 존재한다 했으나, 소비되지 않음");
+						_currentEvent = null;
+						iEvent.SuccessEvent(this);
+					}
+					return true;
+				}
+                else
+                {
+                    iEvent.PopFailedEvent(this);
+                    return false;
                 }
-                return true;
             }
 		}
 
@@ -327,6 +337,26 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
             case "Status":
                 _hoverObj.GetComponent<SpecialMoveData>().SetPanel(true);
                 break;
+
+            case "Tile":
+                if (_curCardData != null && _isTileSelect)
+                {
+					TagUEvent.Parameter param = _curCardData._cardItem.GetParameter(_curCardData._cardItem._methods[0], TagUEvent.Parameter.ParamType.Distance);
+					int caster = _curCardData._cardItem._caster;
+					PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
+                    int x = (int)Mathf.Round(_hoverObj.transform.position.x - pc.transform.position.x);
+                    int y = (int)Mathf.Round(_hoverObj.transform.position.y - pc.transform.position.y);
+                    PathFinder.Pos objPos = new PathFinder.Pos(x, y);
+					PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(pc.transform.position, PathFinder._Instance._maxRoadLenght);
+                    PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0, 0), objPos, PathFinder._Instance._maxRoadLenght, true);
+
+                    if (PathFinder._Instance._finalList.Count-1 > 0 && PathFinder._Instance._finalList.Count-1 <= param._data)
+                    {
+						PathFinder.Node[,] tileNodes = PathFinder._Instance.CalculateMovableRange(_hoverObj.transform.position, PathFinder._Instance._maxRoadLenght);
+						PathFinder._Instance.DrawRange(tileNodes, DataController._Instance._playerRangeTile, param._data, _selectedTargets[0].CompareTag("Tile"), null);
+					}
+				}
+                break;
         }
     }
 
@@ -388,7 +418,7 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if(_selectedTargets.Count == 1)
         {
             PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_selectedTargets[0].transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true);
+            PathFinder._Instance.DrawRange(nodes, DataController._Instance._playerRangeTile, moveCount, true, null);
             _curSelectedCharacter = _selectedTargets[0].GetComponent<PlayerCharacter>();
             _curSelectedCharacter.GetComponent<SkeletonRendererCustomMaterials>().enabled = true;
         }
@@ -473,11 +503,13 @@ public class PlayerInteraction : SingleTone<PlayerInteraction>
         if (_currentEvent == null) // 해당 태그가 존재하지 않는다면
             _currentEvent = FindEventByTag("Normal"); // 기본(Normal) 태그를 찾아옴
 
-        if (_currentEvent.GetStartCondition(this))
-        {
-			_currentEvent.Initialize(this);
 
-			PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
+		_currentEvent.Initialize(this);
+		PlayerCharacter pc = PlayerManager._Instance.GetPlayer(_curCaster);
+		PlayerManager._Instance.SetPlayer(pc);
+
+		if (_currentEvent.GetStartCondition(this))
+        {
 			// 캐스터가 0인 경우 GetPlayer에서 얻어지지 않으므로 해당 경우를 포함
 			if (_curCaster == 0 || pc != null) // 캐스터가 존재하는 경우
 			{

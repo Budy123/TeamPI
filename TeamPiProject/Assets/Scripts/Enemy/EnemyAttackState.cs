@@ -6,7 +6,9 @@ public class EnemyAttackState : EnemyState
 {
 	public override void BeginState(Enemy _enemy)
 	{
-
+		EnemyAttack(_enemy);
+		_enemy.ChangeState(new EnemyReadyState(), _enemy);
+		TurnManager._Instance.SetPlayerTurn();
 	}
 
 	public override void EndState(Enemy _enemy)
@@ -17,9 +19,7 @@ public class EnemyAttackState : EnemyState
 	{
 		if(TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
         {
-			EnemyAttack(_enemy);
-			_enemy.ChangeState(new EnemyReadyState());
-			TurnManager._Instance.SetPlayerTurn();
+
 		}
 	}
 

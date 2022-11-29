@@ -16,6 +16,7 @@ public class TagUEvent
 	public List<Parameter> _params;
     public int _order;
 	public UnityEvent _methods;
+    public bool _traceCursor;
 
     public void InvokeMethods()
     {

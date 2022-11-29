@@ -11,14 +11,14 @@ public class TurnManager : SingleTone<TurnManager>
 {
     public Condition _curTurn;
 
-    [SerializeField] private int _round = 0;
+    [SerializeField] private int _round = 1;
     public int _Round => _round;
 
 
     public void Start()
     {
-        _curTurn = Condition.PRE_TURN;
-        _round = 0;
+        _curTurn = Condition.PLAYER_TURN;
+        _round = 1;
     }
 
     public void SetPlayerTurn()

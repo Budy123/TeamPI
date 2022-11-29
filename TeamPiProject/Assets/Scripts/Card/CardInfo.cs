@@ -5,7 +5,7 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 using DG.Tweening;
-using UnityEditor.ShaderGraph;
+//using UnityEditor.ShaderGraph;
 
 public class CardInfo : MonoBehaviour
 {

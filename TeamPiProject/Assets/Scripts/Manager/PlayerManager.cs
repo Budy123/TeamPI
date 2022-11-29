@@ -14,7 +14,8 @@ public class PlayerManager : SingleTone<PlayerManager>
     public PlayerCharacter _curPlayer;
     public Transform _CharacterParent;
     public SpecialMoveMethods smMethods;
-    public int _diedPlayerCount;
+    private int _diedPlayerCount;
+    public int _DiedPlayerCount { get { return _diedPlayerCount; } set { _diedPlayerCount = value; CheckPlayerState(); } }
 
 	[Header("UI")]
 	public Image _smPanel;
@@ -23,6 +24,7 @@ public class PlayerManager : SingleTone<PlayerManager>
     public RectTransform _emblemRect;
     public Image _ilust;
     public RectTransform _ilustRect;
+    public GameObject _gameoverPanel;
 
 	private void Start()
 	{
@@ -41,6 +43,7 @@ public class PlayerManager : SingleTone<PlayerManager>
 
         _diedPlayerCount = 0;
 		_smPanel.gameObject.SetActive(false);
+        _gameoverPanel.SetActive(false);
     }
 
     public void AddPlayer(PlayerCharacter pc)
@@ -80,5 +83,11 @@ public class PlayerManager : SingleTone<PlayerManager>
         {
             Debug.Log("PC is Not Exist In List");
         }
+    }
+
+    public void CheckPlayerState()
+    {
+        if (_diedPlayerCount >= _players.Count)
+            _gameoverPanel.SetActive(true);
     }
 }

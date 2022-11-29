@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DataController : SingleTone<DataController>
 {
@@ -43,6 +44,8 @@ public class DataController : SingleTone<DataController>
     public Sprite _enemyRangeTile;
     public Sprite _playerRangeTile;
     public Sprite _defaultTile;
+
+    public SoundManager.SoundEventEmitter _smEmitter;
 
 	// AP 사용 함수
 	public bool ComsumeAP(int ap = 1)

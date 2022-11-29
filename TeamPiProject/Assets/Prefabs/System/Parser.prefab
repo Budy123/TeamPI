@@ -59,6 +59,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _methods:
   - _actionNumber: 1
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
@@ -76,6 +77,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 2
+    _traceMouseCursor: 0
     _tag: Tile
     _event:
       m_PersistentCalls:
@@ -93,74 +95,79 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 3
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffTargetToEnemy
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 4
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffAreaToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 5
+    _traceMouseCursor: 1
     _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: DamageForRange
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 6
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: RemoveHand
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 7
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -178,6 +185,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 8
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -195,6 +203,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 9
+    _traceMouseCursor: 0
     _tag: Player
     _event:
       m_PersistentCalls:
@@ -212,6 +221,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 10
+    _traceMouseCursor: 0
     _tag: Player
     _event:
       m_PersistentCalls:
@@ -229,23 +239,25 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 11
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffAreaToEnemy
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 12
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -263,14 +275,15 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 13
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
           m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
-          m_MethodName: 
-          m_Mode: 1
+          m_MethodName: Rob
+          m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -280,6 +293,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 14
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
@@ -297,6 +311,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 15
+    _traceMouseCursor: 0
     _tag: Player
     _event:
       m_PersistentCalls:
@@ -314,57 +329,61 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 16
+    _traceMouseCursor: 1
     _tag: Tile
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: HealAreaToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 17
+    _traceMouseCursor: 0
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: DeactiveBuffTargetToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 18
+    _traceMouseCursor: 0
     _tag: Player
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: BuffTargetToPlayer
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 19
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
@@ -382,23 +401,25 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 20
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: AddBuff
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 21
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -416,6 +437,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 22
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -433,6 +455,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 101
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
@@ -450,6 +473,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 102
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
@@ -467,6 +491,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 103
+    _traceMouseCursor: 0
     _tag: Enemy
     _event:
       m_PersistentCalls:
@@ -484,6 +509,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 104
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -501,6 +527,7 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 105
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
@@ -518,40 +545,43 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 106
-    _tag: Enemy,Player
+    _traceMouseCursor: 0
+    _tag: Character
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: ShareLife
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 107
+    _traceMouseCursor: 0
     _tag: 
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: EchoOfDeath
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 108
+    _traceMouseCursor: 0
     _tag: Player
     _event:
       m_PersistentCalls:
@@ -569,21 +599,64 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _actionNumber: 109
+    _traceMouseCursor: 1
     _tag: Enemy
     _event:
       m_PersistentCalls:
         m_Calls:
         - m_Target: {fileID: 4775127489247636}
-          m_TargetAssemblyTypeName: CardMethods
-          m_MethodName: 
+          m_TargetAssemblyTypeName: CardMethods, Assembly-CSharp
+          m_MethodName: ThickFog
           m_Mode: 0
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
   _cardDatas: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
+  _emblemSprites:
+  - {fileID: 21300000, guid: 2ffb23cd9778baa499717609838b0ae6, type: 3}
+  - {fileID: 21300000, guid: eff487484c9165742b6c6533957c2d81, type: 3}
+  - {fileID: 21300000, guid: 032cfac193c934548afc746aa0b22d98, type: 3}
+  - {fileID: 21300000, guid: 2f67471497aa6e44ea6330dbd1ce9e24, type: 3}
+  - {fileID: 21300000, guid: 78a43bfa80086ee47bd5e645f90b2c69, type: 3}
+  _ilustSprites:
+  - {fileID: 21300000, guid: 48162b2fe83b2fd458298541501fbc5e, type: 3}
+  - {fileID: 21300000, guid: 5ca5e74456e74344eab4308e4cad9290, type: 3}
+  - {fileID: 21300000, guid: 3fcf4ad44bf1bd54b833d7fc44311932, type: 3}
+  - {fileID: 21300000, guid: 126bdaea7c946614e81f0270b8944022, type: 3}
+  - {fileID: 21300000, guid: 48a3cbc11ea5e73428beed52440084b1, type: 3}
+  - {fileID: 21300000, guid: 5a59abd767da42247974775cfc394190, type: 3}
+  - {fileID: 21300000, guid: 8087714ffa3055d4a8ad22ca04abd302, type: 3}
+  - {fileID: 21300000, guid: 1aacd9f5f43087143b53fce0692bb5bf, type: 3}
+  - {fileID: 21300000, guid: 9cf98ee510d6c5e41975ebb8187720e6, type: 3}
+  - {fileID: 21300000, guid: a2e839c91695b204b93b4192e0715a4c, type: 3}
+  - {fileID: 21300000, guid: 9a58631a1690d4b46bc570c5ebf99997, type: 3}
+  - {fileID: 21300000, guid: b182d31ce6f944346b02e0c1ad58c053, type: 3}
+  - {fileID: 21300000, guid: a081bbed49419034f911405cb867a7d0, type: 3}
+  - {fileID: 21300000, guid: 0549cbf27d161f44da93d89863fe5649, type: 3}
+  - {fileID: 21300000, guid: 1e2f59bf7f6703741a67c57b39471303, type: 3}
+  - {fileID: 21300000, guid: cdb5b267d3f33b84ba1d9b10a2d568a3, type: 3}
+  - {fileID: 21300000, guid: fb3be26b6bf19114581974b76712ec52, type: 3}
+  - {fileID: 21300000, guid: 7ad2072ee87c8b34aaee0c11b64cfd90, type: 3}
+  - {fileID: 21300000, guid: c30942b7c4e4149478aa251f010ec5e4, type: 3}
+  - {fileID: 21300000, guid: 5788cd751ac187e4bbe711858cb71274, type: 3}
+  - {fileID: 21300000, guid: 9d15009ab12510e4e907bd071d906cd2, type: 3}
+  - {fileID: 21300000, guid: 974bf7139156e6c40a098d04a8b42190, type: 3}
+  - {fileID: 21300000, guid: 4b696d4f44965c54f827f113c7702607, type: 3}
+  - {fileID: 21300000, guid: 9508438700505ed48a23248d5c63cf1c, type: 3}
+  - {fileID: 21300000, guid: 140bc581eece24945b1bc7f5244fcbd9, type: 3}
+  - {fileID: 21300000, guid: a9d828ccf3a5d274faadd12678abe7be, type: 3}
+  - {fileID: 21300000, guid: 7cb855139eff709419d515635f51c304, type: 3}
+  - {fileID: 21300000, guid: 278bde6bdfd8d9b418093402b47e1823, type: 3}
+  - {fileID: 21300000, guid: e1b79bf23187d064db4574103042fd2f, type: 3}
+  - {fileID: 21300000, guid: 08de6ff29b3c6954490ef78c02cb603e, type: 3}
+  - {fileID: 21300000, guid: 1cd6d06f9912f554789ea4ae3aa5f751, type: 3}
+  - {fileID: 21300000, guid: dff5d93ed186ce142812975b12957b40, type: 3}
+  - {fileID: 21300000, guid: e47ccdb532722cd44bb62a522cb63e70, type: 3}
+  - {fileID: 21300000, guid: 020cc7e2491d22f468464e6075537920, type: 3}
+  - {fileID: 21300000, guid: 36ce00680632a2f44b5807aa28384eb0, type: 3}
   _cardDataName: CardData

@@ -288,24 +288,24 @@ MonoBehaviour:
   _statusUI: {fileID: 0}
   _facecut: {fileID: 21300000, guid: f7220ad4730588a4a8cb4d9ffe53c5d9, type: 3}
   _smIndicator:
-    _voidSpaceOpacity: 0
+    _voidSpaceOpacity: 0.5
     _voidSpaceImage: {fileID: 0}
     _ilustrationSize:
-      _width: 0
-      _height: 0
-      _posX: 0
-      _posY: 0
+      _width: 1365
+      _height: 2048
+      _posX: 45
+      _posY: 5
     _emblemSize:
-      _width: 0
-      _height: 0
-      _posX: 0
-      _posY: 0
+      _width: 335
+      _height: 335
+      _posX: -780
+      _posY: 155
     _ilustrationUI:
-      _uiSprite: {fileID: 0}
+      _uiSprite: {fileID: 21300000, guid: 76db3b1cc5079a84cb248d5bb819afb3, type: 3}
     _emblemUI:
-      _uiSprite: {fileID: 0}
+      _uiSprite: {fileID: 21300000, guid: 4e5b2ee5f06e36a49bcf7aad88109c31, type: 3}
     _lineUI:
-      _uiSprite: {fileID: 0}
+      _uiSprite: {fileID: 21300000, guid: 08b24999f90d1ff43aaa5301c926d713, type: 3}
   _smDescText: "\uBAA8\uB4E0 \uC544\uAD70\uC5D0\uAC8C \uAC15\uD654 2 \uBD80\uC5EC\uD569\uB2C8\uB2E4. "
   _canShamanSave: 1
   _tombSprite: {fileID: 21300000, guid: 2e002c5ec0f34504a9d812ee946772d4, type: 3}

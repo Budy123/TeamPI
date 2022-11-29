@@ -12260,7 +12260,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _stageString:
-  - BattleScene
+  - Battle_Normal01
   _markPos:
   - {fileID: 1031498420}
   - {fileID: 835138873}
@@ -12292,6 +12292,7 @@ MonoBehaviour:
   - {fileID: 5201777135070590868, guid: 285934542599f7140b0b5c2f87807432, type: 3}
   - {fileID: 2060140513511977700, guid: 1012de4a20a8a3343bfbde644494f586, type: 3}
   - {fileID: 4828512900833720465, guid: 1e04d7dbdd571214dac9d3ae9a136c57, type: 3}
+  _activeSkeleton: []
   _goldIsShort: {fileID: 303767930}
   _ShopUI: {fileID: 1567107855}
   _cardPos:
