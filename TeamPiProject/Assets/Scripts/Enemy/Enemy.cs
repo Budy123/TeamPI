@@ -15,7 +15,7 @@ public class Enemy : Character
     private EnemyAttackState _attackState = new EnemyAttackState();
     private EnemyReadyState _readyState = new EnemyReadyState();
     private EnemyTraceState _traceState = new EnemyTraceState();
-    private EnemyState _currentState;
+    private EnemyState _currentState = null;
 
     // Status
     enum AttackType { SINGLE, RANGE };
@@ -32,24 +32,27 @@ public class Enemy : Character
 
     public PlayerCharacter _curTarget = null;
 
-    public void ChangeState(EnemyState nextState)
+    public void ChangeState(EnemyState nextState, Enemy enemy)
 	{
-        _currentState.EndState(this);
+        _currentState.EndState(enemy);
         _currentState = nextState;
-        _currentState.BeginState(this);
+        _currentState.BeginState(enemy);
 	}
 
     protected override void Start()
     {
         base.Start();
+        this.RegistTargetForMoving(_CurTile);
+
         _currentState = _readyState;
-        _currentState.BeginState(this);
+        _traceState.VisualizeAttackRange();
     }
 
     protected override void Update()
     {
         base.Update();
         _currentState.EnemyUpdate(this);
+
         _statusUI.UpdateEnemyUI(this);
         _statusUI.transform.position = Camera.main.WorldToScreenPoint(transform.position + _uiPos);
     }

@@ -10,7 +10,7 @@ public class BuffManager : SingleTone<BuffManager>
   
     public void ActiveBuff(int type, int round, Character target)
     {
-        //버프 사용 함수 (타입 - 1: 약점, 2: 약화, 4: 기절, 3: 강화, 5: 무적 / 지속 라운드 / 타겟)
+        //버프 사용 함수 (타입 - 1: 약점, 2: 약화, 4: 기절, 3: 강화, 5: 무적 6: 불사 / 지속 라운드 / 타겟)
         for (int i = 0; i < _itemSObject._items.Count; i++)
         {
             if (_itemSObject._items[i]._type == type)
@@ -73,6 +73,11 @@ public class BuffManager : SingleTone<BuffManager>
                 target._isGetInvincibility = true;
 
                 break;
+            case 6:
+                //불사: 암튼 그거임
+                target._isGetImmortality = true;
+
+                break;
         }
     }
 
@@ -98,6 +103,11 @@ public class BuffManager : SingleTone<BuffManager>
                 break;
             case 5:
                 target._isGetInvincibility = false;
+
+                break;
+
+            case 6:
+                target._isGetImmortality = false;
 
                 break;
         }

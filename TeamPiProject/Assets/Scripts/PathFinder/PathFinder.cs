@@ -21,6 +21,7 @@ public class PathFinder : SingleTone<PathFinder>
 
     // 노드 데이터
     [SerializeField] private List<Node> _finalList;
+    public List<Node> _FinalList { get { return _finalList; } }
     private Node[,] _mapNodes;
     public readonly int _maxRoadLenght = 8; // 최대 이동 가능 거리
     private List<Node> _fixedNodes = new List<Node>();
@@ -240,6 +241,8 @@ public class PathFinder : SingleTone<PathFinder>
 			}
 		}
     }
+
+ 
 
     private void AddOpenList(Node curNode, Pos origin, Node targetNode, Pos pos, Node[,] nodes, List<Node> close, List<Node> open, int tileCount)
     {

@@ -8,38 +8,32 @@ public class EnemyReadyState : EnemyState
 {
 	public override void BeginState(Enemy _enemy)
 	{
-		_enemy._curTarget = null;
-		VisualizeAttackRange(_enemy);
+		_enemy._curTarget = null;		
 	}
 
 	public override void EndState(Enemy _enemy)
 	{
-		PathFinder._Instance.ClearFixedNodes();
+		
 	}
 
 	public override void EnemyUpdate(Enemy _enemy)
 	{
 		if (TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
 		{
-			PathFinder._Instance.DrawTileDeafult();
-			bool _isTarget = _enemy._isTargetInDistance();
+			for (int i = 0; i < EnemyManager._Instance._curEnemyList.Count; i++)
+            {
+				
+				bool _isTarget = EnemyManager._Instance._curEnemyList[i]._isTargetInDistance();
 
-			if (_enemy._CurrentHp <= 0)
-				_enemy.ChangeState(new EnemyDeadState());
+				if (EnemyManager._Instance._curEnemyList[i]._CurrentHp <= 0)
+					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyDeadState(), EnemyManager._Instance._curEnemyList[i]);
 
-			else if (_isTarget)
-				_enemy.ChangeState(new EnemyAttackState());
-			else if (!_isTarget)
-				_enemy.ChangeState(new EnemyTraceState());
+				else if (_isTarget)
+					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyAttackState(), EnemyManager._Instance._curEnemyList[i]);
+				else if (!_isTarget)
+					EnemyManager._Instance._curEnemyList[i].ChangeState(new EnemyTraceState(), EnemyManager._Instance._curEnemyList[i]);
+			}
 
 		}
-	}
-
-	public virtual void VisualizeAttackRange(Enemy _enemy)
-	{
-		PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
-		PathFinder._Instance.DrawRange(nodes, _enemy._rangeSprite, _enemy._Distance, true, true);
-
-		Debug.Log("VisualizeAttackRange");
 	}
 }
