@@ -8727,8 +8727,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1374824766}
   - component: {fileID: 1374824765}
-  - component: {fileID: 1374824764}
   - component: {fileID: 1374824767}
+  - component: {fileID: 1374824768}
+  - component: {fileID: 1374824764}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -8736,14 +8737,36 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!81 &1374824764
-AudioListener:
+--- !u!114 &1374824764
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1374824763}
   m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 502059216
+      Data2: 1085820227
+      Data3: 549369016
+      Data4: -632013518
+    Path: "event:/\uBC30\uACBD\uC74C/01\uB358\uC804\uC678/S02BS_01Main_02Story"
+  Event: 
+  PlayEvent: 1
+  StopEvent: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!20 &1374824765
 Camera:
   m_ObjectHideFlags: 0
@@ -8834,6 +8857,19 @@ MonoBehaviour:
   m_RequiresDepthTexture: 0
   m_RequiresColorTexture: 0
   m_Version: 2
+--- !u!114 &1374824768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1374824763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1377839190
 GameObject:
   m_ObjectHideFlags: 0
