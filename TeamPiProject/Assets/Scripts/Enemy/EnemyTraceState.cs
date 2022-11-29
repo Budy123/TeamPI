@@ -34,14 +34,14 @@ public class EnemyTraceState : EnemyState
         PlayerCharacter target = FindShortestC(_enemy);
         PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(_enemy.transform.position, PathFinder._Instance._maxRoadLenght);
 
-        int x = (int)Mathf.Round(Mathf.Abs(target.transform.position.x - _enemy.transform.position.x));
-        int y = (int)Mathf.Round(Mathf.Abs(target.transform.position.y - _enemy.transform.position.y));
+        int x = (int)Mathf.Round(target.transform.position.x - _enemy.transform.position.x);
+        int y = (int)Mathf.Round(target.transform.position.y - _enemy.transform.position.y);
 
         PathFinder.Pos objPos = new PathFinder.Pos(x, y);
 
-        PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0,0), objPos, PathFinder._Instance._maxRoadLenght);
+        PathFinder._Instance.CalculatePath(nodes, new PathFinder.Pos(0,0), objPos, PathFinder._Instance._maxRoadLenght, true);
         
-        return PathFinder._Instance._FinalList[1]._tile;
+        return PathFinder._Instance._finalList[1]._tile;
     }
 
     public PlayerCharacter FindShortestC(Enemy _enemy)
