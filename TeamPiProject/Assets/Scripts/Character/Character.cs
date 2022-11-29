@@ -18,7 +18,7 @@ public class Character : MonoBehaviour
 
     [SerializeField] private float _currentHp = 70f;
     public float _CurrentHp { get { return _currentHp; } set { _currentHp = Mathf.Clamp(value, 0, _maxHp); } }
-    public bool isLive; // 积粮 咯何
+    public bool _isLive; // 积粮 咯何
 
     [Header("Damage option")]
     [SerializeField] private float _currentDamage = 20f;
@@ -56,13 +56,14 @@ public class Character : MonoBehaviour
     [SerializeField] private string _name;
 
     [Header("Test Only")]
-    public bool testTrigger;
-    public GameObject testTarget;
+    public bool _testTrigger;
+    public GameObject _testTarget;
 
     protected virtual void Start()
     {
         _isMoving = false;
-        testTrigger = false;
+        _testTrigger = false;
+        _isLive = true;
         //_currentHp = _maxHp;
     }
 
@@ -85,10 +86,10 @@ public class Character : MonoBehaviour
         }
 
         // test
-        if (testTrigger)
+        if (_testTrigger)
         {
             //RegistTargetForMoving(testTarget);
-            testTrigger = false;
+            _testTrigger = false;
         }
 
         BuffManager._Instance.DeActiveBuff(this);
@@ -207,13 +208,13 @@ public class Character : MonoBehaviour
 
     public virtual void DeathProc()
     {
-        isLive = false;
+        _isLive = false;
         gameObject.SetActive(false);
     }
 
     public virtual void ReviveProc(int revivalHP, bool isFullHP = false)
     {
-		isLive = true;
+		_isLive = true;
 		gameObject.SetActive(true);
 
         if (isFullHP)

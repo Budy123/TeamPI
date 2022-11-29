@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : SingleTone<GameManager>
 {
@@ -10,4 +11,9 @@ public class GameManager : SingleTone<GameManager>
     {
         specialMoveUI.UpdateUI();
     }
+
+	public void GameRestart()
+	{
+		SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+	}
 }

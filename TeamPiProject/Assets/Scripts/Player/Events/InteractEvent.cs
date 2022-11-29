@@ -12,4 +12,6 @@ public abstract class InteractEvent : MonoBehaviour
 	public abstract Stack<TagUEvent> GetEventStack(PlayerInteraction interactor); // 이벤트 스택을 반환
 	public abstract int GetAPCost(PlayerInteraction interactor); // 소모되는 APCost를 반환
 	public abstract bool GetStartCondition(PlayerInteraction interactor); // 시작 조건을 정의하고, 그 조건에 부합하는지를 반환
+	public abstract bool GetPopCondition(PlayerInteraction interactor); // 스택에서 Pop할 때의 조건을 정의하고, 그 조건에 부합하는지를 반환
+	public abstract void PopFailedEvent(PlayerInteraction interactor); // Pop이 실패했을 때의 이벤트
 }
