@@ -81,7 +81,7 @@ public class Enemy_Spirit_TraceState : EnemyTraceState
         {
 			Character obj = PathFinder._Instance.WhichInDistance(enemy.transform.position, enemy._Distance + value); // 이동이 수 프레임 단위로 이뤄지므로, 보정해주기 위해 Distnace +1
 			PathFinder.Node[,] nodes = PathFinder._Instance.CalculateMovableRange(obj.transform.position, PathFinder._Instance._maxRoadLenght);
-            PathFinder._Instance.DrawRange(nodes, DataController._Instance._enemyRangeTile, 1, true, _string, true);
+            PathFinder._Instance.DrawRange(nodes, DataController._Instance._enemyRangeTile, 1, false, _string, true);
         }
 
 
