@@ -26,7 +26,10 @@ public class BuffManager : SingleTone<BuffManager>
 				}
                 else if(target.tag == "Enemy")
                 {
-                    break;
+                    buffObject = Instantiate(_buffPrefab,
+                    ((Enemy)target)._statusUI._buffPosList[target._getBuffList.Count].position,
+                    Static.QI,
+                    ((Enemy)target)._statusUI._buffPosList[target._getBuffList.Count]);
                 }
                 
                 var buff = buffObject.GetComponent<BuffInfo>();

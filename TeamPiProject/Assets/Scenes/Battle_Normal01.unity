@@ -285,8 +285,6 @@ MonoBehaviour:
   _curEnemyList:
   - {fileID: 6842782481273636341}
   - {fileID: 881990384}
-  - {fileID: 903963516}
-  - {fileID: 665952432}
   - {fileID: 3647943304458986481}
   - {fileID: 2004214466}
   panelObj: {fileID: 1552413912}
@@ -1339,6 +1337,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EnemyStatusUI (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 2382219734049240920, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4922784855161062179, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1564,6 +1566,10 @@ PrefabInstance:
     - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
       propertyPath: m_Name
       value: GameoverPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
@@ -3773,6 +3779,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 6842782479483757609, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: af68bd44a723c024290c1376fe159b76, type: 3}
 --- !u!4 &665952431 stripped
@@ -3780,17 +3790,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6842782479483757590, guid: af68bd44a723c024290c1376fe159b76, type: 3}
   m_PrefabInstance: {fileID: 665952430}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &665952432 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
-  m_PrefabInstance: {fileID: 665952430}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e7046b0802b17fa4fb1fd8200035b078, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &677005993
 GameObject:
   m_ObjectHideFlags: 0
@@ -5132,6 +5131,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 6842782479483757609, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: af68bd44a723c024290c1376fe159b76, type: 3}
 --- !u!4 &903963515 stripped
@@ -5139,17 +5142,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6842782479483757590, guid: af68bd44a723c024290c1376fe159b76, type: 3}
   m_PrefabInstance: {fileID: 903963514}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &903963516 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
-  m_PrefabInstance: {fileID: 903963514}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e7046b0802b17fa4fb1fd8200035b078, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &907018658 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3766898120234273560, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -5461,6 +5453,26 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1914264969}
     m_Modifications:
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[0]._methods.Array.data[0]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4375358}
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[1]._methods.Array.data[0]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4375358}
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[2]._methods.Array.data[0]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4375358}
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[3]._methods.Array.data[0]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4375358}
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[4]._methods.Array.data[0]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4375358}
     - target: {fileID: 3286521996168388224, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
       propertyPath: m_Name
       value: DataController
@@ -5513,8 +5525,7 @@ PrefabInstance:
       propertyPath: _apUI
       value: 
       objectReference: {fileID: 1593514494}
-    m_RemovedComponents:
-    - {fileID: 2244439148283827206, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+    m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
 --- !u!114 &1093478306 stripped
 MonoBehaviour:
@@ -6713,6 +6724,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameWinPanel
       objectReference: {fileID: 0}
+    - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6724970068008064931, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
       propertyPath: m_Text
       value: "\uC2A4\uD14C\uC774\uC9C0 \uD074\uB9AC\uC5B4!"
@@ -7299,6 +7314,10 @@ PrefabInstance:
     - target: {fileID: 2382219734049240920, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: m_Name
       value: EnemyStatusUI (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2382219734049240920, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4922784855161062179, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
       propertyPath: m_Pivot.x

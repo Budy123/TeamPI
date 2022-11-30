@@ -2052,14 +2052,6 @@ MonoBehaviour:
           Data3: -1068336207
           Data4: 1744528068
         Path: "event:/\uB354\uBE59/Narration/Scene#4/Narration_Scene#4_14"
-    - _name: 15
-      _soundEvent:
-        Guid:
-          Data1: 1933282349
-          Data2: 1148233203
-          Data3: -1127960182
-          Data4: -907502151
-        Path: "event:/\uB354\uBE59/Narration/Scene#4/Narration_Scene#4_15"
   _emitter:
     _emitter: {fileID: 1844760063}
     _curEvent:

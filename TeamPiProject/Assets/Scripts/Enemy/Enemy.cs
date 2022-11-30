@@ -72,4 +72,10 @@ public class Enemy : Character
         else
             return false;
     }
+
+    public override void DeathProc()
+    {
+        base.DeathProc();
+        _statusUI.gameObject.SetActive(false);
+    }
 }
