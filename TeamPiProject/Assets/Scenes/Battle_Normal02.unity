@@ -1115,6 +1115,14 @@ PrefabInstance:
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 1258726172}
+    - target: {fileID: 2780660964908022593, guid: 5de9af84c564c6e469017a218822e97c, type: 3}
+      propertyPath: _animator
+      value: 
+      objectReference: {fileID: 422723412}
+    - target: {fileID: 2780660964908022593, guid: 5de9af84c564c6e469017a218822e97c, type: 3}
+      propertyPath: _statusUI
+      value: 
+      objectReference: {fileID: 619157660}
     - target: {fileID: 5211075196485825973, guid: 5de9af84c564c6e469017a218822e97c, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -1185,6 +1193,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e7046b0802b17fa4fb1fd8200035b078, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!95 &422723412 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6031732788058496413, guid: 5de9af84c564c6e469017a218822e97c, type: 3}
+  m_PrefabInstance: {fileID: 422723409}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &430445309
 GameObject:
   m_ObjectHideFlags: 0
@@ -1501,6 +1514,10 @@ PrefabInstance:
     - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
       propertyPath: m_Name
       value: 'GameWinPanel '
+      objectReference: {fileID: 0}
+    - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6724970068008064931, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
       propertyPath: m_Text
@@ -4521,6 +4538,14 @@ PrefabInstance:
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 907018658}
+    - target: {fileID: 159087541178278863, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+      propertyPath: _animator
+      value: 
+      objectReference: {fileID: 797967856}
+    - target: {fileID: 159087541178278863, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+      propertyPath: _statusUI
+      value: 
+      objectReference: {fileID: 834725918}
     - target: {fileID: 1807304324255199058, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
       propertyPath: m_Name
       value: Spirit (1)
@@ -4591,6 +4616,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 702b598d3bb14a64a891e38a2c244e3a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!95 &797967856 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6009431854474847454, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+  m_PrefabInstance: {fileID: 797967853}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &813111221 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6645145172840312967, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -5114,6 +5144,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4922784855161062179, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
   m_PrefabInstance: {fileID: 834725916}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &834725918 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+  m_PrefabInstance: {fileID: 834725916}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dee5d4a8f5fb4a4d8df85eff3dcded8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!114 &835705716 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2432639132885840493, guid: 2c8d1570b731eba449428b857a5c6734, type: 3}
@@ -6026,6 +6067,18 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 159087541178278863, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+      propertyPath: _curTile
+      value: 
+      objectReference: {fileID: 1755889506}
+    - target: {fileID: 159087541178278863, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+      propertyPath: _animator
+      value: 
+      objectReference: {fileID: 1172114757}
+    - target: {fileID: 159087541178278863, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+      propertyPath: _statusUI
+      value: 
+      objectReference: {fileID: 1898348694}
     - target: {fileID: 1807304324255199058, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
       propertyPath: m_Name
       value: Spirit
@@ -6096,6 +6149,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 702b598d3bb14a64a891e38a2c244e3a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!95 &1172114757 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6009431854474847454, guid: 12e81ad1f4d92e54795a98b8fece025e, type: 3}
+  m_PrefabInstance: {fileID: 1172114754}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1173676884
 GameObject:
   m_ObjectHideFlags: 0
@@ -8280,6 +8338,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4922784855161062179, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
   m_PrefabInstance: {fileID: 1898348692}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1898348694 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4474617739142278476, guid: 4f947a56d7488d94c81685f0bec6ffaa, type: 3}
+  m_PrefabInstance: {fileID: 1898348692}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dee5d4a8f5fb4a4d8df85eff3dcded8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &1912893992 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5502196110471841322, guid: deb7267dbc7722c45821b6cdd23a8c92, type: 3}
@@ -8590,6 +8659,10 @@ PrefabInstance:
     - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
       propertyPath: m_Name
       value: GameoverPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 6724970068004383033, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 639d7812c9b6b994abe74497c08f106a, type: 3}
