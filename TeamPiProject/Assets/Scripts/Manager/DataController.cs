@@ -78,4 +78,6 @@ public class DataController : SingleTone<DataController>
         PlayerCharacter pc = PlayerManager._Instance.GetPlayer(caster);
         pc._animator.SetTrigger("Skill");
     }
+
+    
 }

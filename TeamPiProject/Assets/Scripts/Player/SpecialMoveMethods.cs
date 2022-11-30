@@ -10,6 +10,7 @@ public class SpecialMoveMethods : MonoBehaviour
     {
 		public int _casterId;
 		public List<TagUEvent> _methods;
+		public GameObject _effect;
 	}
 
 	public List<SpecialMoveMethod> _methods;
@@ -50,8 +51,11 @@ public class SpecialMoveMethods : MonoBehaviour
 
 		for(int i = 0; i < 10; i++)
 		{
-			int rand = Random.Range(0, enemies.Count);
-			pc.AttackCharacter(enemies[rand], 5);
+			if(enemies.Count > 0)
+            {
+				int rand = Random.Range(0, enemies.Count);
+				pc.AttackCharacter(enemies[rand], 5);
+			}
 		}
 
 		Debug.Log("Arrow Rain");

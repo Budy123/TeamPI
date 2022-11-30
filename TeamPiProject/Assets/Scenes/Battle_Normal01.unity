@@ -4917,6 +4917,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1096817362}
     m_Modifications:
     - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _maxHp
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 1789303026}
@@ -4932,6 +4936,10 @@ PrefabInstance:
       propertyPath: _statusUI
       value: 
       objectReference: {fileID: 445122172}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _currentHp
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 6842782479483757588, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: m_SortingOrder
       value: 1
@@ -7845,6 +7853,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1096817362}
     m_Modifications:
     - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+      propertyPath: _maxHp
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 2075214086}
@@ -7856,6 +7868,10 @@ PrefabInstance:
       propertyPath: _statusUI
       value: 
       objectReference: {fileID: 619157660}
+    - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+      propertyPath: _currentHp
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 2400736390680018769, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_Name
       value: Eye (1)
@@ -8660,6 +8676,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1096817362}
     m_Modifications:
     - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+      propertyPath: _maxHp
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 1263584198}
@@ -8671,6 +8691,10 @@ PrefabInstance:
       propertyPath: _statusUI
       value: 
       objectReference: {fileID: 1898348694}
+    - target: {fileID: 1889187989646615225, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
+      propertyPath: _currentHp
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 2400736390680018769, guid: 549aa0576afc68a4fbe1c56270469bd1, type: 3}
       propertyPath: m_Name
       value: Eye
@@ -9026,6 +9050,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 1096817362}
     m_Modifications:
     - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _maxHp
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: _curTile
       value: 
       objectReference: {fileID: 1693068267}
@@ -9041,6 +9069,10 @@ PrefabInstance:
       propertyPath: _statusUI
       value: 
       objectReference: {fileID: 834725918}
+    - target: {fileID: 4262677566741421222, guid: af68bd44a723c024290c1376fe159b76, type: 3}
+      propertyPath: _currentHp
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 6842782479483757588, guid: af68bd44a723c024290c1376fe159b76, type: 3}
       propertyPath: m_SortingOrder
       value: 1

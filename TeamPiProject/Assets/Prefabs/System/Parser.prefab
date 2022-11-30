@@ -659,4 +659,12 @@ MonoBehaviour:
   - {fileID: 21300000, guid: e47ccdb532722cd44bb62a522cb63e70, type: 3}
   - {fileID: 21300000, guid: 020cc7e2491d22f468464e6075537920, type: 3}
   - {fileID: 21300000, guid: 36ce00680632a2f44b5807aa28384eb0, type: 3}
+  - {fileID: 21300000, guid: 9c98cacd7b6ab9e478dea6e6af71fb1a, type: 3}
+  - {fileID: 21300000, guid: b6a5afcf3fafe7540be29e4d249e05e4, type: 3}
+  - {fileID: 21300000, guid: fad3bbec7b9cca14a861af3b0caa357e, type: 3}
+  - {fileID: 21300000, guid: 2080b3e9c6c4ff744bec4df44fda1853, type: 3}
+  - {fileID: 21300000, guid: 55b54a1c4cbfff441a8c0fbd187cba69, type: 3}
+  - {fileID: 21300000, guid: 79f1fa2ab025e814fab2c6f2e9cc3325, type: 3}
+  - {fileID: 21300000, guid: 33b8153427dda7d4c8ca7f2ff28b03e6, type: 3}
+  - {fileID: 21300000, guid: 5bc90d6fb5262504c989905ce01c399f, type: 3}
   _cardDataName: CardData

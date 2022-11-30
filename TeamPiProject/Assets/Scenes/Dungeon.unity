@@ -1417,7 +1417,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 181219202}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1397056688}
+        m_TargetAssemblyTypeName: DungeonUI, Assembly-CSharp
+        m_MethodName: ShopOff
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &181219202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3942,7 +3954,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 425840811}
   _tailText: 
 --- !u!1 &428145520
 GameObject:
@@ -4746,7 +4758,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 512123010}
   _tailText: 
 --- !u!1 &514535868
 GameObject:
@@ -5172,7 +5184,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 543446157}
   _tailText: 
 --- !u!1 &557241756
 GameObject:
@@ -7223,7 +7235,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 806670122}
   _tailText: 
 --- !u!1 &806918769
 GameObject:
@@ -7803,7 +7815,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 846254682}
   _tailText: 
 --- !u!1 &862910594
 GameObject:
@@ -11689,7 +11701,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 1316621457}
   _tailText: 
 --- !u!1 &1328407828
 GameObject:
@@ -12310,6 +12322,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1397056689}
   - component: {fileID: 1397056688}
+  - component: {fileID: 1397056690}
   m_Layer: 0
   m_Name: DungeonMgr
   m_TagString: Untagged
@@ -12406,6 +12419,33 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1397056690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1397056687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dfefa7f895da0034283863e735f9a4c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _itemSObject: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
+  _cardPrefab: {fileID: 8748973679936166369, guid: e7ddce96f8ce67e4cb4dd4d4f69a9682, type: 3}
+  _cardSize: 3
+  _enLargeHeight: -0.3
+  _enLargeSize: 4.5
+  _cardSpawnPoint: {fileID: 0}
+  _handLeftEnd: {fileID: 0}
+  _handRightEnd: {fileID: 0}
+  _GenerateTransform: {fileID: 0}
+  _myCardInHand: []
+  _cardDeck: []
+  _jobCardFrameSprite: {fileID: 21300000, guid: e18267ec3cc111443a673389ee161306, type: 3}
+  _equipmentCardFrameSprite: {fileID: 21300000, guid: a047e3cbe32b03c48a12cf3f957be665, type: 3}
+  _soundEvents:
+    _datas: []
 --- !u!1 &1407065380
 GameObject:
   m_ObjectHideFlags: 0
@@ -12651,7 +12691,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 1422654553}
   _tailText: 
 --- !u!1 &1456416286
 GameObject:
@@ -13809,7 +13849,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 1599321781}
   _tailText: 
 --- !u!1 &1605946131
 GameObject:
@@ -15947,7 +15987,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 1916555172}
   _tailText: 
 --- !u!1 &1934819389
 GameObject:
@@ -16118,7 +16158,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _numberType: 0
   _headerText: 
-  _numberText: {fileID: 0}
+  _numberText: {fileID: 1960919419}
   _tailText: 
 --- !u!1 &1973517422
 GameObject:

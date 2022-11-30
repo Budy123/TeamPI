@@ -9,7 +9,7 @@ public class SpecialMoveUI : MonoBehaviour
 
     public void UpdateUI()
     {
-        _smGauge.UpdateUI(DataController._Instance._CurrentSpecialPoint, DataController._Instance._MaxAP);
+        _smGauge.UpdateUI(DataController._Instance._CurrentSpecialPoint, DataController._Instance._MaxSpecialPoint);
         //_shieldGaugeText.text = refCharacter._CurrentShield.ToString();
     }
 }

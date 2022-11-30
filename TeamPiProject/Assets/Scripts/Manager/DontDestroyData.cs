@@ -29,9 +29,4 @@ public class DontDestroyData : SingleTone<DontDestroyData>
         _gold = _gold + value;
         _goldUI.UpdateUI(_gold);
     }
-
-    public void NextStage()
-    {
-        _curStage++;
-    }
 }

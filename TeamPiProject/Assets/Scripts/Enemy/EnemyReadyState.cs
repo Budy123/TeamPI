@@ -20,14 +20,11 @@ public class EnemyReadyState : EnemyState
 	{
 		if (TurnManager._Instance._curTurn == Condition.ENEMY_TURN)
 		{
-			bool _isTarget = _enemy._isTargetInDistance();
+			bool _isTarget = _enemy._isTargetInDistance();				
 
-			if (_enemy._CurrentHp <= 0)
-				_enemy.ChangeState(new EnemyDeadState(), _enemy);
-
-			else if (_isTarget)
+			if (_isTarget)
 				_enemy.ChangeState(_enemy._attackState, _enemy);
-			else if (!_isTarget)
+			else 
 				_enemy.ChangeState(_enemy._traceState, _enemy);
 		}
 	}

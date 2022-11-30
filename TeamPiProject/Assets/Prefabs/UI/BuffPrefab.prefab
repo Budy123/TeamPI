@@ -90,14 +90,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6eda938b772a8d24287d66ebfbdf33e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _icon: {fileID: 0}
+  _icon: {fileID: 573081605689497329}
   _round: 0
-  _roundText: {fileID: 0}
+  _roundText: {fileID: 5737700483440703083}
   _buffItem:
     _icon: {fileID: 0}
     _type: 0
-    _round: 0
     _isBuff: 0
+  _type: 0
 --- !u!114 &5737700483440703083
 MonoBehaviour:
   m_ObjectHideFlags: 0

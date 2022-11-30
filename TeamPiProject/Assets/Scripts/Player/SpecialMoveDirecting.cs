@@ -14,12 +14,19 @@ public class SpecialMoveDirecting : MonoBehaviour
 
 	private float _screenWidth;
 	public bool _isInvoke = false;
+	private bool _dirEnded = false;
 	private WaitForEndOfFrame _waitForEndOfFrame;
+	private WaitForSeconds _waitForSeconds;
+	[SerializeField] private float _effectTime;
+
+	public GameObject _effect;
 
 	private void Start()
 	{
 		_isInvoke = false;
 		//testTrigger = false;
+		_waitForSeconds = new WaitForSeconds(_effectTime);
+		StartCoroutine(EffectCoroutine());
 		StartCoroutine(SMCoroutine());
 	}
 	/*public bool testTrigger = false;
@@ -34,7 +41,6 @@ public class SpecialMoveDirecting : MonoBehaviour
 
 	public void InvokeDirecting(int casterID)
 	{
-
 		_smIndic = PlayerManager._Instance.GetPlayer(casterID)._smIndicator;
 		_isInvoke = true;
 		_screenWidth= Screen.width;
@@ -63,9 +69,24 @@ public class SpecialMoveDirecting : MonoBehaviour
 				{
 					_isInvoke = false;
 					_smUI.SetActive(false);
+					_dirEnded = true;
 				}
 					
 			}
+			yield return _waitForEndOfFrame;
+		}
+	}
+
+	IEnumerator EffectCoroutine()
+	{
+		while (true)
+		{
+            if (_dirEnded)
+            {
+                _effect.SetActive(true);
+                yield return _waitForSeconds;
+                _effect.SetActive(false);
+            }
 			yield return _waitForEndOfFrame;
 		}
 	}

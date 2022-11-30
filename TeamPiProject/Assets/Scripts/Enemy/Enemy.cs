@@ -77,5 +77,6 @@ public class Enemy : Character
     {
         base.DeathProc();
         _statusUI.gameObject.SetActive(false);
+        ChangeState(new EnemyDeadState(), this);
     }
 }

@@ -25,6 +25,7 @@ public class TurnManager : SingleTone<TurnManager>
     {
         _curTurn = Condition.PLAYER_TURN;
         DataController._Instance.SetAP(DataController._Instance._MaxAP);
+        DataController._Instance.ComsumeAP(0);
     }
 
     public void SetEnemyTurn()

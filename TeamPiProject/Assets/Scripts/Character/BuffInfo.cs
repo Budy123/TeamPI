@@ -7,7 +7,7 @@ public class BuffInfo : MonoBehaviour
 {
     [SerializeField] Image _icon;       //아이콘이미지
     public int _round;
-    [SerializeField] Text _roundText;        //지속 라운드 text
+    [SerializeField] NumberUI _roundText;        //지속 라운드 text
     [SerializeField] BuffItem _buffItem;
     public int _type;
 
@@ -17,7 +17,7 @@ public class BuffInfo : MonoBehaviour
     }
     private void Update()
     {
-        _roundText.GetComponent<NumberUI>().UpdateUI(_round);
+        _roundText.UpdateUI(_round);
         if(_round > 0)
         {
             if (TurnManager._Instance._curTurn == Condition.PLAYER_TURN)

@@ -18,8 +18,8 @@ public class SpecialMoveEvent : InteractEvent
 		DataController._Instance._CurrentSpecialPoint = 0;
 		GameManager._Instance.specialMoveUI.UpdateUI();
 
-		// ƒ∆æ¿ ø¨√‚
-		PlayerManager._Instance._curPlayer._smIndicator.SetUI();
+		// ¿Ã∆Â∆Æ ø¨√‚
+		
 	}
 	public override void FailEvent(PlayerInteraction interactor)
 	{

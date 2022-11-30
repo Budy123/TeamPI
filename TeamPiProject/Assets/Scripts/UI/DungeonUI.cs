@@ -50,17 +50,21 @@ public class DungeonUI : MonoBehaviour
             Invoke("NextScene", 3f);
         }
         else if (DontDestroyData._Instance._CurStage == 1)
-        {
-            int rand = Random.Range(0, 4);
-            _eventList[rand].SetActive(true);
-            _eventChoicUI.SetActive(true);
+        {        
             Invoke("SetMark", 1f);
-            Invoke("NextScene", 3f);
+            Invoke("ActiveSlow", 3f);
         }
 
     }
 
     #region Map
+
+    private void ActiveSlow()
+    {
+        int rand = Random.Range(0, 4);
+        _eventChoicUI.SetActive(true);
+        _eventList[rand].SetActive(true);
+    }
 
     private void SetMark()
     {
@@ -80,7 +84,7 @@ public class DungeonUI : MonoBehaviour
 
     private void NextScene()
     {
-        SceneManager.LoadScene(_stageString[DontDestroyData._Instance._CurStage]);
+        SceneManager.LoadScene(_stageString[DontDestroyData._Instance._CurStage++]);
     }
 
     #endregion
@@ -263,7 +267,7 @@ public class DungeonUI : MonoBehaviour
     public void ShopOff()
     {
         _ShopUI.SetActive(false);
-        DontDestroyData._Instance._CurStage++;
+        NextScene();
     }
 
 
