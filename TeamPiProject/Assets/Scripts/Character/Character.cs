@@ -12,6 +12,8 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider2D))]
 public class Character : MonoBehaviour
 {
+    public List<int> test = new List<int>();
+
     [Header("HP option")]
 
     [SerializeField] private float _maxHp = 70f;
