@@ -36,4 +36,9 @@ public class SpecialMoveData : MonoBehaviour
     {
         _descText = desc;
     }
+
+    public GameObject GetEffect()
+    {
+        return _effect;
+    }
 }

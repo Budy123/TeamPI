@@ -20,6 +20,7 @@ public class SpecialMoveDirecting : MonoBehaviour
 	[SerializeField] private float _effectTime;
 
 	public GameObject _effect;
+	private PlayerCharacter _curPlayer;
 
 	private void Start()
 	{
@@ -41,7 +42,8 @@ public class SpecialMoveDirecting : MonoBehaviour
 
 	public void InvokeDirecting(int casterID)
 	{
-		_smIndic = PlayerManager._Instance.GetPlayer(casterID)._smIndicator;
+		_curPlayer = PlayerManager._Instance.GetPlayer(casterID);
+		_smIndic = _curPlayer._smIndicator;
 		_isInvoke = true;
 		_screenWidth= Screen.width;
 		_smIndic._ilustrationSize.SetPos(new Vector2(-0.5f * _screenWidth, _smIndic._ilustrationSize._uiRect.anchoredPosition.y));
@@ -83,9 +85,10 @@ public class SpecialMoveDirecting : MonoBehaviour
 		{
             if (_dirEnded)
             {
-                _effect.SetActive(true);
+				GameObject effect = Instantiate(_effect, _curPlayer.transform.position, _curPlayer.transform.rotation);
                 yield return _waitForSeconds;
-                _effect.SetActive(false);
+				Destroy(effect);
+				_dirEnded = false;
             }
 			yield return _waitForEndOfFrame;
 		}

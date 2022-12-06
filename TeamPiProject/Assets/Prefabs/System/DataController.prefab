@@ -47,7 +47,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _currentAP: 10
   _maxAP: 10
-  _currentSpecialPoint: 0
+  _currentSpecialPoint: 126
   _maxSpecialPoint: 15
   _apUI: {fileID: 0}
   _enemyRangeTile: {fileID: 21300000, guid: 3a43b39d12ffb8640901c2a26d02cb34, type: 3}
@@ -145,7 +145,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
-    _effect: {fileID: 0}
+    _effect: {fileID: 9112583449437034393, guid: 6a0d5676d2a182f4781ea0dd273907eb, type: 3}
   - _casterId: 2
     _methods:
     - _tag: 
@@ -202,7 +202,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
-    _effect: {fileID: 0}
+    _effect: {fileID: 1318127590075427491, guid: 32fff534b2264604d95fe7b50106e912, type: 3}
   - _casterId: 3
     _methods:
     - _tag: 
@@ -316,7 +316,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
-    _effect: {fileID: 0}
+    _effect: {fileID: 4933494721789190765, guid: 5773dc64a6d3bdd49a92c74d39afd72b, type: 3}
   - _casterId: 6
     _methods:
     - _tag: 
@@ -373,4 +373,4 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       _traceCursor: 0
-    _effect: {fileID: 0}
+    _effect: {fileID: 3743846839126981527, guid: a9872fcbc5bc29f4e8ce7cfb123878a9, type: 3}

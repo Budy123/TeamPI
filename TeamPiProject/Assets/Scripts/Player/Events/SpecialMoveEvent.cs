@@ -9,6 +9,7 @@ public class SpecialMoveEvent : InteractEvent
 	{
 		SpecialMoveData smData = interactor._selectedTargets[0].GetComponent<SpecialMoveData>();
 		interactor._curCaster = smData._casterID;
+		GameManager._Instance.gameObject.GetComponent<SpecialMoveDirecting>()._effect = PlayerManager._Instance.smMethods.GetMethod(interactor._curCaster)._effect;
 	}
 	public override void SuccessEvent(PlayerInteraction interactor)
 	{
