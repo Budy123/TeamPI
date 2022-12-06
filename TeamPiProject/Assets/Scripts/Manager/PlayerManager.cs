@@ -26,6 +26,9 @@ public class PlayerManager : SingleTone<PlayerManager>
     public RectTransform _ilustRect;
     public GameObject _gameoverPanel;
 
+    [Header("Sound")]
+    public SoundManager.SoundEventDatas _soundEvents;
+
 	private void Start()
 	{
         _players.Clear();

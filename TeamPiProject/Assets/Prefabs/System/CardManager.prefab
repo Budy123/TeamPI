@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &5058138293620888419
+--- !u!1 &1546189310807920889
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,8 +8,10 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5058138293620888429}
-  - component: {fileID: 5058138293620888428}
+  - component: {fileID: 1546189310807920887}
+  - component: {fileID: 1546189310807920886}
+  - component: {fileID: -1406204895546090938}
+  - component: {fileID: -4040068528203504680}
   m_Layer: 0
   m_Name: CardManager
   m_TagString: Untagged
@@ -17,38 +19,130 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &5058138293620888429
+--- !u!4 &1546189310807920887
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5058138293620888419}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_GameObject: {fileID: 1546189310807920889}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5058138293620888428
+--- !u!114 &1546189310807920886
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5058138293620888419}
+  m_GameObject: {fileID: 1546189310807920889}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dfefa7f895da0034283863e735f9a4c1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _itemSObject: {fileID: 11400000, guid: fcde09cf3b77e4f47908e8ca0451c68d, type: 2}
-  _cardPrefab: {fileID: 6553292111472164796, guid: d2047a5b472190e48a8c8e81c9f12eb7, type: 3}
-  _cardSize: 1.8
-  _enLargeHeight: 1.02
-  _enLargeSize: 3.5
+  _cardPrefab: {fileID: 8748973679936166369, guid: 71ad699ab080be14483e757414ad27a4, type: 3}
+  _cardSize: 1
+  _enLargeHeight: 2.5
+  _enLargeSize: 1.5
   _cardSpawnPoint: {fileID: 0}
   _handLeftEnd: {fileID: 0}
   _handRightEnd: {fileID: 0}
+  _GenerateTransform: {fileID: 0}
   _myCardInHand: []
+  _cardDeck: []
+  _jobCardFrameSprite: {fileID: 21300000, guid: e18267ec3cc111443a673389ee161306, type: 3}
+  _equipmentCardFrameSprite: {fileID: 21300000, guid: a047e3cbe32b03c48a12cf3f957be665, type: 3}
+  _soundEvents:
+    _datas:
+    - _name: CardSelect
+      _soundEvent:
+        Guid:
+          Data1: 865558958
+          Data2: 1234193870
+          Data3: -821864034
+          Data4: -1253004597
+        Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardSelect"
+    - _name: CardUse
+      _soundEvent:
+        Guid:
+          Data1: 478826850
+          Data2: 1339894730
+          Data3: 979359419
+          Data4: 545025987
+        Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardUse"
+    - _name: CardDraw
+      _soundEvent:
+        Guid:
+          Data1: 1623052641
+          Data2: 1091878080
+          Data3: -506288216
+          Data4: -2133598378
+        Path: "event:/\uD6A8\uACFC\uC74C/07CharAct/S01EF_07CharAct_CardDraw"
+  _drawEmitter: {fileID: -1406204895546090938}
+  _useEmitter: {fileID: -4040068528203504680}
+--- !u!114 &-1406204895546090938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546189310807920889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &-4040068528203504680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546189310807920889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1

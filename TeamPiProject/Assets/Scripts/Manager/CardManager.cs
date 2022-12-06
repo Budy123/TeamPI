@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using DG.Tweening;
 using System.Linq;
+using FMODUnity;
 
 public class CardManager : SingleTone<CardManager>
 {
@@ -28,6 +29,8 @@ public class CardManager : SingleTone<CardManager>
     public SoundManager.SoundEventDatas _soundEvents;  
 
     CardInfo _selectCard;
+    public StudioEventEmitter _drawEmitter;
+    public StudioEventEmitter _useEmitter;
 
     void Start()
     {
@@ -109,7 +112,9 @@ public class CardManager : SingleTone<CardManager>
         if (DataController._Instance.ComsumeAP())
         {
             CardToHand(1);
-        }
+			_drawEmitter.EventReference = _soundEvents.GetSoundEventData("CardDraw")._soundEvent;
+			_drawEmitter.Play();
+		}
         else
             Debug.Log("No AP - Add card to hand");
     }

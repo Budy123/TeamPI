@@ -1,3 +1,4 @@
+using FMODUnity;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -52,6 +53,7 @@ public class Character : MonoBehaviour
     private GameObject _target;
     [SerializeField]private Tile _curTile;
     public Tile _CurTile { get { return _curTile; } set { _curTile = value; } }
+    private StudioEventEmitter _moveEmitter;
 
     // 개체 정보
     [Header("Character Status")]
@@ -66,6 +68,8 @@ public class Character : MonoBehaviour
 	{
 		_isMoving = false;
 		_animator = GetComponent<Animator>();
+        _moveEmitter = gameObject.AddComponent<StudioEventEmitter>();
+        _moveEmitter.EventReference = PlayerManager._Instance._soundEvents.GetSoundEventData("CharMove")._soundEvent;
 	}
 
 	protected virtual void Start()
@@ -122,7 +126,8 @@ public class Character : MonoBehaviour
             target._ObjectOnTile = gameObject;
             _curTile = target;
             _isMoving = true;
-        }
+            _moveEmitter.Play();
+		}
     }
 
     public void ExchangePosition(GameObject target, bool targetIsCharacter)

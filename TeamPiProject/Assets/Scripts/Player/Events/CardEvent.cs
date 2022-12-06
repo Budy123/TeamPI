@@ -9,6 +9,9 @@ public class CardEvent : InteractEvent
 	{
 		interactor._curCardData = interactor._selectedTargets[0].GetComponent<CardInfo>();
 		interactor._curCaster = interactor._curCardData._cardItem._caster;
+
+		CardManager._Instance._useEmitter.EventReference = CardManager._Instance._soundEvents.GetSoundEventData("CardUse")._soundEvent;
+		CardManager._Instance._useEmitter.Play();
 	}
 
 	public override void SuccessEvent(PlayerInteraction interactor)
