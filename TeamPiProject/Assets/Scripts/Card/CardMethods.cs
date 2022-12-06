@@ -23,7 +23,10 @@ public class CardMethods : MonoBehaviour
         Character target = objs[order].GetComponent<Character>();
         pc.AttackCharacter(target, list[0]);
 
-        Debug.Log("card methods - hp changed");
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
+
+		Debug.Log("card methods - hp changed");
     }
 
     // 002, 010
@@ -272,6 +275,9 @@ public class CardMethods : MonoBehaviour
         int damage = Random.Range(list[0], list[2]);
         pc.AttackCharacter(target, damage);
 
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
+
 		Debug.Log("card methods - hp random changed");
 	}
 
@@ -306,6 +312,9 @@ public class CardMethods : MonoBehaviour
 			}
 		}
 
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
+
 		Debug.Log("card methods - Hp Changed In Range");
 	}
 
@@ -331,6 +340,9 @@ public class CardMethods : MonoBehaviour
             damage = list[2];
 		pc.AttackCharacter(target, damage);
 
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
+
 		Debug.Log("card methods - Brandish");
 	}
 
@@ -345,6 +357,9 @@ public class CardMethods : MonoBehaviour
 		Character berserker = PlayerManager._Instance.GetPlayer(1); // 1은 버서커의 ID
 		
 		berserker._CurrentHp += pc.AttackCharacter(target, list[0]);
+
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
 
 		Debug.Log("card methods - Tear Enemy");
 	}
@@ -362,6 +377,9 @@ public class CardMethods : MonoBehaviour
 		{
 			pc.DamagedCharacter(-list[2]);
 		}
+
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
 
 		Debug.Log("card methods - Gnaw Enemy");
 	}
@@ -449,6 +467,9 @@ public class CardMethods : MonoBehaviour
 		if(isDied)
 			EchoOfDeath(order, list);
 
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
+
 		Debug.Log("card methods - Damage For Range");
 	}
 
@@ -493,6 +514,9 @@ public class CardMethods : MonoBehaviour
 					pc.AttackCharacter(target, -list[2]);
 			}
 		}
+
+		int rand = UnityEngine.Random.Range(0, 3);
+		pc.attackSound._eventEmitters[rand].Play();
 	}
 
 	public void ActiveAnimSkill()

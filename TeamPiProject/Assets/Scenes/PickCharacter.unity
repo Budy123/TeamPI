@@ -3019,6 +3019,8 @@ GameObject:
   - component: {fileID: 508447010}
   - component: {fileID: 508447014}
   - component: {fileID: 508447013}
+  - component: {fileID: 508447015}
+  - component: {fileID: 508447016}
   m_Layer: 5
   m_Name: Berserker
   m_TagString: Untagged
@@ -3116,6 +3118,17 @@ MonoBehaviour:
   _gradation: {fileID: 1755242068}
   _description: {fileID: 684822971}
   _isActive: 1
+  _emitter:
+    _emitter: {fileID: 508447015}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: 110902269
+          Data2: 1192853940
+          Data3: -87359353
+          Data4: 1292539550
+        Path: "event:/\uB354\uBE59/Character/Berserker/Character_Berserker_CharacterSelected"
 --- !u!65 &508447014
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3129,6 +3142,49 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 101, y: 101, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &508447015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 508447008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &508447016
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 508447008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &524013555
 GameObject:
   m_ObjectHideFlags: 0
@@ -4740,6 +4796,8 @@ GameObject:
   - component: {fileID: 823210168}
   - component: {fileID: 823210172}
   - component: {fileID: 823210171}
+  - component: {fileID: 823210173}
+  - component: {fileID: 823210174}
   m_Layer: 5
   m_Name: Archer
   m_TagString: Untagged
@@ -4837,6 +4895,17 @@ MonoBehaviour:
   _gradation: {fileID: 281176169}
   _description: {fileID: 1215195500}
   _isActive: 0
+  _emitter:
+    _emitter: {fileID: 823210173}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: 1196430608
+          Data2: 1235081145
+          Data3: -1036644713
+          Data4: 78229932
+        Path: "event:/\uB354\uBE59/Character/Archer/Character_Archer_CharacterSelected"
 --- !u!65 &823210172
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4850,6 +4919,49 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 101, y: 101, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &823210173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823210166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &823210174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823210166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &829403862
 GameObject:
   m_ObjectHideFlags: 0
@@ -8167,6 +8279,7 @@ GameObject:
   - component: {fileID: 1301860409}
   - component: {fileID: 1301860413}
   - component: {fileID: 1301860412}
+  - component: {fileID: 1301860414}
   m_Layer: 5
   m_Name: Wizard
   m_TagString: Untagged
@@ -8264,6 +8377,17 @@ MonoBehaviour:
   _gradation: {fileID: 392218760}
   _description: {fileID: 1274214157}
   _isActive: 0
+  _emitter:
+    _emitter: {fileID: 0}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: 0
+          Data2: 0
+          Data3: 0
+          Data4: 0
+        Path: 
 --- !u!65 &1301860413
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -8277,6 +8401,19 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 101, y: 101, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1301860414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1301860407}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1308808366
 GameObject:
   m_ObjectHideFlags: 0
@@ -9109,6 +9246,8 @@ GameObject:
   - component: {fileID: 1410700227}
   - component: {fileID: 1410700231}
   - component: {fileID: 1410700230}
+  - component: {fileID: 1410700232}
+  - component: {fileID: 1410700233}
   m_Layer: 5
   m_Name: Knight
   m_TagString: Untagged
@@ -9206,6 +9345,17 @@ MonoBehaviour:
   _gradation: {fileID: 1746474121}
   _description: {fileID: 1433973697}
   _isActive: 0
+  _emitter:
+    _emitter: {fileID: 1410700232}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: 1937511143
+          Data2: 1263429656
+          Data3: -1209088353
+          Data4: 1170484898
+        Path: "event:/\uB354\uBE59/Character/Knight/Character_Knight_CharacterSelected"
 --- !u!65 &1410700231
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9219,6 +9369,49 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 101, y: 101, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1410700232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1410700225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &1410700233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1410700225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1433973697
 GameObject:
   m_ObjectHideFlags: 0
@@ -10296,6 +10489,8 @@ GameObject:
   - component: {fileID: 1594723398}
   - component: {fileID: 1594723402}
   - component: {fileID: 1594723401}
+  - component: {fileID: 1594723403}
+  - component: {fileID: 1594723404}
   m_Layer: 5
   m_Name: Shaman
   m_TagString: Untagged
@@ -10393,6 +10588,17 @@ MonoBehaviour:
   _gradation: {fileID: 655061970}
   _description: {fileID: 422808439}
   _isActive: 0
+  _emitter:
+    _emitter: {fileID: 1594723403}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: 1096577904
+          Data2: 1250575347
+          Data3: 1872397969
+          Data4: 1667704429
+        Path: "event:/\uB354\uBE59/Character/Shaman/Character_Shaman_CharacterSelected"
 --- !u!65 &1594723402
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10406,6 +10612,49 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 101, y: 101, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1594723403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594723396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &1594723404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594723396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1599377672
 GameObject:
   m_ObjectHideFlags: 0
@@ -10827,6 +11076,8 @@ GameObject:
   - component: {fileID: 1665601907}
   - component: {fileID: 1665601911}
   - component: {fileID: 1665601910}
+  - component: {fileID: 1665601912}
+  - component: {fileID: 1665601913}
   m_Layer: 5
   m_Name: Wiseman
   m_TagString: Untagged
@@ -10924,6 +11175,17 @@ MonoBehaviour:
   _gradation: {fileID: 1898803903}
   _description: {fileID: 635034794}
   _isActive: 0
+  _emitter:
+    _emitter: {fileID: 1665601912}
+    _curEvent:
+      _name: 
+      _soundEvent:
+        Guid:
+          Data1: -1836199273
+          Data2: 1321324968
+          Data3: 1513090488
+          Data4: 1319403974
+        Path: "event:/\uB354\uBE59/Character/Wiseman/Character_Wiseman_CharacterSelected"
 --- !u!65 &1665601911
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -10937,6 +11199,49 @@ BoxCollider:
   serializedVersion: 2
   m_Size: {x: 101, y: 101, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1665601912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1665601905}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  Event: 
+  PlayEvent: 0
+  StopEvent: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: -1
+  OverrideMaxDistance: -1
+--- !u!114 &1665601913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1665601905}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1670451602
 GameObject:
   m_ObjectHideFlags: 0

@@ -7,7 +7,7 @@
 [LOG] OutputWASAPI::init                       : Output buffer size: 4096 samples, latency: 0.00ms, period: 10.00ms, DSP buffer: 1024 * 4
 [LOG] Thread::initThread                       : Init FMOD stream thread. Affinity: 0x4000000000000003, Priority: 0xFFFF7FFB, Stack Size: 98304, Semaphore: No, Sleep Time: 10, Looping: Yes.
 [LOG] Thread::initThread                       : Init FMOD mixer thread. Affinity: 0x4000000000000001, Priority: 0xFFFF7FFA, Stack Size: 81920, Semaphore: No, Sleep Time: 0, Looping: Yes.
-[LOG] AsyncManager::init                       : manager 000001F797A8A408 isAsync 0 updatePeriod 0.02
+[LOG] AsyncManager::init                       : manager 0000029BCCA9EA48 isAsync 0 updatePeriod 0.02
 [LOG] AsyncManager::init                       : done
 [LOG] PlaybackSystem::init                     : 
 [LOG] Thread::initThread                       : Init FMOD Studio sample load thread. Affinity: 0x4000000000000003, Priority: 0xFFFF7FFD, Stack Size: 98304, Semaphore: No, Sleep Time: 1, Looping: No.
@@ -46,3 +46,297 @@
 [LOG] Manager::readBank                        : fileversion = 142, compatVersion = 140 (oldest = 44, newest = 142)
 [LOG] Manager::readBank                        : fileversion = 142, compatVersion = 140 (oldest = 44, newest = 142)
 [LOG] Manager::readBank                        : fileversion = 142, compatVersion = 140 (oldest = 44, newest = 142)
+[LOG] SystemI::createSound                     : filename = ../사운드_편집완료(fmod) (2)/Build/Desktop/MainBS.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] SystemI::createSound                     : setdata soundi = 0000029AFA4EDDF8 : node = 0000029BC61F6010
+[LOG] SystemI::createSound                     : add node to async list : head = 0000029BC6430B78.  list count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 0000029AFA4EDDF8
+[LOG] SystemI::createSoundInternal             :     Create name='../사운드_편집완료(fmod) (2)/Build/Desktop/MainBS.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 2439008
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 4096
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 0000029BC61F6120
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             :     exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             :     exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             :     exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='S02BS_01Main_02Story', format=5, channels=2, frequency=48000, lengthbytes=1110016, lengthpcm=4289515, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.264984.
+[LOG] SystemI::createSoundInternal             :     exinfo->fileuserdata       = 0000029BCEBFC5D8
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            :     register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             :     Sample 0/1: name='Narration_Scene#1_1', format=5, channels=2, frequency=48000, lengthbytes=59360, lengthpcm=219428, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.927155.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 0000029AFA4EDDF8
+[LOG] SoundI::release                          : S02BS_01Main_01Title (0000029BC6F32248)
+[LOG] SoundI::release                          :     S02BS_01Main_01Title (0000029AC2E4DC48)
+[LOG] SoundI::release                          :     S02BS_01Main_01Title (0000029BC6F323F8)
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSound                     : filename = ../사운드_편집완료(fmod) (2)/Build/Desktop/NarrationDub.bank : mode 02010082
+[LOG] SystemI::createSound                     : FMOD_NONBLOCKING specified.  Putting into queue to be opened asynchronously!
+[LOG] SystemI::createSound                     : setdata soundi = 0000029BC6F323F8 : node = 0000029B02302A60
+[LOG] SystemI::createSound                     : add node to async list : head = 0000029BC6430B78.  list count = 0
+[LOG] AsyncThread::threadFunc                  : Starting Asynchronous operation on sound 0000029BC6F323F8
+[LOG] SystemI::createSoundInternal             :     Create name='../사운드_편집완료(fmod) (2)/Build/Desktop/NarrationDub.bank', mode=0x02010082
+[LOG] SystemI::createSoundInternal             :     exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             :     exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             :     exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             :     exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlist      = 0000029B02302B70
+[LOG] SystemI::createSoundInternal             :     exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             :     exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekposition = 1625
+[LOG] SystemI::createSoundInternal             :     exinfo->initialseekpostype = 1
+[LOG] SystemI::createSoundInternal             :     Stream 0/1: name='Narration_Scene#1_2', format=5, channels=2, frequency=48000, lengthbytes=151872, lengthpcm=584306, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.999969.
+[LOG] AsyncThread::threadFunc                  : Finished Asynchronous operation on sound 0000029BC6F323F8
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029A264A1F58
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#1_3', format=5, channels=2, frequency=48000, lengthbytes=46976, lengthpcm=188081, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.930786.
+[LOG] SoundI::release                          : Narration_Scene#1_2 (0000029BC6F323F8)
+[LOG] SoundI::release                          :     Narration_Scene#1_2 (0000029AC313DD38)
+[LOG] SoundI::release                          :     Narration_Scene#1_2 (0000029AF860B5C8)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029BCEBFC5D8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#1_4', format=5, channels=2, frequency=48000, lengthbytes=77056, lengthpcm=309707, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.818756.
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029AC34378B8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#2_5', format=5, channels=2, frequency=48000, lengthbytes=118432, lengthpcm=455157, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.896088.
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029AC34378B8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#2_6', format=5, channels=2, frequency=48000, lengthbytes=63776, lengthpcm=254537, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.812775.
+[LOG] SoundI::release                          :  (0000029BCE2BE918)
+[LOG] SoundI::release                          :     Narration_Scene#1_1 (0000029AC3157378)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029BCEBFB978
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#2_7', format=5, channels=2, frequency=48000, lengthbytes=93184, lengthpcm=364878, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.979736.
+[LOG] SoundI::release                          :  (0000029AF758F538)
+[LOG] SoundI::release                          :     Narration_Scene#1_3 (0000029AC313F738)
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029A264A0CC8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#3_8', format=5, channels=2, frequency=48000, lengthbytes=67328, lengthpcm=264568, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.882355.
+[LOG] SoundI::release                          :  (0000029BCE2BEBF8)
+[LOG] SoundI::release                          :     Narration_Scene#1_4 (0000029AC313F8D8)
+[LOG] SoundI::release                          :  (0000029BCC712098)
+[LOG] SoundI::release                          :     Narration_Scene#2_5 (0000029AC313FA78)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029ABD477718
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#3_9', format=5, channels=2, frequency=48000, lengthbytes=89664, lengthpcm=338546, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.935516.
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029BCEBFC5D8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#3_10', format=5, channels=2, frequency=48000, lengthbytes=36288, lengthpcm=157988, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.985901.
+[LOG] SoundI::release                          :  (0000029BCC712208)
+[LOG] SoundI::release                          :     Narration_Scene#2_6 (0000029AC31400F8)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029AC34378B8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#3_11', format=5, channels=2, frequency=48000, lengthbytes=87072, lengthpcm=324754, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.918182.
+[LOG] SoundI::release                          :  (0000029BCE2BE638)
+[LOG] SoundI::release                          :     Narration_Scene#2_7 (0000029AC3159A78)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029AC34378B8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#4_12', format=5, channels=2, frequency=48000, lengthbytes=100704, lengthpcm=386194, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.933228.
+[LOG] SoundI::release                          :  (0000029AF758F6A8)
+[LOG] SoundI::release                          :     Narration_Scene#3_8 (0000029AC313F738)
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029AC34378B8
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#4_13', format=5, channels=2, frequency=48000, lengthbytes=54368, lengthpcm=204382, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.845490.
+[LOG] SoundI::release                          :  (0000029BC63AD688)
+[LOG] SoundI::release                          :     Narration_Scene#3_9 (0000029AC313DD38)
+[LOG] SystemI::createSoundInternal             : Create name='', mode=0x02000202
+[LOG] SystemI::createSoundInternal             : exinfo->cbsize             = 224
+[LOG] SystemI::createSoundInternal             : exinfo->length             = 1090496
+[LOG] SystemI::createSoundInternal             : exinfo->fileoffset         = 18720
+[LOG] SystemI::createSoundInternal             : exinfo->numsubsounds       = 1
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlist      = 000000F16FB1F0C8
+[LOG] SystemI::createSoundInternal             : exinfo->inclusionlistnum   = 1
+[LOG] SystemI::createSoundInternal             : exinfo->suggestedsoundtype = 5
+[LOG] SystemI::createSoundInternal             : exinfo->useropen           = 00007FFF0AD333C0
+[LOG] SystemI::createSoundInternal             : exinfo->userclose          = 00007FFF0AD33380
+[LOG] SystemI::createSoundInternal             : exinfo->userread           = 00007FFF0AD334A0
+[LOG] SystemI::createSoundInternal             : exinfo->userseek           = 00007FFF0AD33560
+[LOG] SystemI::createSoundInternal             : exinfo->fileuserdata       = 0000029BCC21F248
+[LOG] SystemI::createSoundInternal             : exinfo->initialseekpostype = 1
+[LOG] SystemI::DSPCodecPoolRegister            : register codec pool for pool type 5
+[LOG] SystemI::createSoundInternal             : Sample 0/1: name='Narration_Scene#4_14', format=5, channels=2, frequency=48000, lengthbytes=21536, lengthpcm=81502, pcmblocksize=0, loopstart=0, loopend=0, mode=0x00000000, channelmask=0x00000000, channelorder=0, peakvolume=0.875366.
+[WRN] FMOD_OS_Net_Listen                       : Cannot listen for connections, port 9264 is currently in use.
+[LOG] SoundI::release                          :  (0000029BCE2BE1E8)
+[LOG] SoundI::release                          :     Narration_Scene#3_10 (0000029AC313FA78)
+[LOG] SoundI::release                          :  (0000029BCC712208)
+[LOG] SoundI::release                          :     Narration_Scene#3_11 (0000029AC31400F8)
+[LOG] SoundI::release                          : S02BS_01Main_02Story (0000029AFA4EDDF8)
+[LOG] SoundI::release                          :     S02BS_01Main_02Story (0000029AC31598D8)
+[LOG] SoundI::release                          :     S02BS_01Main_02Story (0000029AFBA7D258)
+[LOG] SoundI::release                          :  (0000029BCC712938)
+[LOG] SoundI::release                          :     Narration_Scene#4_12 (0000029AC3157378)
+[LOG] SoundI::release                          :  (0000029BCC712C18)
+[LOG] SoundI::release                          :     Narration_Scene#4_13 (0000029AC313F738)
+[LOG] SoundI::release                          :  (0000029BCBF46A58)
+[LOG] SoundI::release                          :     Narration_Scene#4_14 (0000029AC313F8D8)
+[LOG] Thread::callback                         : FMOD Studio update thread finished.
+[LOG] Thread::callback                         : FMOD Studio bank load thread finished.
+[LOG] Profile::disconnectAll                   : Profiler disconnecting all clients
+[LOG] Thread::callback                         : FMOD Studio sample load thread finished.
+[LOG] LiveUpdate::release                      : 
+[LOG] LiveUpdate::reset                        : Reset connection (reason Disconnected)
+[LOG] Thread::callback                         : FMOD stream thread finished.
+[LOG] Thread::callback                         : FMOD mixer thread finished.
+[LOG] Profile::disconnectAll                   : Profiler disconnecting all clients
+[LOG] SystemI::close                           : Closed.

@@ -90,7 +90,10 @@
 	<object class="MixerBusPanner" id="{53577e21-88a2-44f0-b44f-2bae99535d37}" />
 	<object class="SingleSound" id="{d8ce5f99-4971-4523-8cfe-9aab74219612}">
 		<property name="length">
-			<value>4.2579591836734698</value>
+			<value>3.433809858918937</value>
+		</property>
+		<property name="timelockedOffset">
+			<value>0.8241493247545324</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{069342d6-4d00-4d7d-9cb1-d29781fbf496}</destination>

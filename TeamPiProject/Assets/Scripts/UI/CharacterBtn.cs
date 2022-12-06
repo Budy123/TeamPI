@@ -1,3 +1,4 @@
+using FMODUnity;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -17,6 +18,8 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHa
     [SerializeField] private bool _isActive = false;
 
 
+    [SerializeField] private SoundManager.SoundEventEmitter _emitter; 
+
     private void Select()
     {
         if (!_isPicked)
@@ -34,7 +37,10 @@ public class CharacterBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHa
             _gradation.SetActive(false);
             _isPicked = true;
             DontDestroyData._Instance._ChosenCaster.Add(CharacterPickUI._Instance._characterList[_casterID]);
-        }
+            _emitter._emitter.EventReference = _emitter._curEvent._soundEvent;
+            _emitter._emitter.Play();
+
+		}
         else if (_isPicked)
         {
             _gradation.SetActive(true);

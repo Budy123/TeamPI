@@ -6,6 +6,7 @@ using UnityEngine.Events;
 [System.Serializable]
 public class TagUEvent
 {
+    [System.Serializable]
     public class Parameter
     {
         public enum ParamType { Damage = 1, Distance, Buff, RemainedTurn, Shield, CardCount, Hp, Ap };

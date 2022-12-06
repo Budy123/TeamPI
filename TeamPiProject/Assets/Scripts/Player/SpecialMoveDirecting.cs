@@ -20,6 +20,8 @@ public class SpecialMoveDirecting : MonoBehaviour
 	[SerializeField] private float _effectTime;
 
 	public GameObject _effect;
+	public Vector3 _effectPos;
+	public SpecialMoveMethods.SpecialMoveMethod.EffectSpawnPos _effectType;
 	private PlayerCharacter _curPlayer;
 
 	private void Start()
@@ -85,7 +87,21 @@ public class SpecialMoveDirecting : MonoBehaviour
 		{
             if (_dirEnded)
             {
-				GameObject effect = Instantiate(_effect, _curPlayer.transform.position, _curPlayer.transform.rotation);
+				Vector3 origin = Vector3.zero;
+				switch (_effectType)
+				{
+					case SpecialMoveMethods.SpecialMoveMethod.EffectSpawnPos.Caster:
+						origin = _curPlayer.transform.position;
+						break;
+					case SpecialMoveMethods.SpecialMoveMethod.EffectSpawnPos.World:
+						origin = Vector3.zero;
+						break;
+					case SpecialMoveMethods.SpecialMoveMethod.EffectSpawnPos.ClickPos:
+						origin = Vector3.zero; // temp
+						break;
+				}
+				Vector3 pos = origin + _effectPos;
+				GameObject effect = Instantiate(_effect, pos, _curPlayer.transform.rotation);
                 yield return _waitForSeconds;
 				Destroy(effect);
 				_dirEnded = false;

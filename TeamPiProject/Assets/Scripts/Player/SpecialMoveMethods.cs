@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Diagnostics.Contracts;
 using UnityEngine;
 using static UnityEngine.GraphicsBuffer;
 
@@ -8,9 +9,12 @@ public class SpecialMoveMethods : MonoBehaviour
 	[System.Serializable]
     public class SpecialMoveMethod
     {
+		public enum EffectSpawnPos { Caster, World, ClickPos}
 		public int _casterId;
 		public List<TagUEvent> _methods;
 		public GameObject _effect;
+		public Vector2 _effectPos;
+		public EffectSpawnPos _effecType;
 	}
 
 	public List<SpecialMoveMethod> _methods;
