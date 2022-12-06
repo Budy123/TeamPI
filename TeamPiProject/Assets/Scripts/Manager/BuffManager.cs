@@ -15,27 +15,17 @@ public class BuffManager : SingleTone<BuffManager>
         {
             if (_itemSObject._items[i]._type == type)
             {
-                GameObject buffObject = null;
-
-				if (target.tag == "Player")
-                {
-					buffObject = Instantiate(_buffPrefab,
-					((PlayerCharacter)target)._statusUI._buffPosList[target._getBuffList.Count].position,
-					Static.QI,
-					((PlayerCharacter)target)._statusUI._buffPosList[target._getBuffList.Count]);
-				}
-                else if(target.tag == "Enemy")
-                {
-                    buffObject = Instantiate(_buffPrefab,
-                    ((Enemy)target)._statusUI._buffPosList[target._getBuffList.Count].position,
-                    Static.QI,
-                    ((Enemy)target)._statusUI._buffPosList[target._getBuffList.Count]);
-                }
-                
-                var buff = buffObject.GetComponent<BuffInfo>();
-                buff.MakeBuff(_itemSObject._items[i], round);
-                target._getBuffList.Add(buff);
                 BuffMethods(type, target);
+
+                //var buffObject = Instantiate(_buffPrefab,
+                //((PlayerCharacter)target)._statusUI._buffPosList[target._getBuffList.Count].position,
+                //Static.QI,
+                //((PlayerCharacter)target)._statusUI._buffPosList[target._getBuffList.Count]);
+                //var buff = buffObject.GetComponent<BuffInfo>();
+
+                //var buffObj = Instantiate(_buffPrefab, target.transform.position, Static.QI, target.transform);
+                //var buff = buffObj.GetComponent<BuffInfo>();
+                //target._getBuffList.Add(buff);
             }
         }
     }
@@ -87,7 +77,7 @@ public class BuffManager : SingleTone<BuffManager>
 
                 break;
             case 6:
-                //불사: 암튼 그거임
+                //불사
                 target._isGetImmortality = true;
 
                 break;
