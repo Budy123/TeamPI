@@ -5522,6 +5522,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 5517852130541992472}
     m_Modifications:
     - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[2]._effect
+      value: 
+      objectReference: {fileID: 6992688538372473607, guid: 1ab8ef3d025d66c49a0012de95420f7f, type: 3}
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
+      propertyPath: _methods.Array.data[2]._effectPos.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1250147693, guid: 7267416223dbe6d47b41de348cca6973, type: 3}
       propertyPath: _methods.Array.data[0]._methods.Array.data[0]._methods.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 115931961556704993}
