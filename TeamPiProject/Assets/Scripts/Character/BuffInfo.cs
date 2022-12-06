@@ -25,11 +25,13 @@ public class BuffInfo : MonoBehaviour
         }
     }
 
-    public void MakeBuff(BuffItem buffItem, int round)
+    public BuffInfo MakeBuff(BuffItem buffItem,int type, int round)
     {
         _buffItem = buffItem;
-        _type = buffItem._type;
+        _type = type;
         _round = round;
         _icon.sprite = _buffItem._icon;
+
+        return this;
     }
 }
