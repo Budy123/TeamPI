@@ -1,2 +1,2 @@
 # TeamPI
-Project of Temp Pi
+Project of Team Pi
